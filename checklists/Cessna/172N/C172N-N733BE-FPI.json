@@ -479,7 +479,11 @@
               "expectation": "LEAN FOR TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Brakes", "expectation": "TESTED", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Brakes",
+              "expectation": "TEST",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {"prompt": "Flight Instruments", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "ATIS, Clearance",
@@ -536,11 +540,7 @@
               "expectation": "ON, RPM DROP, COLD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Engine Instruments",
-              "expectation": "GREEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Engine Instruments", "expectation": "IN GREEN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Oil pressure 25 psi minimum, 100 psi maximum (green 60 to 90). Oil temperature 245°F maximum.",
               "type": "ITEM_NOTE"
@@ -815,7 +815,11 @@
               "expectation": "BOTH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Engine Instruments", "expectation": "IN GREEN", "type": "ITEM_CHALLENGE_RESPONSE"}
+            {
+              "prompt": "Engine Instruments",
+              "expectation": "IN GREEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
           ]
         },
         {
@@ -1529,26 +1533,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Best Field",
-              "expectation": "PICK, PLAN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Restart Checks",
-              "expectation": "IF TIME",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Radio",
-              "expectation": "121.5 MAYDAY",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Transponder",
-              "expectation": "7700",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1563,12 +1547,27 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Ignition",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Flaps",
               "expectation": "AS REQUIRED (30° MAX)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Ignition, Master",
+              "prompt": "Transponder",
+              "expectation": "7700",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Mayday",
+              "expectation": "121.5 OR ATC",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Master Switch",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },

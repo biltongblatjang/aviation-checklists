@@ -89,7 +89,7 @@
             "Before Start|Brakes => Brakes – Test, Hold",
             "Before Start|Cowl Flaps => Cowl Flaps – Open",
             "Before Start|Fuel Selector => Fuel – Both",
-            "Mixture => Mixture – Rich",
+            "Mixture => Mixt. – Rich",
             "Propeller => Prop – High RPM",
             "Carb Heat => Carb Heat – Cold",
             "Throttle => Throttle – ¼ In",
@@ -107,7 +107,7 @@
           "from": "Before Taxi",
           "color": "blue",
           "lines": [
-            "Mixture => Mixture – Lean for Taxi",
+            "Mixture => Mixt. – Lean for Taxi",
             "Radio Master => Radio Master – On",
             "ATIS, Radios => ATIS · Radios – Set",
             "Altimeter => Altimeter – Set",
@@ -152,11 +152,11 @@
             "Propeller => Prop – High RPM (Full In)",
             "Doors, Windows => Doors · Windows – Latched",
             "Autopilot => Autopilot – Off",
-            "Pitot Heat => Pitot Heat – As Req",
+            "Pitot Heat => Pitot Heat – As Req'd",
             "Transponder => XPDR – Set",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
-            "Landing Light, Strobes => Landing Light · Strobes – On",
+            "Landing Light, Strobes => Ldg Light · Strobes – On",
             "Lineup => Lineup – Rwy, Hdg, Signs"
           ]
         },
@@ -189,7 +189,7 @@
           "lines": [
             "Airspeed => Airspeed – 100-110",
             "Power => Power – 23 In · 2450",
-            "Mixture => Mixture – As Req",
+            "Mixture => Mixt. – As Req'd",
             "Cowl Flaps => Cowl Flaps – Open",
             "Engine Instruments => Engine Instruments"
           ]
@@ -201,7 +201,7 @@
             "Power => Power – 15-23 In · 2200-2450",
             "Elevator, Rudder Trim => Trim – Set",
             "Cowl Flaps => Cowl Flaps – Closed",
-            "Mixture => Mixture – Lean",
+            "Mixture => Mixt. – Lean",
             "Engine Instruments => CHT <380°F",
             "Fuel Selector => Fuel – Both"
           ]
@@ -211,9 +211,9 @@
           "color": "yellow",
           "lines": [
             "Cowl Flaps => Cowl Flaps – Close",
-            "Mixture => Mixture – Richen",
+            "Mixture => Mixt. – Richen",
             "Power => Power – Reduce in Steps",
-            "Carb Heat => Carb Heat – As Req",
+            "Carb Heat => Carb Heat – As Req'd",
             "Flaps => Flaps 0-10° <160, 10-40° <110"
           ]
         },
@@ -229,7 +229,7 @@
             "Airspeed~1 => 80-90 Flaps Up",
             "Airspeed~2 => 70-80 Flaps Down",
             "Seat Backs, Belts => Belts – Secure",
-            "Landing Light => Landing Light – On",
+            "Landing Light => Ldg Light – On",
             "Autopilot => Autopilot – Off"
           ]
         },
@@ -261,7 +261,7 @@
             "Flaps => Flaps – Up",
             "Carb Heat => Carb Heat – Cold",
             "Cowl Flaps => Cowl Flaps – Open",
-            "Mixture => Mixture – Lean for Taxi",
+            "Mixture => Mixt. – Lean for Taxi",
             "Strobes, Landing Light => Strobes · Lights – Off",
             "Pitot Heat => Pitot Heat – Off",
             "Trim => Trim – Takeoff",
@@ -273,7 +273,7 @@
           "color": "blue",
           "lines": [
             "Avionics, Electrical => Avionics – Off",
-            "Mixture => Mixture – Idle Cutoff",
+            "Mixture => Mixt. – Idle Cutoff",
             "Ignition => Ignition – Off, Key Out",
             "FPI: Keys => FPI: Keys – On Dash",
             "FPI: Tach => FPI: Tach – Hold L, Record",
@@ -296,7 +296,7 @@
             "*Throttle => Throttle – Idle",
             "*Brakes => Brakes – Apply",
             "Flaps => Flaps – Retract",
-            "Mixture => Mixture – Idle Cutoff",
+            "Mixture => Mixt. – Idle Cutoff",
             "Ignition => Mags – Off",
             "Master Switch => Master – Off"
           ]
@@ -307,10 +307,10 @@
           "lines": [
             "!FLY THE PLANE",
             "*Airspeed => Airspeed – 80",
-            "*Mixture => Mixture – Idle Cutoff",
+            "*Mixture => Mixt. – Idle Cutoff",
             "*Fuel Selector => Fuel – Off",
             "*Ignition => Mags – Off",
-            "*Flaps => Flaps – As Req (40°)",
+            "*Flaps => Flaps – As Req'd (40°)",
             "*Master Switch => Master – Off",
             "*Doors => Unlatch Doors"
           ]
@@ -323,9 +323,9 @@
             "*Airspeed => Airspeed – 80",
             "*Carb Heat => Carb Heat – On",
             "*Fuel Selector => Fuel – Both",
-            "*Mixture => Mixture – Rich",
+            "*Mixture => Mixt. – Rich",
             "*Ignition => Mags – Both (Start)",
-            "*Primer => Primer – In & Locked"
+            "*Primer => Primer – In, Locked"
           ]
         },
         "PRECAUTIONARY LANDING": {
@@ -343,10 +343,10 @@
           "color": "red",
           "lines": [
             "Airspeed => 80 Up · 75 Down",
-            "*Mixture => Mixture – Idle Cutoff",
+            "*Mixture => Mixt. – Idle Cutoff",
             "*Fuel Selector => Fuel – Off",
             "*Ignition => Mags – Off",
-            "*Flaps => Flaps – As Req (40°)",
+            "*Flaps => Flaps – As Req'd (40°)",
             "*Transponder => XPDR – 7700",
             "*Mayday => Mayday – 121.5 or ATC",
             "*Master Switch => Master – Off",
@@ -358,7 +358,7 @@
           "from": "Engine Fire In Flight",
           "color": "red",
           "lines": [
-            "*Mixture => Mixture – Idle Cutoff",
+            "*Mixture => Mixt. – Idle Cutoff",
             "*Fuel Selector => Fuel – Off",
             "*Master Switch => Master – Off",
             "*Cabin Heat, Air => Cabin Heat · Air – Off",
@@ -471,7 +471,7 @@
           "from": "Engine Roughness / Plug Fouling",
           "color": "yellow",
           "lines": [
-            "Mixture => Mixture – Normal Lean",
+            "Mixture => Mixt. – Normal Lean",
             "Ignition => Mags – L, R, Both",
             "Nearest Airport => Land for Repair"
           ]
@@ -493,10 +493,10 @@
           "from": "Start (Flooded)",
           "color": "blue",
           "lines": [
-            "Mixture => Mixture – Idle Cutoff",
+            "Mixture => Mixt. – Idle Cutoff",
             "Throttle => Throttle – Full Open",
             "Starter => Starter – Crank Several Turns",
-            "Mixture~2 => Mixture – Rich",
+            "Mixture~2 => Mixt. – Rich",
             "Throttle~2 => Throttle – Open ¼ In",
             "Start => Restart – No Priming"
           ]
@@ -581,7 +581,7 @@
           "from": "Normal Landing",
           "color": "yellow",
           "lines": [
-            "Flaps => Flaps – As Reqd (<110 MPH)",
+            "Flaps => Flaps – As Req'd (<110 MPH)",
             "Airspeed => Final – 70-80 MPH",
             "Trim => Trim – Nose-Up",
             "Touchdown => Touchdown – Mains First",
