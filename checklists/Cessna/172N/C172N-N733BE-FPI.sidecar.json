@@ -108,7 +108,7 @@
             "Oil Level => Oil – Add 1 Qt at 5",
             "Fuel Strainer => Strainer – Drain 4 sec",
             "Propeller, Spinner => Propeller, Spinner – Check",
-            "Landing Light => Landing Light – Check",
+            "Landing Light => Ldg Light – Check",
             "Carburetor Air Filter => Carburetor Air Filter – Check",
             "Nose Strut, Tire => Nose Strut, Tire – Check",
             "Static Source (Left Side) => Static Port – Clear"
@@ -138,8 +138,8 @@
             "Before Start|Avionics Master, Electrical => Avionics, Elec. – Off",
             "Before Start|Brakes => Brakes – Test, Set",
             "Before Start|Circuit Breakers => Circuit Breakers – In",
-            "Mixture => Mixture – Rich",
-            "Carburetor Heat => Carburetor Heat – Cold",
+            "Mixture => Mixt. – Rich",
+            "Carburetor Heat => Carb Heat – Cold",
             "Master Switch => Master Switch – On",
             "Primer => Primer – 2 to 6 Strokes, Lock",
             "Throttle => Throttle – Open 1/8 Inch",
@@ -158,7 +158,7 @@
           "from": "Before Taxi",
           "color": "blue",
           "lines": [
-            "Mixture => Mixture – Lean for Taxi",
+            "Mixture => Mixt. – Lean for Taxi",
             "Brakes => Brakes – Check",
             "Flight Instruments => Flight Instruments – Check",
             "ATIS, Clearance => ATIS, Clearance – Obtain",
@@ -190,10 +190,10 @@
             "Flaps => Flaps – Set",
             "Fuel Selector => Fuel Selector – Both",
             "Mixture => Mixt. – Rich (Best Pwr Mtn)",
-            "Carburetor Heat => Carburetor Heat – Cold",
+            "Carburetor Heat => Carb Heat – Cold",
             "Doors, Windows => Doors, Windows – Locked",
             "Flight Instruments => Flight Instruments – Set",
-            "Transponder => Transponder – Alt",
+            "Transponder => XPDR – Alt",
             "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
             "Throttle Friction => Throttle Friction – Adjust",
             "Brakes => Brakes – Release",
@@ -208,7 +208,7 @@
           "color": "green",
           "lines": [
             "Flaps => Flaps – Up",
-            "Carburetor Heat => Carburetor Heat – Cold",
+            "Carburetor Heat => Carb Heat – Cold",
             "Throttle => Throttle – Full Open",
             "Engine Instruments => Engine Instruments – Check",
             "Rotate => Rotate – 55 KIAS",
@@ -221,7 +221,7 @@
           "lines": [
             "Flaps~1 => Flaps – 10°",
             "Brakes~1 => Brakes – Hold",
-            "Mixture => Mixture – Rich (Lean >3000)",
+            "Mixture => Mixt. – Rich (Lean >3000)",
             "Brakes~2 => Brakes – Release",
             "Elevator => Elevator – Slightly Tail Low",
             "Obstacle Speed => Climb – 57 to Clear"
@@ -233,7 +233,7 @@
           "lines": [
             "Flaps => Flaps – Up",
             "Throttle => Throttle – Full Open",
-            "Mixture => Mixture – Rich (Lean >3000)",
+            "Mixture => Mixt. – Rich (Lean >3000)",
             "Airspeed => Airspeed – 70 to 85 KIAS",
             "Engine Instruments => Engine Instruments – Check"
           ]
@@ -244,8 +244,8 @@
           "lines": [
             "Power => Power – 2200 to 2700 RPM",
             "Elevator Trim => Elevator Trim – Adjust",
-            "Mixture => Mixture – Lean",
-            "Carburetor Heat => Carb Heat – As Required",
+            "Mixture => Mixt. – Lean",
+            "Carburetor Heat => Carb Heat – As Req'd",
             "Fuel Selector => Fuel Selector – Both",
             "Engine Instruments => Engine Instruments – Check"
           ]
@@ -254,9 +254,9 @@
           "from": "Descent",
           "color": "yellow",
           "lines": [
-            "Mixture => Mixture – Adjust, Smooth",
+            "Mixture => Mixt. – Adjust, Smooth",
             "Power => Power – As Desired",
-            "Carburetor Heat => Carb Heat – As Required",
+            "Carburetor Heat => Carb Heat – As Req'd",
             "ATIS, Altimeter => ATIS, Altimeter – Set"
           ]
         },
@@ -264,11 +264,11 @@
           "from": "Before Landing",
           "color": "yellow",
           "lines": [
-            "Carburetor Heat => Carburetor Heat – On",
+            "Carburetor Heat => Carb Heat – On",
             "Fuel Selector => Fuel Selector – Both",
             "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Seat Belts, Harnesses => Belts, Harnesses – Secure",
-            "Lights => Lights – As Required"
+            "Lights => Lights – As Req'd"
           ]
         },
         "LANDING": {
@@ -297,7 +297,7 @@
           "color": "yellow",
           "lines": [
             "Throttle => Throttle – Full Open",
-            "Carburetor Heat => Carburetor Heat – Cold",
+            "Carburetor Heat => Carb Heat – Cold",
             "Flaps~1 => Flaps – 20° Immediately",
             "Airspeed => Airspeed – 55 KIAS",
             "Obstacles => Obstacles – Flaps 10°",
@@ -309,10 +309,10 @@
           "color": "blue",
           "lines": [
             "Flaps => Flaps – Up",
-            "Carburetor Heat => Carburetor Heat – Cold",
+            "Carburetor Heat => Carb Heat – Cold",
             "Strobes, Landing Light => Strobes, Ldg Light – Off",
             "Transponder => XPDR – VFR",
-            "Mixture => Mixture – Lean for Taxi"
+            "Mixture => Mixt. – Lean for Taxi"
           ]
         },
         "SECURING": {
@@ -322,7 +322,7 @@
             "Parking Brake => Parking Brake – Set",
             "ELT => ELT – Verify Silent (121.5)",
             "Avionics Master, Lights => Avionics Master, Lights – Off",
-            "Mixture => Mixture – Idle Cutoff",
+            "Mixture => Mixt. – Idle Cutoff",
             "Ignition => Ignition – Off, Key Out",
             "FPI: Keys => FPI: Keys – On Dash",
             "FPI: Tach => FPI: Tach – Record",
@@ -342,7 +342,7 @@
             "*Throttle => Throttle – Idle",
             "*Brakes => Brakes – Apply",
             "Flaps => Flaps – Retract",
-            "Mixture => Mixture – Idle Cutoff",
+            "Mixture => Mixt. – Idle Cutoff",
             "Ignition => Ignition – Off",
             "Master Switch => Master Switch – Off"
           ]
@@ -352,10 +352,10 @@
           "color": "red",
           "lines": [
             "*Airspeed => Airspeed – 65 (Flaps Up), 60 (Down)",
-            "*Mixture => Mixture – Idle Cutoff",
+            "*Mixture => Mixt. – Idle Cutoff",
             "*Fuel Selector => Fuel Selector – Off",
             "*Ignition => Ignition – Off",
-            "*Flaps => Flaps – As Required",
+            "*Flaps => Flaps – As Req'd",
             "*Master Switch => Master Switch – Off"
           ]
         },
@@ -364,9 +364,9 @@
           "color": "red",
           "lines": [
             "*Airspeed => Airspeed – 65 KIAS (Best Glide)",
-            "*Carburetor Heat => Carburetor Heat – On",
+            "*Carburetor Heat => Carb Heat – On",
             "*Fuel Selector => Fuel Selector – Both",
-            "*Mixture => Mixture – Rich",
+            "*Mixture => Mixt. – Rich",
             "*Ignition => Ignition – Both (Or Start)",
             "*Primer => Primer – In, Locked"
           ]
@@ -376,10 +376,13 @@
           "color": "red",
           "lines": [
             "Airspeed => Airspeed – 65 (Up), 60 (Down)",
-            "*Mixture => Mixture – Idle Cutoff",
+            "*Mixture => Mixt. – Idle Cutoff",
             "*Fuel Selector => Fuel Selector – Off",
-            "*Flaps => Flaps – As Required (30° Max)",
-            "*Ignition, Master => Ignition, Master – Off",
+            "*Ignition => Ignition – Off",
+            "*Flaps => Flaps – As Req'd (30° Max)",
+            "*Transponder => XPDR – 7700",
+            "*Mayday => Mayday – 121.5 or ATC",
+            "*Master Switch => Master – Off",
             "*Doors => Doors – Unlatch",
             "*Touchdown => Touchdown – Slightly Tail Low",
             "*Brakes => Brakes – Apply Heavily"
@@ -392,7 +395,7 @@
             "Flaps~1 => Flaps – 20°",
             "Airspeed => Airspeed – 60 KIAS",
             "Selected Field => Selected Field – Fly Over, Inspect",
-            "Radios, Electrical => Radios, Electrical – Off",
+            "Radios, Electrical => Radios, Elec. – Off",
             "Flaps~2 => Flaps – 30° on Final",
             "Master Switch => Master Switch – Off",
             "Doors => Doors – Unlatch",
@@ -408,7 +411,7 @@
             "*Cranking~1 => Cranking – Continue",
             "*If It Starts => If It Starts – 1700 RPM, Few Min",
             "*If Not Started => If Not Started – Throttle Full Open",
-            "*Mixture => Mixture – Idle Cutoff",
+            "*Mixture => Mixt. – Idle Cutoff",
             "*Cranking~2 => Cranking – Continue",
             "*Fire Extinguisher => Fire Extinguisher – Obtain",
             "*Master, Ignition, Fuel => Master, Ignition, Fuel – Off",
@@ -419,7 +422,7 @@
           "from": "Engine Fire In Flight",
           "color": "red",
           "lines": [
-            "*Mixture => Mixture – Idle Cutoff",
+            "*Mixture => Mixt. – Idle Cutoff",
             "*Fuel Selector => Fuel Selector – Off",
             "*Master Switch => Master Switch – Off",
             "*Cabin Heat, Air => Cabin Heat, Air – Off",
@@ -441,9 +444,9 @@
           "from": "Carburetor Icing",
           "color": "blue",
           "lines": [
-            "Carburetor Heat => Carburetor Heat – Full on",
+            "Carburetor Heat => Carb Heat – Full on",
             "Throttle => Throttle – Full, Then Adjust",
-            "Mixture => Mixture – Lean for Smooth",
+            "Mixture => Mixt. – Lean for Smooth",
             "When Smooth => When Smooth – Heat Off"
           ]
         },
@@ -451,10 +454,10 @@
           "from": "Start (Flooded)",
           "color": "blue",
           "lines": [
-            "Mixture => Mixture – Idle Cutoff",
+            "Mixture => Mixt. – Idle Cutoff",
             "Throttle => Throttle – Full Open",
             "Starter => Starter – Crank Several Revs",
-            "Mixture~2 => Mixture – Rich",
+            "Mixture~2 => Mixt. – Rich",
             "Throttle~2 => Throttle – Open 1/8 Inch",
             "Restart => Restart – No Added Priming"
           ]

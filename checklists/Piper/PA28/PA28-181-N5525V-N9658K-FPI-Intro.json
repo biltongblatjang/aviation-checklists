@@ -773,7 +773,7 @@
             },
             {
               "prompt": "Oil Pressure",
-              "expectation": "GREEN IN 30 SEC",
+              "expectation": "IN GREEN IN 30 SEC",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -834,12 +834,12 @@
             },
             {
               "prompt": "Brakes",
-              "expectation": "TESTED",
+              "expectation": "TEST",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Steering",
-              "expectation": "TESTED",
+              "expectation": "TEST",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -899,7 +899,7 @@
             },
             {
               "prompt": "Oil Temperature, Pressure",
-              "expectation": "GREEN",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1035,7 +1035,7 @@
             },
             {
               "prompt": "Belts (Empty Seats Too)",
-              "expectation": "FASTENED",
+              "expectation": "FASTEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

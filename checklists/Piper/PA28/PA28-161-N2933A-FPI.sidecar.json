@@ -76,7 +76,7 @@
           "lines": [
             "Wx, W&B, Performance => Wx · W&B · Performance",
             "Control Wheel => Control Wheel – Lock Off",
-            "Mixture => Mixture – Idle Cutoff",
+            "Mixture => Mixt. – Idle Cutoff",
             "Fuel Quantity => Fuel Qty – Check",
             "Annunciator Panel => Annunciator Panel – Check",
             "ELT => ELT – Armed",
@@ -115,7 +115,7 @@
             "Fuel, Oil Leaks => Fuel · Oil Leaks",
             "Propeller, Spinner => Prop · Spinner",
             "Air Inlets, Alternator Belt => Inlets · Alt Belt",
-            "Landing Light => Landing Light – Check",
+            "Landing Light => Ldg Light – Check",
             "Nose Gear Strut, Tire => Nose Strut – 3.25 In",
             "Oil Level => Oil – Add 1 Qt at 5",
             "Fuel Strainer => Strainer – Drain"
@@ -142,7 +142,7 @@
             "Throttle => Throttle – Open 1/4 Inch",
             "Master Switch => Master Switch – On",
             "Electric Fuel Pump => Electric Fuel Pump – On",
-            "Mixture => Mixture – Full Rich",
+            "Mixture => Mixt. – Full Rich",
             "Beacon => Beacon – On",
             "Primer => Primer – 3 Strokes, Lock",
             "Propeller Area => Propeller Area – Clear",
@@ -159,7 +159,7 @@
           "color": "blue",
           "lines": [
             "Warm-Up => Warm-Up – 800 to 1200 RPM",
-            "Mixture => Mixture – Lean for Taxi",
+            "Mixture => Mixt. – Lean for Taxi",
             "Brakes => Brakes – Check",
             "Steering => Steering – Check",
             "Flight Instruments => Flight Instruments – Check",
@@ -176,7 +176,7 @@
             "Vacuum => Vacuum – 4.8 to 5.1 in Hg",
             "Oil Temperature, Pressure => Oil Temp., Press. – Green",
             "Annunciator Panel => Annunciator Panel – Test",
-            "Carburetor Heat => Carburetor Heat – Check",
+            "Carburetor Heat => Carb Heat – Check",
             "Electric Fuel Pump => Elec. Pump – Off, Then On",
             "Fuel Pressure => Fuel Pressure – Check",
             "Idle => Idle – Check",
@@ -191,7 +191,7 @@
             "Flaps => Flaps – Up (25° Short/Soft)",
             "Fuel Selector => Fuel Selector – Fullest Tank",
             "Electric Fuel Pump => Electric Fuel Pump – On",
-            "Carburetor Heat => Carburetor Heat – Off",
+            "Carburetor Heat => Carb Heat – Off",
             "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Primer => Primer – Locked",
             "Master Switch => Master Switch – On",
@@ -199,7 +199,7 @@
             "Belts (Empty Seats Too) => Belts – Fastened (All Seats)",
             "Controls => Controls – Free, Correct",
             "Doors => Doors – Latched",
-            "Transponder => Transponder – Alt",
+            "Transponder => XPDR – Alt",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
             "Lights => Lights – On",
@@ -245,8 +245,8 @@
           "color": "yellow",
           "lines": [
             "Power => Power – Set Per Table",
-            "Mixture~1 => Mixture – Full Rich >75% Pwr",
-            "Mixture~2 => Mixture – Lean to Peak RPM",
+            "Mixture~1 => Mixt. – Full Rich >75% Pwr",
+            "Mixture~2 => Mixt. – Lean to Peak RPM",
             "Engine Instruments => Engine Instruments – Check"
           ]
         },
@@ -257,8 +257,8 @@
             "ATIS, Altimeter => ATIS, Altimeter – Set",
             "Throttle => Throttle – 2500 RPM",
             "Airspeed => Airspeed – 126 KIAS Max",
-            "Mixture => Mixture – Rich",
-            "Carburetor Heat => Carb. Heat – As Required",
+            "Mixture => Mixt. – Rich",
+            "Carburetor Heat => Carb. Heat – As Req'd",
             "Power Off => Power Off – Heat on, Close"
           ]
         },
@@ -267,7 +267,7 @@
           "color": "yellow",
           "lines": [
             "Electric Fuel Pump => Electric Fuel Pump – On",
-            "Carburetor Heat => Carb Heat – As Required",
+            "Carburetor Heat => Carb Heat – As Req'd",
             "Fuel Selector => Fuel Selector – Fullest Tank",
             "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Seat Backs => Seat Backs – Erect",
@@ -298,10 +298,10 @@
           "lines": [
             "Flaps => Flaps – Up",
             "Electric Fuel Pump => Electric Fuel Pump – Off",
-            "Carburetor Heat => Carburetor Heat – Off",
+            "Carburetor Heat => Carb Heat – Off",
             "Strobes, Landing Light => Strobes, Ldg Light – Off",
             "Transponder => XPDR – VFR",
-            "Mixture => Mixture – Lean for Taxi"
+            "Mixture => Mixt. – Lean for Taxi"
           ]
         },
         "SECURING": {
@@ -310,7 +310,7 @@
           "lines": [
             "Electric Fuel Pump => Elec. Fuel Pump – Off",
             "ELT => ELT – Verify Silent (121.5)",
-            "Mixture => Mixture – Idle Cutoff",
+            "Mixture => Mixt. – Idle Cutoff",
             "Ignition => Ignition – Off, Key Out",
             "FPI: Keys => FPI: Keys – On Dash",
             "FPI: Tach => FPI: Tach – Record",
@@ -332,8 +332,8 @@
             "*Flaps => Flaps – As Situation Requires",
             "*Restart: Fuel => Restart: Fuel – Switch Tanks",
             "*Electric Fuel Pump => Electric Fuel Pump – On",
-            "*Mixture => Mixture – Rich",
-            "*Carburetor Heat => Carburetor Heat – On",
+            "*Mixture => Mixt. – Rich",
+            "*Carburetor Heat => Carb Heat – On",
             "*Primer => Primer – Locked",
             "*No Power => No Power – Power Off Landing"
           ]
@@ -345,11 +345,11 @@
             "*Airspeed => Airspeed – 73 KIAS (Best Glide)",
             "*Fuel Selector => Fuel Selector – Switch Tanks",
             "*Electric Fuel Pump => Electric Fuel Pump – On",
-            "*Mixture => Mixture – Rich",
-            "*Carburetor Heat => Carburetor Heat – On",
+            "*Mixture => Mixt. – Rich",
+            "*Carburetor Heat => Carb Heat – On",
             "*Engine Gauges => Engine Gauges – Check Cause",
             "*Primer => Primer – Locked",
-            "*Magnetos => Magnetos – L, R, Then Both",
+            "*Magnetos => Mags – L, R, Then Both",
             "Power Restored => Power Restored – Heat Off, Pump Off",
             "No Power => No Power – Power Off Landing"
           ]
@@ -366,7 +366,7 @@
             "*Ignition => Ignition – Off",
             "*Master Switch => Master Switch – Off",
             "*Fuel Selector => Fuel Selector – Off",
-            "*Mixture => Mixture – Idle Cutoff",
+            "*Mixture => Mixt. – Idle Cutoff",
             "*Seat Belts, Harness => Seat Belts, Harness – Tight",
             "*Passengers => Passengers – Brief",
             "*Doors => Doors – Unlatch"
@@ -377,7 +377,7 @@
           "color": "red",
           "lines": [
             "*Starter => Starter – Crank Engine",
-            "*Mixture => Mixture – Idle Cutoff",
+            "*Mixture => Mixt. – Idle Cutoff",
             "*Throttle => Throttle – Open",
             "*Electric Fuel Pump => Electric Fuel Pump – Off",
             "*Fuel Selector => Fuel Selector – Off",
@@ -389,13 +389,13 @@
           "color": "red",
           "lines": [
             "*Source Of Fire => Source Of Fire – Check",
-            "*Electrical (Smoke): Master => Electrical (Smoke): Master – Off",
+            "*Electrical (Smoke): Master => Elec. (Smoke): Master – Off",
             "*Vents => Vents – Open",
             "*Cabin Heat => Cabin Heat – Off",
             "*Landing~1 => Landing – ASAP",
             "*Engine: Fuel Selector => Engine: Fuel Selector – Off",
             "*Throttle => Throttle – Closed",
-            "*Mixture => Mixture – Idle Cutoff",
+            "*Mixture => Mixt. – Idle Cutoff",
             "*Electric Fuel Pump => Electric Fuel Pump – Off",
             "*Heater, Defroster => Heater, Defroster – Off",
             "*Master Switch => Master Switch – Off",
@@ -419,7 +419,7 @@
           "color": "yellow",
           "lines": [
             "Throttle => Throttle – Full Open",
-            "Carburetor Heat => Carburetor Heat – Off",
+            "Carburetor Heat => Carb Heat – Off",
             "Climb => Climb – Positive Rate",
             "Flaps => Flaps – Retract Slowly",
             "Airspeed => Airspeed – 79 KIAS"
@@ -429,8 +429,8 @@
           "from": "Carburetor Icing",
           "color": "blue",
           "lines": [
-            "Carburetor Heat => Carburetor Heat – Full on",
-            "Mixture => Mixture – Adjust for Smooth"
+            "Carburetor Heat => Carb Heat – Full on",
+            "Mixture => Mixt. – Adjust for Smooth"
           ]
         },
         "FLOODED START": {
@@ -440,9 +440,9 @@
             "Throttle => Throttle – Full Open",
             "Master Switch => Master Switch – On",
             "Electric Fuel Pump => Electric Fuel Pump – Off",
-            "Mixture => Mixture – Idle Cutoff",
+            "Mixture => Mixt. – Idle Cutoff",
             "Starter => Starter – Engage",
-            "When It Fires => When It Fires – Mixture Advance",
+            "When It Fires => When It Fires – Mixt. Advance",
             "Throttle~2 => Throttle – Retard",
             "Oil Pressure => Oil Pressure – Check"
           ]
@@ -453,7 +453,7 @@
           "lines": [
             "Ammeter => Ammeter – Check, Verify Inop",
             "If Zero: ALT Switch => If Zero: ALT Switch – Off",
-            "Electrical Load => Electrical Load – Reduce to Minimum",
+            "Electrical Load => Elec. Load – Reduce to Minimum",
             "ALT Circuit Breaker => ALT Circuit Breaker – Check, Reset",
             "ALT Switch => ALT Switch – On",
             "If Not Restored: ALT => If Not Restored: ALT – Off",
@@ -469,7 +469,7 @@
             "If Load Reduced => If Load Reduced – Reduce to Minimum",
             "Landing~1 => Landing – As Soon as Practical",
             "If Not Reduced: ALT => If Not Reduced: ALT – Off",
-            "BATT Switch~2 => BATT Switch – As Required",
+            "BATT Switch~2 => BATT Switch – As Req'd",
             "Landing~2 => Landing – ASAP"
           ]
         },

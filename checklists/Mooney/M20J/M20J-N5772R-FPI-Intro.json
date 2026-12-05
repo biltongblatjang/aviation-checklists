@@ -63,10 +63,6 @@
           "title": "V Speeds (KIAS) Max Gr. Wt. 2,740 lb",
           "items": [
             {
-              "prompt": "LIMITS",
-              "type": "ITEM_TITLE"
-            },
-            {
               "prompt": "VNE 198 (red line)",
               "type": "ITEM_PLAINTEXT"
             },
@@ -83,7 +79,7 @@
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "VFE 115 (flaps extended)",
+              "prompt": "VFE 115 (full flaps 33°)",
               "type": "ITEM_PLAINTEXT"
             },
             {
@@ -91,36 +87,24 @@
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "VLO 132 down, 107 up (gear operating)",
+              "prompt": "VLO 132 down, 107 up",
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "STALL, WINGS LEVEL",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "VS Gear up, flaps 0: 61",
+              "prompt": "VS 61 (gear up)",
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "VS0 Gear down, flaps full: 54",
+              "prompt": "VS0 54",
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "TAKEOFF",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "VR 63 (62 max performance)",
+              "prompt": "VR 63 (62 max perf)",
               "type": "ITEM_PLAINTEXT"
             },
             {
               "prompt": "Gear up before 106",
               "type": "ITEM_PLAINTEXT"
-            },
-            {
-              "prompt": "CLIMB",
-              "type": "ITEM_TITLE"
             },
             {
               "prompt": "VX 69 (+1 per 5,000 ft)",
@@ -131,39 +115,23 @@
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "Normal climb 91 to 100",
+              "prompt": "Climb 91 to 100 (FPI practice: 100)",
               "type": "ITEM_PLAINTEXT"
-            },
-            {
-              "prompt": "FPI practice: 100",
-              "type": "ITEM_PLAINTEXT"
-            },
-            {
-              "prompt": "GLIDE",
-              "type": "ITEM_TITLE"
             },
             {
               "prompt": "VG 91 (gear, flaps up)",
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "APPROACH",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Normal approach 71",
+              "prompt": "Approach 71",
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "Max performance approach 65",
+              "prompt": "Max perf appr 65",
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "Power-off landing 71",
-              "type": "ITEM_PLAINTEXT"
-            },
-            {
-              "prompt": "Full flaps (33) below VFE 115",
+              "prompt": "Power off 71 (landing)",
               "type": "ITEM_PLAINTEXT"
             }
           ]
@@ -235,7 +203,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Annunciator / Gear Lights",
+              "prompt": "Annunciator, Gear Lights",
               "expectation": "TEST",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -244,7 +212,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Lights & Pitot Heat",
+              "prompt": "Lights, Pitot Heat",
               "expectation": "ON, CHECK, OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -299,11 +267,11 @@
             },
             {
               "prompt": "Wing Fuel Sump Drains",
-              "expectation": "DRAIN & CHECK",
+              "expectation": "DRAIN, CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Fuel Qty & Cap",
+              "prompt": "Fuel Qty, Cap",
               "expectation": "CHECK, SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -321,7 +289,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Pitot & Stall Vane",
+              "prompt": "Pitot, Stall Vane",
               "expectation": "COVER OFF, CLEAR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -330,7 +298,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Tie-Down & Chocks",
+              "prompt": "Tie-Down, Chocks",
               "expectation": "REMOVE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -344,7 +312,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Leading Edge, Wing Tip & Lights",
+              "prompt": "Leading Edge, Wing Tip, Lights",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -408,7 +376,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Fuselage & Tail Skin",
+              "prompt": "Fuselage, Tail Skin",
               "expectation": "CHECK, ICE FREE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -454,17 +422,17 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Leading Edge, Wing Tip & Lights",
+              "prompt": "Leading Edge, Wing Tip, Lights",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tie-Down & Chocks",
+              "prompt": "Tie-Down, Chocks",
               "expectation": "REMOVE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Fuel Qty & Cap",
+              "prompt": "Fuel Qty, Cap",
               "expectation": "CHECK, SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -479,7 +447,7 @@
             },
             {
               "prompt": "Wing Fuel Sump Drains",
-              "expectation": "DRAIN & CHECK",
+              "expectation": "DRAIN, CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -510,7 +478,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Cowl Fasteners & Flaps",
+              "prompt": "Cowl Fasteners, Flaps",
               "expectation": "SECURE, CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -530,7 +498,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Prop & Spinner",
+              "prompt": "Prop, Spinner",
               "expectation": "NICKS, CRACKS, SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -543,18 +511,18 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Air Inlets & Filter",
+              "prompt": "Air Inlets, Filter",
               "expectation": "CLEAR, PLUGS OUT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Ram Air Door",
-              "expectation": "CLOSED & SECURE",
+              "expectation": "CLOSED, SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Landing Light",
-              "expectation": "CHECK LENS & BULB",
+              "expectation": "CHECK LENS, BULB",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -621,12 +589,12 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Seats & Belts",
+              "prompt": "Seats, Belts",
               "expectation": "ADJUST, LOCKED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cabin Heat & Defrost",
+              "prompt": "Cabin Heat, Defrost",
               "expectation": "PUSH OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -636,7 +604,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lights & Pitot Heat",
+              "prompt": "Lights, Pitot Heat",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -686,7 +654,7 @@
             },
             {
               "prompt": "Brakes",
-              "expectation": "HOLD / SET",
+              "expectation": "HOLD, SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -799,7 +767,7 @@
             },
             {
               "prompt": "Oil Pressure",
-              "expectation": "GREEN IN 30 SEC",
+              "expectation": "IN GREEN IN 30 SEC",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -873,7 +841,7 @@
             },
             {
               "prompt": "Oil Pressure",
-              "expectation": "GREEN IN 30 SEC",
+              "expectation": "IN GREEN IN 30 SEC",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -945,7 +913,7 @@
             },
             {
               "prompt": "Oil Pressure",
-              "expectation": "GREEN IN 30 SEC",
+              "expectation": "IN GREEN IN 30 SEC",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -966,7 +934,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Seat Belts / Harnesses",
+              "prompt": "Seat Belts, Harnesses",
               "expectation": "SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -990,7 +958,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Attitude & HDG Displays",
+              "prompt": "Attitude, HDG Displays",
               "expectation": "CHECK ALIGNED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -999,7 +967,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "ATIS / AWOS",
+              "prompt": "ATIS, AWOS",
               "expectation": "RECORD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1009,7 +977,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Heading Indicator / Compass",
+              "prompt": "Heading Indicator, Compass",
               "expectation": "ALIGNED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1118,7 +1086,7 @@
             },
             {
               "prompt": "Engine Gauges, Annunc",
-              "expectation": "GREEN",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1153,8 +1121,8 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Alternator / Volts",
-              "expectation": "CHECK LOAD & VOLTAGE",
+              "prompt": "Alternator, Volts",
+              "expectation": "CHECK LOAD, VOLTAGE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1171,8 +1139,8 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Oil Temp & Pressure",
-              "expectation": "GREEN",
+              "prompt": "Oil Temp, Pressure",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1284,7 +1252,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Roll & Pitch Override",
+              "prompt": "Roll, Pitch Override",
               "expectation": "SERVOS RESIST",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1389,8 +1357,8 @@
             },
             {"prompt": "Propeller", "expectation": "FULL FORWARD (HIGH RPM)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
-              "prompt": "Doors & Windows",
-              "expectation": "SECURED & LATCHED",
+              "prompt": "Doors, Windows",
+              "expectation": "SECURED, LATCHED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1444,7 +1412,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Landing Light / Strobe Light",
+              "prompt": "Landing Light, Strobe Light",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1477,7 +1445,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "MAP / RPM / Oil",
+              "prompt": "MAP, RPM, Oil",
               "expectation": "CHECK, GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1552,7 +1520,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "MAP / RPM / Oil",
+              "prompt": "MAP, RPM, Oil",
               "expectation": "CHECK, GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1576,7 +1544,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Landing Gear (Positive Rate & Clear)",
+              "prompt": "Landing Gear (Positive Rate, Clear)",
               "expectation": "UP",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1597,7 +1565,7 @@
           "items": [
             {
               "prompt": "Power",
-              "expectation": "26\" MAP / 2600 RPM",
+              "expectation": "26\" MAP, 2600 RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1624,13 +1592,13 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Engine Instruments / CHT",
+              "prompt": "Engine Instruments, CHT",
               "expectation": "CHECK, GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Cowl Flaps",
-              "expectation": "AS REQD, CHECK CHT",
+              "expectation": "AS REQUIRED, CHECK CHT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1697,7 +1665,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Landing / Rec Lights",
+              "prompt": "Landing, Rec Lights",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
@@ -1711,7 +1679,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "ATIS / AWOS",
+              "prompt": "ATIS, AWOS",
               "expectation": "RECORD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1721,8 +1689,8 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Avionics & Briefing",
-              "expectation": "SET & REVIEW",
+              "prompt": "Avionics, Briefing",
+              "expectation": "SET, REVIEW",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1838,8 +1806,8 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Seat Backs / Belts",
-              "expectation": "UPRIGHT / SECURE",
+              "prompt": "Seat Backs, Belts",
+              "expectation": "UPRIGHT, SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2025,8 +1993,8 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Strobes & Ldg Light",
-              "expectation": "OFF / AS REQD",
+              "prompt": "Strobes, Ldg Light",
+              "expectation": "OFF, AS REQUIRED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2227,10 +2195,10 @@
           "type": "ITEM_TITLE"
         },
             {
-          "prompt": "GTN 650 Approach",
-          "expectation": "LOAD & ACTIVATED",
-          "type": "ITEM_CHALLENGE_RESPONSE"
-        },
+              "prompt": "GTN 650 Approach",
+              "expectation": "LOAD, ACTIVATED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {
           "prompt": "LATERAL NAVIGATION (HDG / NAV)",
           "type": "ITEM_TITLE"
@@ -2268,7 +2236,7 @@
           "type": "ITEM_TITLE"
         },
             {
-              "prompt": "Pitch / VS",
+              "prompt": "Pitch, VS",
               "expectation": "ADJUST VIA CWS OR VS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -2304,10 +2272,10 @@
           "type": "ITEM_TITLE"
         },
             {
-          "prompt": "GTN 650 Approach",
-          "expectation": "LOAD & ACTIVATED",
-          "type": "ITEM_CHALLENGE_RESPONSE"
-        },
+              "prompt": "GTN 650 Approach",
+              "expectation": "LOAD, ACTIVATED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {
               "prompt": "GI 275 CDI",
               "expectation": "GPS (LPV) OR NAV1 (ILS)",
@@ -2340,7 +2308,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "GS / GP",
+              "prompt": "GS, GP",
               "expectation": "CAPTURE AT INTERCEPT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -2405,7 +2373,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Gear Unsafe / Down Lights",
+              "prompt": "Gear Unsafe, Down Lights",
               "expectation": "OUT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -2511,7 +2479,7 @@
           "title": "Low Oil Pressure",
           "items": [
             {
-              "prompt": "Oil Temperature & Pressure",
+              "prompt": "Oil Temperature, Pressure",
               "expectation": "MONITOR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -2672,12 +2640,12 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Radio / Avionics Master",
+              "prompt": "Radio, Avionics Master",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Master Switch (ALT & BAT)",
+              "prompt": "Master Switch (ALT, BAT)",
               "expectation": "OFF, THEN ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -2815,7 +2783,7 @@
             },
             {
               "prompt": "Door",
-              "expectation": "PULL SHUT & LATCH",
+              "expectation": "PULL SHUT, LATCH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
@@ -3091,7 +3059,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Seat Belts & Shoulder Harnesses",
+              "prompt": "Seat Belts, Shoulder Harnesses",
               "expectation": "SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -3195,7 +3163,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Cruise Power / RPM",
+              "prompt": "Cruise Power, RPM",
               "expectation": "SET, THEN LEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -3268,8 +3236,8 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Radio / ATC",
-              "expectation": "MAYDAY 121.5 / DECLARE",
+              "prompt": "Radio, ATC",
+              "expectation": "MAYDAY 121.5, DECLARE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -3283,7 +3251,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Seat Belts & Shoulder Harnesses",
+              "prompt": "Seat Belts, Shoulder Harnesses",
               "expectation": "SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -3354,7 +3322,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Seat Belts & Shoulder Harnesses",
+              "prompt": "Seat Belts, Shoulder Harnesses",
               "expectation": "SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -3437,7 +3405,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cabin Vents & Heat",
+              "prompt": "Cabin Vents, Heat",
               "expectation": "CLOSED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -3804,7 +3772,7 @@
             },
             {
               "prompt": "Door",
-              "expectation": "OPEN & EXIT AIRCRAFT",
+              "expectation": "OPEN, EXIT AIRCRAFT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -3833,7 +3801,7 @@
             },
             {
               "prompt": "Door",
-              "expectation": "OPEN & EXIT AIRCRAFT",
+              "expectation": "OPEN, EXIT AIRCRAFT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]

@@ -419,7 +419,7 @@
             },
             {
               "prompt": "Primer",
-              "expectation": "COLD: AS REQD, LOCK",
+              "expectation": "COLD: AS REQUIRED, LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -463,7 +463,7 @@
             },
             {
               "prompt": "Oil Pressure",
-              "expectation": "GREEN IN 30 SEC",
+              "expectation": "IN GREEN IN 30 SEC",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Overprimed or flooded: see Start (Flooded).", "type": "ITEM_WARNING"},
@@ -1003,7 +1003,7 @@
             },
             {
               "prompt": "Cowl Flaps",
-              "expectation": "AS REQD FOR CHT",
+              "expectation": "AS REQUIRED FOR CHT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1057,7 +1057,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "ENRICHEN AS REQD",
+              "expectation": "ENRICHEN AS REQUIRED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1871,7 +1871,7 @@
             },
             {
               "prompt": "Flaps",
-              "expectation": "AS REQD (40° ADVISED)",
+              "expectation": "AS REQUIRED (40° ADVISED)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1954,7 +1954,7 @@
             },
             {
               "prompt": "Flaps",
-              "expectation": "AS REQD (40° ADVISED)",
+              "expectation": "AS REQUIRED (40° ADVISED)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

@@ -575,7 +575,11 @@
               "expectation": "RETARD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Oil Pressure", "expectation": "GREEN IN 30 SEC", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Oil Pressure",
+              "expectation": "IN GREEN IN 30 SEC",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {"prompt": "START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -614,8 +618,16 @@
               "expectation": "APPLY SLOWLY",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Brakes", "expectation": "TESTED", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Steering", "expectation": "TESTED", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Brakes",
+              "expectation": "TEST",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Steering",
+              "expectation": "TEST",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {"prompt": "Flight Instruments", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Taxi Briefing",
@@ -658,7 +670,7 @@
             },
             {
               "prompt": "Oil Temperature, Pressure",
-              "expectation": "GREEN",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -740,7 +752,7 @@
             },
             {
               "prompt": "Belts (Empty Seats Too)",
-              "expectation": "FASTENED",
+              "expectation": "FASTEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
