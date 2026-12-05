@@ -1569,7 +1569,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tach hours: read the hour counter on the tachometer face. The last two digits are tenths and hundredths.",
+              "prompt": "Tach hours: read the hour counter on the tachometer face.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The last two digits are tenths and hundredths.",
               "type": "ITEM_NOTE"
             },
             {

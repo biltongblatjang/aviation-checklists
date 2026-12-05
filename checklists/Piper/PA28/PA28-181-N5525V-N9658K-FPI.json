@@ -81,7 +81,7 @@
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "N9658K: fly the inner (knot) ring. MPH in brackets is 58K's outer ring and arcs (VB-760).",
+              "prompt": "Speeds are KIAS with N9658K's MPH in brackets. N9658K: fly the inner (knot) ring; MPH matches its outer ring.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -135,7 +135,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "25V: hold Hours (L) on the Horizon digital tach. 58K: hour counter on the tachometer.",
+              "prompt": "25V: Horizon digital tach: hold Hours (L) for whole hours.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "58K tach hours: read the hour counter on the tachometer face.",
               "type": "ITEM_NOTE"
             },
             {"prompt": "Fuel Quantity", "expectation": "NOTE GAUGES", "type": "ITEM_CHALLENGE_RESPONSE"},
@@ -474,7 +478,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Sky-Tec placard: crank 10 sec max, 20 sec cool, 6 tries, then 30 min.",
+              "prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1250,7 +1254,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "25V: hold Hours (L) on the Horizon digital tach. 58K: hour counter on the tachometer.",
+              "prompt": "25V: Horizon digital tach: hold Hours (L) for whole hours.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "58K tach hours: read the hour counter on the tachometer face.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1546,7 +1554,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Steps per the 58K placard. No POH correction: expect small airspeed and altitude errors.",
+              "prompt": "The POHs give no alternate static correction: expect small errors in airspeed and altitude.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1570,7 +1578,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Rocker OFF or pull the AP breaker. Overpower at either wheel (POH Supplement 3).",
+              "prompt": "AutoControl IIIB: rocker OFF or pull the AP breaker (25V S/N is in range). Overpower at either wheel (Supplement 3).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1954,7 +1962,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Switch is above the ignition key (POH Supplement 4).",
+              "prompt": "ELEC PITCH TRIM PUSH-ON/OFF switch: above the ignition key. Overpower at either wheel (POH Supplement 4).",
               "type": "ITEM_NOTE"
             }
           ]

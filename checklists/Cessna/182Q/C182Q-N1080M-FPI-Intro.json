@@ -313,7 +313,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tach time: EIS outer knob to the Summary page, Timers, TACH. It should match the last logbook entry.",
+              "prompt": "Tach time: EIS outer knob to the Summary page, Timers, TACH.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "It should match the last logbook entry.",
               "type": "ITEM_NOTE"
             },
             {
@@ -662,7 +666,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Sky-Tec starter placard: crank 10 seconds max, cool 20 seconds between tries, up to 6 tries, then cool 30 minutes.",
+              "prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.",
               "type": "ITEM_NOTE"
             },
             {
@@ -943,7 +947,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "EIS: outer knob CHT/EGT, inner knob Normalized (GI 275 AFMS). On one magneto, every EGT should rise.",
+              "prompt": "EIS: outer knob CHT/EGT, inner knob Normalized (GI 275 AFMS).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "On one magneto, every EGT should rise.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1971,7 +1979,11 @@
               "type": "ITEM_TITLE"
             },
             {
-              "prompt": "Control and throttle locks are not normally fitted in the hangar. Fit them on the ramp, away and overnight.",
+              "prompt": "Locks: ramp, away and overnight.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Control and throttle locks are not normally fitted in the hangar.",
               "type": "ITEM_NOTE"
             },
             {

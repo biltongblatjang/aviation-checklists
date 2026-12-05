@@ -105,7 +105,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Horizon digital tach: hold Hours (L).",
+              "prompt": "Horizon digital tach: hold Hours (L) for whole hours.",
               "type": "ITEM_NOTE"
             },
             {"prompt": "Fuel Quantity Indicators", "expectation": "MATCH VISUAL", "type": "ITEM_CHALLENGE_RESPONSE"},
@@ -168,7 +168,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI rule: at LVK, 25 gal/side (wing gauges). No top-off.",
+              "prompt": "FPI rule: at LVK, refuel to 25 gal/side using wing gauges.",
               "type": "ITEM_NOTE"
             },
             {
@@ -192,7 +192,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Pitot drain: left wing, forward bottom skin, outboard of root. Static drain: just aft of left wing.",
+              "prompt": "Pitot drain: bottom of the left wing, just outboard of the root. Static drain: just aft of the left wing.",
               "type": "ITEM_NOTE"
             },
             {
@@ -479,7 +479,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Expect GEAR DOWN, L/R FUEL LOW, VOLTS flashing. Ignore VAC.",
+              "prompt": "Test: GEAR DOWN and L/R FUEL LOW on, VOLTS flashing. Ignore the VAC light.",
               "type": "ITEM_NOTE"
             },
             {"prompt": "BEFORE START COMPLETE", "type": "ITEM_TITLE"}
@@ -529,7 +529,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Starter placard: crank 10 sec max, 20 sec cool, 6 tries, then 30 min.",
+              "prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.",
               "type": "ITEM_NOTE"
             },
             {
@@ -564,7 +564,7 @@
           "title": "Start (Warm)",
           "items": [
             {
-              "prompt": "Shutdown leaves throttle at 1100 RPM (< 1/4 in): do not touch.",
+              "prompt": "If the last shutdown was for a warm start, the throttle is already set for 1100 RPM (under 1/4 in): leave it.",
               "type": "ITEM_NOTE"
             },
             {"prompt": "Recog Lights", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
@@ -584,7 +584,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Starter placard: crank 10 sec max, 20 sec cool, 6 tries, then 30 min.",
+              "prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.",
               "type": "ITEM_NOTE"
             },
             {
@@ -614,7 +614,10 @@
         {
           "title": "Start (Flooded)",
           "items": [
-            {"prompt": "After a failed start with too much fuel.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "Use after a failed start with too much fuel.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Boost Pump",
               "expectation": "OFF",
@@ -737,7 +740,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Fuel Selector - do not switch tank",
+              "prompt": "FPI practice: no tank switch at the run-up or before takeoff.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1450,7 +1453,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Horizon digital tach: hold Hours (L).",
+              "prompt": "Horizon digital tach: hold Hours (L) for whole hours.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1667,7 +1670,7 @@
           "title": "Failure to Retract Landing Gear Electrically",
           "items": [
             {
-              "prompt": "Indication: GR SAFETY BY PASS light, both gear lights, horn.",
+              "prompt": "Indication: GR SAFETY BY PASS annunciator, both gear annunciator lights illuminated and gear warning horn sounding.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1697,7 +1700,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "If no retraction, check floor manual extension lever position.",
+              "prompt": "If the gear still will not retract, check the manual extension lever on the floor is in its normal position.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1740,7 +1743,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "If smooth on one mag, adjust power and continue.",
+              "prompt": "R, then L, then BOTH. If the roughness clears on one magneto, adjust power and continue (POH).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1794,7 +1797,7 @@
           "title": "High Oil Temperature",
           "items": [
             {
-              "prompt": "High temp with normal pressure may be a faulty gauge or thermocouple.",
+              "prompt": "High oil temperature usually comes with falling oil pressure. If pressure stays normal, suspect the gauge or sensor.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1823,7 +1826,7 @@
           "title": "Engine Driven Fuel Pump Failure",
           "items": [
             {
-              "prompt": "Likely if engine runs only with boost pump ON. Move controls smoothly: lean when reducing power, enrich when adding.",
+              "prompt": "Likely if the engine runs only with the boost pump ON. Move controls smoothly and set the mixture for smooth running.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1950,7 +1953,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tripped alternator breaker means a shorted circuit: reset once at most. If it fails, pull the field breaker, shed loads, land ASAP.",
+              "prompt": "A tripped main alternator breaker means a short: reset it once only. If it trips again, pull the alternator field breaker.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Shed non-essential loads and land as soon as practical.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1963,7 +1970,7 @@
           "title": "Static Source Blocked",
           "items": [
             {
-              "prompt": "Use if normal static is blocked. Airspeed, altimeter and VSI then read cabin pressure.",
+              "prompt": "Alternate static senses cabin pressure for the airspeed, altimeter and VSI.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1986,7 +1993,7 @@
               "type": "ITEM_WARNING"
             },
             {
-              "prompt": "Have a passenger hold the door in the flare if practicable.",
+              "prompt": "If practicable, have a passenger hold the door during the landing flare.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2043,7 +2050,7 @@
               "type": "ITEM_WARNING"
             },
             {
-              "prompt": "Pull T-Handle 1-2 in slowly to engage the drive shaft.",
+              "prompt": "Slowly pull the T-handle 1 to 2 in so the clutch engages the drive shaft.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2052,7 +2059,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Repeat until gear down and locked. Stop when resistance is felt.",
+              "prompt": "Return the handle after each pull. Stop when resistance is felt (POH).",
               "type": "ITEM_NOTE"
             },
             {
@@ -2076,7 +2083,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Needs maintenance before electrical gear use.",
+              "prompt": "Malfunction of the landing gear requires maintenance inspection and repair before the electrical system is used.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -2225,7 +2232,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Gear DOWN: paved or smooth. UP: rough, soft, trees.",
+              "prompt": "Gear DOWN on a runway or smooth surface. Gear UP on rough fields, soft ground or trees.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2347,7 +2354,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No restart: best glide, then Forced Landing Without Power.",
+              "prompt": "If the engine does not restart, establish best glide speed and proceed to Forced Landing Without Power.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -2439,7 +2446,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Gear DOWN: paved or smooth. UP: rough, soft, trees.",
+              "prompt": "Gear DOWN on a runway or smooth surface. Gear UP on rough fields, soft ground or trees.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2571,7 +2578,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "If fire persists: faster glide, cowl flaps open, power-off landing. No restart.",
+              "prompt": "Fire still burning: increase glide speed and open cowl flaps for airflow. Plan a power-off landing. Do not restart.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2712,7 +2719,7 @@
               "type": "ITEM_WARNING"
             },
             {
-              "prompt": "Max altitude loss: cruise/climb/descent 400 ft; maneuvering/approach 90 ft.",
+              "prompt": "Max altitude loss from an autopilot malfunction: cruise, climb or descent 400 ft; maneuvering or approach 90 ft.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -2780,7 +2787,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "2,000+ fpm at 195 KIAS (gear, flaps up) or 132 KIAS (gear down). 132 is steeper, smoother, lower workload.",
+              "prompt": "2,000 fpm or more: clean at 195 KIAS, or gear down at 132 KIAS. At 132 the path is steeper, smoother and easier.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -2821,7 +2828,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Hold anti-spin controls until rotation stops.",
+              "prompt": "Hold the anti-spin controls until rotation stops.",
               "type": "ITEM_NOTE"
             },
             {

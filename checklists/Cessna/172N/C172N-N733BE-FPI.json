@@ -233,7 +233,10 @@
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Nose tire 31 psi (5.00-5) or 26 psi (6.00-6), POH 8-12.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "Tires: mains 29 psi; nose 31 psi (5.00-5) or 26 psi (6.00-6) (POH 8-12).",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Nose Tie-Down",
               "expectation": "REMOVE",
@@ -395,7 +398,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Starter placard: crank 10 sec max, 20 sec cool, 6 tries, then 30 min.",
+              "prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1075,7 +1078,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tach hours: read the hour counter on the tachometer.",
+              "prompt": "Tach hours: read the hour counter on the tachometer face.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1117,7 +1120,7 @@
               "type": "ITEM_TITLE"
             },
             {
-              "prompt": "Shelter: every time. It is open to the wind.",
+              "prompt": "The shelter is open to the wind: fit everything below every time, as on the ramp.",
               "type": "ITEM_NOTE"
             },
             {

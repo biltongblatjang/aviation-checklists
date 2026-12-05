@@ -469,7 +469,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Limit cranking to 30 seconds with a 2 minute rest.",
+              "prompt": "No oil pressure in 30 seconds: shut down. Limit cranking to 30 seconds with a 2 minute rest.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1243,7 +1243,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tach hours: read the hour counter on the tachometer.",
+              "prompt": "Tach hours: read the hour counter on the tachometer face.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1290,7 +1290,7 @@
               "type": "ITEM_TITLE"
             },
             {
-              "prompt": "Shelter: every time. It is open to the wind.",
+              "prompt": "The shelter is open to the wind: fit everything below every time, as on the ramp.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1583,7 +1583,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "If fitted (TBC). Altimeter error under 50 ft unless placarded (POH 7.21).",
+              "prompt": "If fitted (TBC). Altimeter error is under 50 ft unless placarded (POH 7.21).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1971,7 +1971,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Trim switch: above the ignition switch (POH Supplement 1). Location to be confirmed.",
+              "prompt": "Trim ON/OFF switch: POH Supplement 1 puts it above the ignition switch.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The plane captain reports a white push button under the left side of the panel. To be confirmed.",
               "type": "ITEM_NOTE"
             }
           ]

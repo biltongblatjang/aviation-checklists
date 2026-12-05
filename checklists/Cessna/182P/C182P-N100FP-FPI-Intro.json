@@ -202,7 +202,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tach: hold Hours (L) to see whole hours. On release the fraction shows for 5 seconds (P-1000 manual).",
+              "prompt": "Horizon digital tach: hold Hours (L) for whole hours.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "On release the fraction shows for 5 seconds (P-1000 manual).",
               "type": "ITEM_NOTE"
             },
             {
@@ -436,7 +440,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI rule: add 1 qt when the level falls to 9. Keep 2 qt in the baggage area and replace one if you use it.",
+              "prompt": "FPI rule: add 1 qt when the level falls to 9. Keep 2 qt in the baggage area.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Replace a spare quart if you use one.",
               "type": "ITEM_NOTE"
             },
             {
@@ -576,7 +584,15 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "No start: prime 2 or 3 strokes (OM: 1 to 6 by temperature, throttle 1/2 in). Lock the primer IN.",
+              "prompt": "FPI practice, cold start: no prime, 1 or 2 throttle pumps, throttle open about 1/4 in.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "No start: prime 2 or 3 strokes. Lock the primer IN.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "OM: 1 to 6 strokes by temperature, throttle 1/2 in.",
               "type": "ITEM_NOTE"
             },
             {
@@ -744,7 +760,11 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "In flight, correct REM only to a figure you can support; else plan on time and gauges.",
+              "prompt": "The FS-450 only subtracts fuel used from what you enter: check the tanks every flight.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Buttons: STEP left, AUTO right.",
               "type": "ITEM_NOTE"
             },
             {
@@ -889,7 +909,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Hold LF about 5 s for Normalize; tap STEP to stop the scan. Hold LF again for percentage view before changing power.",
+              "prompt": "Hold LF about 5 seconds for Normalize.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Tap STEP to stop the scan. Hold LF again for percentage view before changing power.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1232,7 +1256,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lean for power and smoothness (OM). Keep hottest CHT under 380°F (FPI): nose down, cowl flaps open, enrich.",
+              "prompt": "Lean for power and smoothness (OM). Keep hottest CHT under 380°F (FPI).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "If hot: nose down, cowl flaps open, enrich.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1798,7 +1826,11 @@
               "expectation": "RECORD"
             },
             {
-              "prompt": "Tach: hold Hours (L) to see whole hours. On release the fraction shows for 5 seconds (P-1000 manual).",
+              "prompt": "Horizon digital tach: hold Hours (L) for whole hours.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "On release the fraction shows for 5 seconds (P-1000 manual).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1885,7 +1917,11 @@
               "type": "ITEM_TITLE"
             },
             {
-              "prompt": "Control and throttle locks are not normally fitted in the hangar. Fit them on the ramp, away and overnight.",
+              "prompt": "Locks: ramp, away and overnight.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Control and throttle locks are not normally fitted in the hangar.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1939,7 +1975,11 @@
           "title": "Carburetor Icing",
           "items": [
             {
-              "prompt": "Carb ice: the ICE ZONE light, or an unexplained MP drop then roughness. The governor holds RPM, so RPM does not drop.",
+              "prompt": "Carb ice: the ICE ZONE light, or an unexplained MP drop then roughness.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The governor holds RPM, so RPM does not drop.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2144,7 +2184,11 @@
           "title": "Alternator and Main Battery Failure (FPI)",
           "items": [
             {
-              "prompt": "Signs: steady ammeter discharge or the LOW VOLTAGE light (not in the 1975 manual). The battery lasts a limited time.",
+              "prompt": "Signs: steady ammeter discharge or the LOW VOLTAGE light.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The LOW VOLTAGE light is not in the 1975 manual. The battery lasts a limited time.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2204,7 +2248,11 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "AUX INST AIR toggle: below and left of the pilot's yoke entry. The VACUUM light's trigger is undocumented.",
+              "prompt": "AUX INST AIR toggle: below and left of the pilot's yoke entry.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The VACUUM light's trigger is undocumented.",
               "type": "ITEM_NOTE"
             },
             {

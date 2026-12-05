@@ -273,7 +273,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No tire gauge on board: ask line service. POH (Section 8): mains 29 psi; nose 31 psi (5.00-5) or 26 psi (6.00-6).",
+              "prompt": "Tires: mains 29 psi; nose 31 psi (5.00-5) or 26 psi (6.00-6) (POH 8-12).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "No tire gauge on board: ask line service.",
               "type": "ITEM_NOTE"
             },
             {
@@ -515,7 +519,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Sky-Tec starter placard: crank 10 seconds max, cool 20 seconds between tries, up to 6 tries, then cool 30 minutes.",
+              "prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1180,7 +1184,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Placard: avoid slips with flaps extended. POH: avoid steep slips above 20° flaps (elevator oscillation).",
+              "prompt": "Placard: avoid slips with flaps extended.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "POH: avoid steep slips above 20° flaps (elevator oscillation).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1354,6 +1362,10 @@
             },
             {
               "prompt": "Tach hours: read the hour counter on the tachometer face.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The last two digits are tenths and hundredths.",
               "type": "ITEM_NOTE"
             },
             {

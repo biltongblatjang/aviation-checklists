@@ -20,7 +20,7 @@
           "title": "V Speeds (MPH IAS) MGW 2,950 lb",
           "items": [
             {
-              "prompt": "MPH, not knots (N1080M reads knots).",
+              "prompt": "N100FP reads MPH, not knots (N1080M reads knots).",
               "type": "ITEM_NOTE"
             },
             {
@@ -52,7 +52,7 @@
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "VS, VS0 are estimates: the manual gives stall speeds in CAS only.",
+              "prompt": "VS and VS0 are estimates: the manual gives stall speeds only as calibrated airspeed.",
               "type": "ITEM_NOTE"
             },
             {
@@ -131,7 +131,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tach hours: hold Hours (L) on the Horizon digital tach.",
+              "prompt": "Horizon digital tach: hold Hours (L) for whole hours.",
               "type": "ITEM_NOTE"
             },
             {
@@ -329,7 +329,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI rule: add 1 qt at 9. Keep 2 qt in the baggage area.",
+              "prompt": "FPI rule: add 1 qt when the level falls to 9. Keep 2 qt in the baggage area.",
               "type": "ITEM_NOTE"
             },
             {
@@ -435,7 +435,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cold start: no prime, 1 or 2 pumps, throttle ¼ in. If it will not start, prime 2 or 3 strokes and lock the primer IN.",
+              "prompt": "FPI practice, cold start: no prime, 1 or 2 throttle pumps, throttle open about 1/4 in.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "No start: prime 2 or 3 strokes. Lock the primer IN.",
               "type": "ITEM_NOTE"
             },
             {
@@ -517,7 +521,11 @@
           "title": "FS-450 Fuel Totalizer (Power Up)",
           "items": [
             {
-              "prompt": "STEP left, AUTO right. It only knows what you tell it: check the tanks visually.",
+              "prompt": "The FS-450 only subtracts fuel used from what you enter: check the tanks every flight.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Buttons: STEP left, AUTO right.",
               "type": "ITEM_NOTE"
             },
             {
@@ -566,7 +574,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "REM wrong: hold STEP and AUTO together 5 seconds, then re-enter fuel.",
+              "prompt": "Missed the prompt or REM wrong: hold STEP and AUTO 5 seconds, then enter fuel.",
               "type": "ITEM_NOTE"
             },
             {
@@ -580,7 +588,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tap STEP silences an alarm for 10 minutes. Hold STEP until OFF to silence it for the flight.",
+              "prompt": "Tap STEP: alarm silenced 10 min. Hold STEP to OFF: silenced for the flight (FS-450 AFMS).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -681,7 +689,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Hold LF about 5 seconds until Normalize shows.",
+              "prompt": "Hold LF about 5 seconds for Normalize.",
               "type": "ITEM_NOTE"
             },
             {
@@ -943,7 +951,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lean as required. Keep hottest CHT below 380°F.",
+              "prompt": "Lean for power and smoothness (OM). Keep hottest CHT under 380°F (FPI).",
               "type": "ITEM_NOTE"
             },
             {
@@ -992,7 +1000,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Full rich. Lean below 65% power (FPI). Watch CHT; lower the nose to 90 or more if it rises.",
+              "prompt": "Full rich. Lean below 65% power (FPI). Watch CHT in a slow climb and lower the nose to 90 or more if it rises.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1021,7 +1029,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lean only below 65% power (FPI). Peak EGT at 55% or less. No lean of peak.",
+              "prompt": "FPI rule: lean in cruise only below 65% power; peak EGT only at 55% or less; never lean of peak.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1045,7 +1053,7 @@
           "title": "Leaning (EDM-700 LeanFind)",
           "items": [
             {
-              "prompt": "STEP left, LF right. Peak only at 55% power or less (FPI: below 65%).",
+              "prompt": "Buttons: STEP (left), LF (right). Lean only at 55% power or less for peak (FPI: below 65% power).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1430,7 +1438,7 @@
               "expectation": "RECORD"
             },
             {
-              "prompt": "Tach hours: hold Hours (L) on the Horizon digital tach.",
+              "prompt": "Horizon digital tach: hold Hours (L) for whole hours.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1548,7 +1556,11 @@
           "title": "Carburetor Icing",
           "items": [
             {
-              "prompt": "ICE ZONE light or a manifold pressure drop means carb ice. RPM stays constant.",
+              "prompt": "Carb ice: the ICE ZONE light, or an unexplained MP drop then roughness.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The governor holds RPM, so RPM does not drop.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1577,7 +1589,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Use the minimum heat that prevents ice and lean slightly for smoothness.",
+              "prompt": "If you must keep heat on in cruise, use the minimum that prevents ice and lean slightly for smoothness (OM).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1617,7 +1629,7 @@
           "items": [
             {"prompt": "Oil Temperature", "expectation": "WATCH FOR RISE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
-              "prompt": "Low pressure with normal temperature may be the gauge or relief valve. Land to inspect.",
+              "prompt": "Low pressure, normal temperature: may be the gauge or relief valve. Land at the nearest airport to inspect.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1646,7 +1658,7 @@
           "title": "EDM-700 Alarm (Flashing)",
           "items": [
             {
-              "prompt": "EDM and gauge red lines (CHT about 450°F) are too high. FPI rule: hottest CHT below 380°F, redline 400°F.",
+              "prompt": "Red lines (CHT about 450°F) are too high: fly hottest CHT below 380°F, redline 400°F (Checkout Form).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1690,7 +1702,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Never silence CHT or OIL blind. Avoid pressing both buttons (programming) in flight. Report repeat alarms.",
+              "prompt": "Know the cause before silencing. Holding both buttons opens programming: avoid in flight. Write up repeat alarms.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1699,7 +1711,7 @@
           "title": "Excessive Charge (High Voltage)",
           "items": [
             {
-              "prompt": "OVER VOLTAGE light (HIGH VOLTAGE in the manual): the sensor trips the alternator at about 16 V.",
+              "prompt": "Over-voltage near 16 V shuts the alternator down and lights OVER VOLTAGE (manual: HIGH VOLTAGE).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1733,7 +1745,7 @@
           "title": "Alternator and Main Battery Failure",
           "items": [
             {
-              "prompt": "Signs: continuous discharge or LOW VOLTAGE light.",
+              "prompt": "Signs: steady ammeter discharge or the LOW VOLTAGE light.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1752,7 +1764,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "EMERG AVIONICS (console, guard cover) powers the main bus about 30 minutes. Leave the main battery switch ON.",
+              "prompt": "Second battery: about 30 min of essential equipment (maintenance briefing). Leave the battery switch ON.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "EMERGENCY AVIONICS switch, guarded, center console next to the A/P and FAN breakers.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1781,7 +1797,7 @@
           "title": "Vacuum Failure",
           "items": [
             {
-              "prompt": "AUX INST AIR: panel toggle below and left of the pilot's yoke panel entry.",
+              "prompt": "AUX INST AIR toggle: below and left of the pilot's yoke entry.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1805,7 +1821,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Treat attitude and heading indicators as unreliable until suction is normal.",
+              "prompt": "Suction low: distrust attitude and heading. Fly the other instruments and land at the nearest suitable airport.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1819,7 +1835,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Reads high in cruise, low on approach: max 6 MPH, 50 ft (Owner's Manual 7-2).",
+              "prompt": "Reads high in climb and cruise, low on approach: at most 6 MPH and 50 ft (Owner's Manual 7-2).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1828,7 +1844,7 @@
           "title": "Autopilot Malfunction",
           "items": [
             {
-              "prompt": "S-TEC System 40/50, no REV button. Red AP disconnect on the left of the pilot's yoke. Panel AP toggle at far left.",
+              "prompt": "AP toggle with test position far left. Red button, left side of the pilot's yoke: AP disconnect.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2225,7 +2241,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Fire out and power needed: master ON, find the tripped breaker (do not reset), add equipment one at a time.",
+              "prompt": "Fire out and power needed: master ON, find the faulty breaker (no reset), then equipment on one at a time.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -2274,7 +2290,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Ice raises stall speed. Flaps can reduce elevator effectiveness with tail ice.",
+              "prompt": "1/4 in of ice raises the stall speed. With tail ice, flaps can reduce elevator effectiveness (OM).",
               "type": "ITEM_NOTE"
             }
           ]

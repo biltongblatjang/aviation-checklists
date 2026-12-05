@@ -194,7 +194,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tach: hold Hours (L) to see whole hours. On release the fraction shows for 5 seconds (P-1000 manual).",
+              "prompt": "Horizon digital tach: hold Hours (L) for whole hours.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "On release the fraction shows for 5 seconds (P-1000 manual).",
               "type": "ITEM_NOTE"
             },
             {
@@ -285,7 +289,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI rule: at LVK, refuel to 25 gal per side using the visual fuel gauges on the wing. Do not top off.",
+              "prompt": "FPI rule: at LVK, refuel to 25 gal/side using wing gauges.",
               "type": "ITEM_NOTE"
             },
             {
@@ -752,7 +756,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Sky-Tec placard: crank 10 seconds max, cool 20 seconds between tries, up to 6 tries, then cool 30 minutes.",
+              "prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.",
               "type": "ITEM_NOTE"
             },
             {
@@ -822,7 +826,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Sky-Tec placard: crank 10 seconds max, cool 20 seconds between tries, up to 6 tries, then cool 30 minutes.",
+              "prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.",
               "type": "ITEM_NOTE"
             },
             {
@@ -868,7 +872,11 @@
           "title": "Start (Flooded)",
           "items": [
             {
-              "prompt": "Use after a failed start with too much fuel. The Before Start checklist is already done.",
+              "prompt": "Use after a failed start with too much fuel.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The Before Start checklist is already done.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1042,7 +1050,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "POH selects the fullest tank before takeoff. FPI practice: choose it before taxi and do not switch again before takeoff.",
+              "prompt": "FPI practice: no tank switch at the run-up or before takeoff.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The POH selects the fullest tank before takeoff; FPI chooses it before taxi.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1884,11 +1896,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Maximum performance landing: 65 KIAS on final, full flaps, main wheels first, maximum braking without locking wheels.",
+              "prompt": "Max performance: 65 KIAS final, full flaps, brake max without locking.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Crosswind landing: approach above normal speed with full flaps (use 1/2 flaps if the crosswind component exceeds 12 KTS).",
+              "prompt": "Crosswind: approach faster, full flaps (1/2 flaps if crosswind > 12 KTS).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -2055,7 +2067,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Expecting a warm start (for example at the fuel pumps): shut down from 1100 RPM and leave the throttle there.",
+              "prompt": "Warm start expected: shut down from 1100 RPM, leave the throttle.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2088,7 +2100,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tach: hold Hours (L) to see whole hours. On release the fraction shows for 5 seconds (P-1000 manual).",
+              "prompt": "Horizon digital tach: hold Hours (L) for whole hours.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "On release the fraction shows for 5 seconds (P-1000 manual).",
               "type": "ITEM_NOTE"
             },
             {
@@ -2143,7 +2159,11 @@
               "type": "ITEM_TITLE"
             },
             {
-              "prompt": "Control and throttle locks are not normally fitted in the hangar. Fit them on the ramp, away and overnight.",
+              "prompt": "Locks: ramp, away and overnight.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Control and throttle locks are not normally fitted in the hangar.",
               "type": "ITEM_NOTE"
             },
             {

@@ -453,7 +453,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Starter placard: crank 10 sec max, 20 sec cool, 6 tries, then 30 min.",
+              "prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.",
               "type": "ITEM_NOTE"
             },
             {
@@ -563,7 +563,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Placard: STAY OFF BRAKES (do not ride them).",
+              "prompt": "Placard: STAY OFF BRAKES. Do not ride the brakes while taxiing.",
               "type": "ITEM_NOTE"
             },
             {
@@ -643,7 +643,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Outer knob to the CHT/EGT page, then inner knob to Normalized mode (GI 275 AFMS).",
+              "prompt": "EIS: outer knob CHT/EGT, inner knob Normalized (GI 275 AFMS).",
               "type": "ITEM_NOTE"
             },
             {
