@@ -1907,6 +1907,7 @@
               "expectation": "RUN 1700 RPM, FEW MIN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Then", "expectation": "SHUT DOWN, INSPECT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "If Not Started",
               "expectation": "KEEP CRANKING",
@@ -2007,11 +2008,6 @@
             {
               "prompt": "Master Switch",
               "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Doors",
-              "expectation": "UNLATCH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
@@ -2170,6 +2166,22 @@
           ]
         },
         {
+          "title": "Ditching",
+          "items": [
+            {"prompt": "Radio", "expectation": "MAYDAY ON 121.5", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Heavy Objects", "expectation": "SECURE OR JETTISON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Approach", "expectation": "WIND OR SWELLS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "High winds, heavy seas: into the wind. Light winds, heavy swells: parallel to the swells.", "type": "ITEM_NOTE"},
+            {"prompt": "Flaps, Power", "expectation": "40°, 300 FPM AT 70 MPH", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Cabin Doors", "expectation": "UNLATCH", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Touchdown", "expectation": "LEVEL, NO FLARE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Face", "expectation": "CUSHION WITH COAT", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Airplane", "expectation": "EVACUATE VIA DOORS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "If needed, open a window and flood the cabin so the doors will open.", "type": "ITEM_NOTE"},
+            {"prompt": "Life Vests, Raft", "expectation": "INFLATE", "type": "ITEM_CHALLENGE_RESPONSE"}
+          ]
+        },
+        {
           "title": "Engine Fire In Flight",
           "items": [
             {
@@ -2293,6 +2305,51 @@
               "prompt": "1/4 in of ice raises the stall speed. With tail ice, flaps can reduce elevator effectiveness (OM).",
               "type": "ITEM_NOTE"
             }
+          ]
+        },
+        {
+          "title": "180° Turn In Clouds",
+          "items": [
+            {"prompt": "Vacuum failure: only the turn coordinator is working (OM).", "type": "ITEM_NOTE"},
+            {"prompt": "Clock", "expectation": "NOTE TIME", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "At Next Half Minute", "expectation": "STD RATE LEFT TURN", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "After 60 Seconds", "expectation": "ROLL WINGS LEVEL", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Compass", "expectation": "CHECK RECIPROCAL", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Heading Corrections", "expectation": "RUDDER ONLY", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Altitude, Airspeed", "expectation": "CAUTIOUS ELEVATOR", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Keep hands off the control wheel. Steer with rudder.", "type": "ITEM_NOTE"}
+          ]
+        },
+        {
+          "title": "Emergency Let-Down Through Clouds",
+          "items": [
+            {"prompt": "Vacuum failure: only the turn coordinator is working (OM).", "type": "ITEM_NOTE"},
+            {"prompt": "Radio Clearance", "expectation": "OBTAIN IF POSSIBLE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Heading", "expectation": "EAST OR WEST", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Mixture", "expectation": "FULL RICH", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Carb Heat", "expectation": "FULL ON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Power", "expectation": "500 TO 800 FPM DOWN", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Elevator Trim", "expectation": "90 MPH", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Control Wheel", "expectation": "HANDS OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Turn Coordinator", "expectation": "CORRECT, RUDDER", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Rudder Trim", "expectation": "AS REQUIRED", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Compass", "expectation": "STOP TURN WITH RUDDER", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Clear of Clouds", "expectation": "RESUME CRUISE", "type": "ITEM_CHALLENGE_RESPONSE"}
+          ]
+        },
+        {
+          "title": "Spiral Dive Recovery",
+          "items": [
+            {"prompt": "Throttle", "expectation": "CLOSE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Wings", "expectation": "LEVEL, COORDINATED", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Align the turn coordinator airplane with the horizon reference line.", "type": "ITEM_NOTE"},
+            {"prompt": "Airspeed", "expectation": "SLOWLY TO 90 MPH", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Elevator Trim", "expectation": "90 MPH GLIDE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Control Wheel", "expectation": "HANDS OFF, RUDDER", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Rudder Trim", "expectation": "AS REQUIRED", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Carb Heat", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Engine", "expectation": "CLEAR OCCASIONALLY", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Clear of Clouds", "expectation": "CRUISE POWER", "type": "ITEM_CHALLENGE_RESPONSE"}
           ]
         },
         {

@@ -403,7 +403,7 @@
             "*Mixture => Mixt. – Idle Cutoff",
             "*Electric Fuel Pump => Electric Fuel Pump – Off",
             "*Heater, Defroster => Heater, Defroster – Off",
-            "*Master Switch => Master Switch – Off",
+            "*Master Switch => Master – Off if No Radio Needed",
             "*Landing~2 => Landing – Power Off Landing"
           ]
         },
@@ -904,7 +904,7 @@
             "*Mixture => Mixt. – Idle Cutoff",
             "*Electric Fuel Pump => Electric Fuel Pump – Off",
             "*Heater, Defroster => Heater, Defroster – Off",
-            "*Master Switch => Master Switch – Off",
+            "*Master Switch => Master – Off if No Radio Needed",
             "*Landing~2 => Landing – Power Off Landing"
           ]
         },

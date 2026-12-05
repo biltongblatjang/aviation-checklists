@@ -1722,6 +1722,7 @@
               "expectation": "OTHER TANK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "If Low Fuel Pressure", "expectation": "BOOST PUMP ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Mixture",
               "expectation": "READJUST FOR POWER",
@@ -2000,11 +2001,7 @@
               "prompt": "Only If No Return: Close At Safe Alt",
               "type": "ITEM_TITLE"
             },
-            {
-              "prompt": "Airspeed",
-              "expectation": "96 KIAS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Airspeed", "expectation": "95 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Pilot's Storm Window",
               "expectation": "OPEN",
@@ -2386,11 +2383,7 @@
               "expectation": "REDUCE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Throttle",
-              "expectation": "KEEP RPM < 2700",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
+            {"prompt": "Throttle", "expectation": "KEEP RPM < 2500", "type": "ITEM_CHALLENGE_RESPONSE"}
           ]
         },
         {
@@ -2751,10 +2744,8 @@
               "expectation": "OFF UNTIL ENGINE NORMAL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Avoid further icing conditions.",
-              "type": "ITEM_NOTE"
-            }
+            {"prompt": "Heading or Altitude", "expectation": "CHANGE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Turn back or change altitude to find air less conducive to icing.", "type": "ITEM_NOTE"}
           ]
         },
         {

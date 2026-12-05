@@ -311,8 +311,7 @@
             "*Fuel Selector => Fuel – Off",
             "*Ignition => Mags – Off",
             "*Flaps => Flaps – As Req'd (40°)",
-            "*Master Switch => Master – Off",
-            "*Doors => Unlatch Doors"
+            "*Master Switch => Master – Off"
           ]
         },
         "ENGINE FAILURE: RESTART": {

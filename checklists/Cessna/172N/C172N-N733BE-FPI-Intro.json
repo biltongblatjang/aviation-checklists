@@ -1632,6 +1632,14 @@
               "type": "ITEM_NOTE"
             }
           ]
+        },
+        {
+          "title": "Flat Main Tire",
+          "items": [
+            {"prompt": "Approach", "expectation": "NORMAL", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Touchdown", "expectation": "GOOD TIRE FIRST", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Hold the airplane off the flat tire as long as possible.", "type": "ITEM_NOTE"}
+          ]
         }
       ]
     },
@@ -1656,6 +1664,7 @@
               "expectation": "1700 RPM, FEW MIN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Then", "expectation": "SHUT DOWN, INSPECT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "If Not Started",
               "expectation": "THROTTLE FULL OPEN",
@@ -1681,11 +1690,9 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Airplane",
-              "expectation": "EVACUATE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Fire", "expectation": "EXTINGUISH", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Use the extinguisher, a wool blanket or dirt (POH).", "type": "ITEM_NOTE"},
+            {"prompt": "Fire Damage", "expectation": "INSPECT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "The aim is to draw flames and fuel into the engine.",
               "type": "ITEM_NOTE"
@@ -1945,6 +1952,27 @@
           ]
         },
         {
+          "title": "Ditching",
+          "items": [
+            {"prompt": "Radio", "expectation": "MAYDAY ON 121.5", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Heavy Objects", "expectation": "SECURE OR JETTISON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Collect folded coats to protect faces at touchdown.", "type": "ITEM_NOTE"},
+            {"prompt": "Approach", "expectation": "WIND OR SWELLS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "High winds, heavy seas: into the wind. Light winds, heavy swells: parallel to the swells.", "type": "ITEM_NOTE"},
+            {"prompt": "Wing Flaps", "expectation": "20° TO 30° (STC)", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "The basic POH says 20° to 40°. With the STC the maximum is 30°.", "type": "ITEM_NOTE"},
+            {"prompt": "Power", "expectation": "300 FPM DESCENT AT 55", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "No power: 65 flaps up, or 60 with 10° flaps.", "type": "ITEM_NOTE"},
+            {"prompt": "Cabin Doors", "expectation": "UNLATCH", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Touchdown", "expectation": "LEVEL, HOLD DESCENT", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Avoid a flare: height over water is hard to judge (POH).", "type": "ITEM_NOTE"},
+            {"prompt": "Face", "expectation": "CUSHION WITH COAT", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Airplane", "expectation": "EVACUATE VIA DOORS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "If needed, open a window and flood the cabin so the doors will open.", "type": "ITEM_NOTE"},
+            {"prompt": "Life Vests, Raft", "expectation": "INFLATE", "type": "ITEM_CHALLENGE_RESPONSE"}
+          ]
+        },
+        {
           "title": "Engine Fire In Flight",
           "items": [
             {
@@ -2055,6 +2083,15 @@
               "expectation": "AS SOON AS POSSIBLE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
+          ]
+        },
+        {
+          "title": "Wing Fire",
+          "items": [
+            {"prompt": "Nav Lights", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Pitot Heat", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Strobes", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Sideslip to keep flames away from the fuel tank and cabin. Land ASAP, flaps only as needed for final.", "type": "ITEM_NOTE"}
           ]
         },
         {

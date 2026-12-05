@@ -255,6 +255,7 @@
               "prompt": "Both drain valves are on the left lower side of the cabin, next to the pilot's seat (POH 7.21).",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Windows", "expectation": "CHECK, CLEAN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Baggage",
               "expectation": "SECURE, DOOR CLOSED",
@@ -327,6 +328,7 @@
               "prompt": "No tire gauge on board. POH pressures (8.23): nose 30 psi, mains 24 psi. Ask line service to top off.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Fresh Air Inlet", "expectation": "CLEAR", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "NOSE",
               "type": "ITEM_TITLE"
@@ -375,6 +377,7 @@
               "prompt": "FPI rule: add one quart when it falls to 5 quarts. Seat the dipstick properly.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Dipstick", "expectation": "PROPERLY SEATED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Fuel Strainer",
               "expectation": "DRAIN, CHECK",
@@ -419,6 +422,7 @@
               "expectation": "REMOVE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Fresh Air Inlet", "expectation": "CLEAR", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Pitot Cover",
               "expectation": "REMOVE",
@@ -443,6 +447,7 @@
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Fresh Air Inlet", "expectation": "CLEAR", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Stabilator, Trim Tab",
               "expectation": "FREE, CLEAR",
@@ -462,6 +467,7 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Cockpit Lighting", "expectation": "CHECK", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Lights, Pitot Heat",
               "expectation": "WORKING, THEN OFF",
@@ -2284,11 +2290,7 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Master Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Master Switch", "expectation": "OFF IF NO RADIO NEEDED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Landing",
               "expectation": "POWER OFF LANDING",

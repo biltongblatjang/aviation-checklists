@@ -191,6 +191,7 @@
               "prompt": "RIGHT WING",
               "type": "ITEM_TITLE"
             },
+            {"prompt": "Exterior", "expectation": "CHECK FOR DAMAGE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Wing, Control Surfaces",
               "expectation": "NO ICE, FROST",
@@ -246,6 +247,7 @@
               "expectation": "SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Inspection Covers", "expectation": "SECURE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Windshield",
               "expectation": "CLEAN",
@@ -272,6 +274,7 @@
               "expectation": "CHECK, ADD 1 QT AT 5",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Dipstick", "expectation": "PROPERLY SEATED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Fuel Strainer",
               "expectation": "DRAIN, CHECK",
@@ -1918,11 +1921,7 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Master Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Master Switch", "expectation": "OFF IF NO RADIO NEEDED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Landing",
               "expectation": "POWER OFF LANDING",

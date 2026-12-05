@@ -410,12 +410,13 @@
           "lines": [
             "*Cranking~1 => Cranking – Continue",
             "*If It Starts => If It Starts – 1700 RPM, Few Min",
+            "*Then => Then – Shut Down, Inspect",
             "*If Not Started => If Not Started – Throttle Full Open",
             "*Mixture => Mixt. – Idle Cutoff",
             "*Cranking~2 => Cranking – Continue",
             "*Fire Extinguisher => Fire Extinguisher – Obtain",
             "*Master, Ignition, Fuel => Master, Ignition, Fuel – Off",
-            "*Airplane => Airplane – Evacuate"
+            "*Fire => Fire – Extinguish"
           ]
         },
         "ENGINE FIRE: FLIGHT": {

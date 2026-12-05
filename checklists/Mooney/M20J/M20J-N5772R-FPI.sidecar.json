@@ -375,7 +375,7 @@
             "*Oil Pressure => Oil Pressure – Check",
             "*Propeller => Prop – Decrease if Able",
             "Airspeed => Airspeed – Reduce",
-            "Throttle~2 => Throttle – Keep RPM < 2700"
+            "Throttle~2 => Throttle – Keep RPM < 2500"
           ]
         },
         "FORCED LANDING": {

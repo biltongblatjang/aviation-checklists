@@ -164,6 +164,7 @@
               "expectation": "DRAIN, CLOSE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Windows", "expectation": "CHECK, CLEAN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Baggage",
               "expectation": "SECURE, DOOR CLOSED",
@@ -224,6 +225,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Tire, Brakes", "expectation": "CHECK, 24 PSI", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Fresh Air Inlet", "expectation": "CLEAR", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "NOSE",
               "type": "ITEM_TITLE"
@@ -264,6 +266,7 @@
               "expectation": "CHECK, ADD 1 QT AT 5",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Dipstick", "expectation": "PROPERLY SEATED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Fuel Strainer",
               "expectation": "DRAIN, CHECK",
@@ -304,6 +307,7 @@
               "expectation": "REMOVE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Fresh Air Inlet", "expectation": "CLEAR", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Pitot Cover",
               "expectation": "REMOVE",
@@ -328,6 +332,7 @@
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Fresh Air Inlet", "expectation": "CLEAR", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Stabilator, Trim Tab",
               "expectation": "FREE, CLEAR",
@@ -347,6 +352,7 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Cockpit Lighting", "expectation": "CHECK", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Lights, Pitot Heat", "expectation": "WORKING, THEN OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Stall Warning",
@@ -1923,11 +1929,7 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Master Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Master Switch", "expectation": "OFF IF NO RADIO NEEDED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Landing",
               "expectation": "POWER OFF LANDING",
