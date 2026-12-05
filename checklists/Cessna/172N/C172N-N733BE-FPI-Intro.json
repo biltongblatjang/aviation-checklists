@@ -946,7 +946,7 @@
               "expectation": "RETRACT AFTER CLEAR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "STC supplement: 10° flaps, lift off at 52 KIAS, 57 KIAS to the obstacle. Leave the flaps out until clear of the obstacle, then retract as you accelerate.", "type": "ITEM_NOTE"}
+            {"prompt": "STC supplement: 10° flaps, liftoff 52, obstacle 57 KIAS. Retract the flaps only once clear of the obstacle.", "type": "ITEM_NOTE"}
           ]
         },
         {
