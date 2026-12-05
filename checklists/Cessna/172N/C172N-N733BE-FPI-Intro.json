@@ -935,6 +935,7 @@
               "expectation": "SLIGHTLY TAIL LOW",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Liftoff", "expectation": "52 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Obstacle Speed",
               "expectation": "57 KIAS",
@@ -945,10 +946,7 @@
               "expectation": "RETRACT AFTER CLEAR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Use 10° flaps for short and soft fields. Leave them out until the obstacle is cleared, then retract as you accelerate.",
-              "type": "ITEM_NOTE"
-            }
+            {"prompt": "STC supplement: 10° flaps, lift off at 52 KIAS. Leave the flaps out until clear of the obstacle, then retract as you accelerate.", "type": "ITEM_NOTE"}
           ]
         },
         {
