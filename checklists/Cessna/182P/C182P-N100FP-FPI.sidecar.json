@@ -54,14 +54,17 @@
             "ENGINE FAILURE: TAKEOFF ROLL",
             "ENGINE FAILURE: AFTER TAKEOFF",
             "ENGINE FAILURE: RESTART",
-            "PRECAUTIONARY LANDING"
+            "PRECAUTIONARY LANDING",
+            "DITCHING"
           ],
           [
             "FORCED LANDING",
             "ENGINE FIRE: FLIGHT",
             "ELECTRICAL FIRE",
             "ENGINE FIRE: START",
-            "SPIN"
+            "SPIN",
+            "180° TURN IN CLOUDS",
+            "SPIRAL DIVE"
           ],
           [
             "CARB ICE",
@@ -586,6 +589,43 @@
             "Touchdown => Touchdown – Mains First",
             "Nose Wheel => Nose Wheel – Lower Gently",
             "Brakes => Brakes – Minimum"
+          ]
+        },
+        "DITCHING": {
+          "from": "Ditching",
+          "color": "red",
+          "lines": [
+            "Radio => Mayday – 121.5",
+            "Heavy Objects => Heavy Objects – Secure",
+            "Approach => Approach – Wind or Swells",
+            "Flaps, Power => Flaps 40°, 300 FPM at 70",
+            "Cabin Doors => Doors – Unlatch",
+            "Touchdown => Touchdown – Level",
+            "Airplane => Evacuate via Doors",
+            "Life Vests, Raft => Vests, Raft – Inflate"
+          ]
+        },
+        "180° TURN IN CLOUDS": {
+          "from": "180° Turn In Clouds",
+          "color": "red",
+          "lines": [
+            "Clock => Note Time",
+            "At Next Half Minute => Std Rate Left Turn",
+            "After 60 Seconds => Roll Wings Level",
+            "Compass => Check Reciprocal",
+            "Heading Corrections => Rudder Only"
+          ]
+        },
+        "SPIRAL DIVE": {
+          "from": "Spiral Dive Recovery",
+          "color": "red",
+          "lines": [
+            "Throttle => Throttle – Close",
+            "Wings => Wings Level, Coordinated",
+            "Airspeed => Slowly to 90",
+            "Elevator Trim => Trim for 90 Glide",
+            "Control Wheel => Hands Off, Rudder",
+            "Carb Heat => Carb Heat – On"
           ]
         }
       }

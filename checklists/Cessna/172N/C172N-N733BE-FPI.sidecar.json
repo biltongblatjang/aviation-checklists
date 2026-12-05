@@ -52,7 +52,10 @@
           [
             "ENGINE FAILURE: TAKEOFF ROLL",
             "ENGINE FAILURE: AFTER TAKEOFF",
-            "ENGINE FAILURE: RESTART"
+            "ENGINE FAILURE: RESTART",
+            "WING FIRE",
+            "FLAT MAIN TIRE",
+            "DITCHING"
           ],
           [
             "FORCED LANDING",
@@ -506,6 +509,39 @@
             "*Vents, Cabin Air, Heat => Vents, Heat – Closed",
             "*Fire Extinguisher => Extinguisher – Activate",
             "Landing => Land ASAP"
+          ]
+        },
+        "WING FIRE": {
+          "from": "Wing Fire",
+          "color": "red",
+          "lines": [
+            "Nav Lights => Nav Lights – Off",
+            "Pitot Heat => Pitot Heat – Off",
+            "Strobes => Strobes – Off",
+            "!Slip away from fire, land ASAP"
+          ]
+        },
+        "FLAT MAIN TIRE": {
+          "from": "Flat Main Tire",
+          "color": "yellow",
+          "lines": [
+            "Approach => Approach – Normal",
+            "Touchdown => Good Tire First, Hold Off Flat"
+          ]
+        },
+        "DITCHING": {
+          "from": "Ditching",
+          "color": "red",
+          "lines": [
+            "Radio => Mayday – 121.5",
+            "Heavy Objects => Heavy Objects – Secure",
+            "Approach => Approach – Wind or Swells",
+            "Wing Flaps => Flaps – 20° to 30°",
+            "Power => 300 FPM Descent at 55",
+            "Cabin Doors => Doors – Unlatch",
+            "Touchdown => Touchdown – Level",
+            "Airplane => Evacuate via Doors",
+            "Life Vests, Raft => Vests, Raft – Inflate"
           ]
         }
       }

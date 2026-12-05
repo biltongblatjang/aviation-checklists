@@ -1032,6 +1032,7 @@
               "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Nose gear travel is far less than on other club airplanes: plan wide turns taxiing and towing.", "type": "ITEM_NOTE"},
             {
               "prompt": "BEFORE TAXI COMPLETE",
               "type": "ITEM_TITLE"

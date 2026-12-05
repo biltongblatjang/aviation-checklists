@@ -54,7 +54,8 @@
             "ENGINE FAILURE: TAKEOFF ROLL",
             "ENGINE FAILURE: AFTER TAKEOFF",
             "ENGINE FAILURE: RESTART",
-            "FORCED LANDING"
+            "FORCED LANDING",
+            "DITCHING"
           ],
           [
             "ENGINE FIRE: FLIGHT",
@@ -68,7 +69,9 @@
             "HIGH VOLTAGE",
             "AMMETER DISCHARGE",
             "STATIC BLOCKED",
-            "ELEVATOR MISTRIM"
+            "ELEVATOR MISTRIM",
+            "WING FIRE",
+            "FLAT MAIN TIRE"
           ]
         ],
         "data": "N1080M DATA"
@@ -559,6 +562,40 @@
             "Control Wheel => Control Wheel – Grip Firmly",
             "AP DISC/TRIM INT => AP DISC – Press",
             "Elevator Trim => Trim – Re-trim By Wheel"
+          ]
+        },
+        "WING FIRE": {
+          "from": "Wing Fire",
+          "color": "red",
+          "lines": [
+            "Nav Lights => Nav Lights – Off",
+            "Strobes => Strobes – Off",
+            "Pitot Heat => Pitot Heat – Off",
+            "!Slip away from fire, land ASAP"
+          ]
+        },
+        "FLAT MAIN TIRE": {
+          "from": "Flat Main Tire",
+          "color": "yellow",
+          "lines": [
+            "Approach => Approach – Normal",
+            "Wing Flaps => Flaps – Full Down",
+            "Touchdown => Good Tire First, Hold Off Flat"
+          ]
+        },
+        "DITCHING": {
+          "from": "Ditching",
+          "color": "red",
+          "lines": [
+            "Radio => Mayday – 121.5",
+            "Heavy Objects => Heavy Objects – Secure",
+            "Approach => Approach – Wind or Swells",
+            "Wing Flaps => Flaps – 20° to 40°",
+            "Power => 300 FPM Descent at 60",
+            "Cabin Doors => Doors – Unlatch",
+            "Touchdown => Touchdown – Level",
+            "Airplane => Evacuate via Doors",
+            "Life Vests, Raft => Vests, Raft – Inflate"
           ]
         }
       }
