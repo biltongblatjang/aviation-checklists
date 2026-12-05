@@ -1380,6 +1380,7 @@
               "prompt": "Refuel if over 1 tach hour since last fill. Selector LEFT or RIGHT while refueling (POH), BOTH at preflight.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Use self-service fuel when available.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: Oil Level",
               "expectation": "CHECK, 2 QT SPARE",
@@ -1390,16 +1391,21 @@
               "expectation": "ENTRY MADE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Write clearly: name, refuel tach, final tach, oil level and oil added (FPI rule).", "type": "ITEM_NOTE"},
+            {"prompt": "Split flight: one line per pilot with their tach time, names bracketed.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: Squawks",
               "expectation": "SCHEDULEMASTER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI rule: damage or possible damage: tell the plane captain or Maintenance VP within 24 hours.", "type": "ITEM_NOTE"},
+            {"prompt": "Ground the airplane if needed: a sign in it and in ScheduleMaster. Call the next pilot about any problem.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: Cabin, Windshield",
               "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI rule: back at LVK, clean the windshield, leading edges and interior. Remove all trash.", "type": "ITEM_NOTE"},
             {
               "prompt": "Shelter, Ramp, Away or Overnight",
               "type": "ITEM_TITLE"

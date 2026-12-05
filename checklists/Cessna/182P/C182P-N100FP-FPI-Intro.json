@@ -3,7 +3,7 @@
     "name": "C182P",
     "makeAndModel": "Cessna Skylane 182P (C182)",
     "aircraftInfo": "N100FP-Intro",
-    "copyrightInfo": "© 2026 Flying Particles, Inc. For Flying Particles club use only. Expanded checklist for instruction based on the 1975 Cessna 182 Owner's Manual (in use for this 1974 airframe pending confirmation) and the FPI Cessna 182 Checkout Form rev. 11/18/2026"
+    "copyrightInfo": "© 2026 Flying Particles, Inc. For Flying Particles club use only. Expanded checklist for instruction based on the 1975 Cessna 182 Owner's Manual (in use for this 1974 airframe pending confirmation) and the FPI Cessna 182 Checkout Form rev. 11/20/2026"
   },
   "groups": [
     {
@@ -62,13 +62,14 @@
           "title": "Read Me First (Checkout Marks)",
           "items": [
             {
-              "prompt": "(FPI) on a title or item marks an entry on the 182P checkout form rev 11/18/2026",
+              "prompt": "(FPI) on a title or item marks an entry on the 182P checkout form rev 11/20/2026",
               "type": "ITEM_NOTE"
             },
             {
               "prompt": "All N100FP speeds are MPH.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Equipment: GNS 530W, nav/com 2, DME, ADF, EDM-700, FS-450 totalizer (familiarization sheet).", "type": "ITEM_NOTE"},
             {
               "prompt": "Hottest CHT below 380°F for extended periods, redline 400°F. The gauge red lines are too high to use.",
               "type": "ITEM_NOTE"
@@ -1898,11 +1899,14 @@
               "expectation": "SCHEDULEMASTER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI rule: damage or possible damage: tell the plane captain or Maintenance VP within 24 hours.", "type": "ITEM_NOTE"},
+            {"prompt": "Ground the airplane if needed: a sign in it and in ScheduleMaster. Call the next pilot about any problem.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: Cabin, Windshield",
               "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI rule: back at LVK, clean the windshield, leading edges and interior. Remove all trash.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: In LVK Hangar",
               "type": "ITEM_TITLE"

@@ -3,7 +3,7 @@
     "name": "PA28",
     "makeAndModel": "Piper Cherokee Warrior II PA-28-161",
     "aircraftInfo": "N2933A-Intro",
-    "copyrightInfo": "© 2026 Flying Particles, Inc. For Flying Particles club use only. Expanded checklist for instruction based on the 1979 Piper PA-28-161 Warrior II POH VB-1180 (required by STC SA00397NY) and the FPI Piper PA28 Checkout Form rev. 11/18/2026"
+    "copyrightInfo": "© 2026 Flying Particles, Inc. For Flying Particles club use only. Expanded checklist for instruction based on the 1979 Piper PA-28-161 Warrior II POH VB-1180 (required by STC SA00397NY) and the FPI Piper PA28 Checkout Form rev. 11/22/2026"
   },
   "groups": [
     {
@@ -63,7 +63,7 @@
           "title": "Read Me First (Checkout Marks)",
           "items": [
             {
-              "prompt": "(FPI) on a title or item marks an entry on the PA28 checkout form rev. 11/18/2026.",
+              "prompt": "(FPI) on a title or item marks an entry on the PA28 checkout form rev. 11/22/2026.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1601,6 +1601,7 @@
               "prompt": "Refuel if over 1 tach hour since last fill.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Use self-service fuel when available.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: Oil Level",
               "expectation": "CHECK, 2 QT SPARE",
@@ -1611,16 +1612,21 @@
               "expectation": "ENTRY MADE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Write clearly: name, refuel tach, final tach, oil level and oil added (FPI rule).", "type": "ITEM_NOTE"},
+            {"prompt": "Split flight: one line per pilot with their tach time, names bracketed.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: Squawks",
               "expectation": "SCHEDULEMASTER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI rule: damage or possible damage: tell the plane captain or Maintenance VP within 24 hours.", "type": "ITEM_NOTE"},
+            {"prompt": "Ground the airplane if needed: a sign in it and in ScheduleMaster. Call the next pilot about any problem.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: Cabin, Windshield",
               "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI rule: back at LVK, clean the windshield, leading edges and interior. Remove all trash.", "type": "ITEM_NOTE"},
             {
               "prompt": "Shelter, Ramp, Away or Overnight",
               "type": "ITEM_TITLE"

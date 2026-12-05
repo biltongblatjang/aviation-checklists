@@ -3,7 +3,7 @@
     "name": "C182Q",
     "makeAndModel": "Cessna Skylane 182Q (C182)",
     "aircraftInfo": "N1080M-Intro",
-    "copyrightInfo": "© 2026 Flying Particles, Inc. For Flying Particles club use only. Expanded checklist for instruction based on the 1978 Cessna Model 182Q POH (D1114-13), Garmin GFC 500 AFMS 190-02291-06 Rev. 8 (S/N 18266034, N1080M), Garmin GI 275 AFMS 190-02246-12 Rev. 8 (S/N 18266034, N1080M) and the FPI Cessna 182 Checkout Form and N1080M Familiarization Sheet rev. 11/18/2026"
+    "copyrightInfo": "© 2026 Flying Particles, Inc. For Flying Particles club use only. Expanded checklist for instruction based on the 1978 Cessna Model 182Q POH (D1114-13), Garmin GFC 500 AFMS 190-02291-06 Rev. 8 (S/N 18266034, N1080M), Garmin GI 275 AFMS 190-02246-12 Rev. 8 (S/N 18266034, N1080M) and the FPI Cessna 182 Checkout Form and N1080M Familiarization Sheet rev. 11/20/2026"
   },
   "groups": [
     {
@@ -63,7 +63,7 @@
           "title": "Read Me First (Checkout Marks)",
           "items": [
             {
-              "prompt": "(FPI) marks an entry on the C182 checkout form or N1080M familiarization sheet (rev. 11/18/2026).",
+              "prompt": "(FPI) marks an entry on the C182 checkout form or N1080M familiarization sheet (rev. 11/20/2026).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1957,16 +1957,21 @@
               "expectation": "ENTRY MADE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Write clearly: name, refuel tach, final tach, oil level and oil added (FPI rule).", "type": "ITEM_NOTE"},
+            {"prompt": "Split flight: one line per pilot with their tach time, names bracketed.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: Squawks",
               "expectation": "SCHEDULEMASTER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI rule: damage or possible damage: tell the plane captain or Maintenance VP within 24 hours.", "type": "ITEM_NOTE"},
+            {"prompt": "Ground the airplane if needed: a sign in it and in ScheduleMaster. Call the next pilot about any problem.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: Cabin, Windshield",
               "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI rule: back at LVK, clean the windshield, leading edges and interior. Remove all trash.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: In LVK Hangar",
               "type": "ITEM_TITLE"

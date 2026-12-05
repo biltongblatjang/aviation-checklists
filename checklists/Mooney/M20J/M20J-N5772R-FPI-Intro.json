@@ -544,6 +544,7 @@
               "expectation": "SECURED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Do not slam the baggage door (familiarization sheet).", "type": "ITEM_NOTE"},
             {
               "prompt": "Final Walkaround",
               "expectation": "COVERS, CHOCKS OFF",
@@ -1091,6 +1092,7 @@
               "prompt": "75°F minimum (needle off white dot).",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Limits (POH 2-5): 2700 RPM, CHT 475°F, oil 245°F, oil 25 to 100 psi, fuel 14 to 30 psi.", "type": "ITEM_NOTE"},
             {
               "prompt": "Throttle",
               "expectation": "1900 RPM",
@@ -2125,6 +2127,7 @@
               "prompt": "FPI rule: refuel after flight if more than 1 tach hour since the last fill (Owner-Operator Information Sheet).",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Use self-service fuel when available.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: Oil Level",
               "expectation": "CHECK, 2 QT SPARE",
@@ -2135,16 +2138,21 @@
               "expectation": "ENTRY MADE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Write clearly: name, refuel tach, final tach, oil level and oil added (FPI rule).", "type": "ITEM_NOTE"},
+            {"prompt": "Split flight: one line per pilot with their tach time, names bracketed.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: Squawks",
               "expectation": "SCHEDULEMASTER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI rule: damage or possible damage: tell the plane captain or Maintenance VP within 24 hours.", "type": "ITEM_NOTE"},
+            {"prompt": "Ground the airplane if needed: a sign in it and in ScheduleMaster. Call the next pilot about any problem.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: Cabin, Windshield",
               "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI rule: back at LVK, clean the windshield, leading edges and interior. Remove all trash.", "type": "ITEM_NOTE"},
             {
               "prompt": "FPI: In LVK Hangar",
               "type": "ITEM_TITLE"
@@ -2154,6 +2162,7 @@
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Watch the wing tip extensions on the hangar doors (familiarization sheet).", "type": "ITEM_NOTE"},
             {
               "prompt": "Ramp, Away or Overnight",
               "type": "ITEM_TITLE"
