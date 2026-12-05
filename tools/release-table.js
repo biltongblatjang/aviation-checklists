@@ -36,7 +36,7 @@ const rows = walk(root).map(p => path.relative(root, p))
     a.tails.localeCompare(b.tails) || (a.intro - b.intro));
 
 const out = [
-  '| Make | Aircraft | Model | Version | 4-col printable PDF | CSV spreadsheet | Garmin G3X™/GTN™ | Garmin Pilot™ | Jeppesen ForeFlight | Card (half-letter PDF) |',
+  '| Make | Aircraft | Model | Version | 4-col printable PDF | CSV spreadsheet | Garmin G3X™/GTN™ | Garmin Pilot™ | Jeppesen ForeFlight | Quick-reference card (2-sided, half letter) |',
   '| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |'];
 let last = null;
 for (const r of rows) {
