@@ -476,7 +476,7 @@
           "lines": [
             "Throttle~1 => Throttle – Full",
             "Carb Heat~1 => Carb Heat – Full on",
-            "Engine => Engine – Smooth",
+            "Engine => Engine – Rough, then Smooth",
             "Carb Heat~2 => Carb Heat – Off",
             "Throttle~2 => Throttle – Readjust"
           ]

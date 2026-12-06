@@ -869,7 +869,7 @@
               "expectation": "SLIGHTLY TAIL LOW",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Lift Off", "expectation": "49 KIAS AT 2,950 LB", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Lift Off", "expectation": "49 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Climb (Obstacle)",
               "expectation": "57 KIAS",
@@ -1453,11 +1453,7 @@
               "expectation": "FULL ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Engine",
-              "expectation": "SMOOTH",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Engine", "expectation": "ROUGH, THEN SMOOTH", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Carb Heat",
               "expectation": "OFF",

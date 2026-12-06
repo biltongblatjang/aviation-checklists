@@ -1257,7 +1257,7 @@
               "expectation": "SLIGHTLY TAIL LOW",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Lift Off", "expectation": "49 KIAS AT 2,950 LB", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Lift Off", "expectation": "49 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Lift off and 50 ft speeds are from the short field takeoff chart, Figure 5-4 (POH).", "type": "ITEM_NOTE"},
             {
               "prompt": "Climb (Obstacle) (FPI)",
@@ -2012,11 +2012,8 @@
               "expectation": "FULL ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Engine",
-              "expectation": "SMOOTH",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Engine", "expectation": "ROUGH, THEN SMOOTH", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Melting ice can make it run rough for a minute or two. Keep the heat on until smooth (PHAK Ch. 7).", "type": "ITEM_NOTE"},
             {
               "prompt": "Carb Heat",
               "expectation": "OFF",
