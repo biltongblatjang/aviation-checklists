@@ -651,6 +651,7 @@
               "expectation": "R, L | DROP 150, DIFF 50",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "EGTs (Each Mag)", "expectation": "ALL RISE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Propeller",
               "expectation": "CYCLE, RETURN FULL IN",

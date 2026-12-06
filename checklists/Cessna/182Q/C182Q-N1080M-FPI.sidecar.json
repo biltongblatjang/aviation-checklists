@@ -185,7 +185,7 @@
             "Cowl Flaps => Cowl Flaps – Open",
             "Throttle~1 => Throttle – 1700 RPM",
             "EIS~1 => EIS – CHT/EGT, Normalize",
-            "Magnetos => Mags – 150 Max, 50 Diff",
+            "Magnetos => Mags – 150 Max, 50 Diff, EGTs Rise",
             "Propeller => Prop – Cycle, Full In",
             "Carb Heat => Carb Heat – Check, Cold",
             "Engine Monitor => EIS – Check, Green",

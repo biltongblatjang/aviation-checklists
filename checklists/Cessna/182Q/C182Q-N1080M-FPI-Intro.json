@@ -951,22 +951,12 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "On one magneto, every EGT should rise.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "This checks the health of every spark plug and lead.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Magnetos",
               "expectation": "R, L | DROP 150, DIFF 50",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "A column that drops or does not rise points to a fouled plug or a lead problem.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "EGTs (Each Mag)", "expectation": "ALL RISE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Technique: on each magneto every EGT should rise. One that drops or does not rise points to a fouled plug or lead.", "type": "ITEM_NOTE"},
             {
               "prompt": "Propeller",
               "expectation": "CYCLE, RETURN FULL IN",

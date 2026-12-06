@@ -157,7 +157,7 @@
             "Throttle => Throttle – 1900 RPM",
             "Engine Gauges, Annunc => Gauges, Annunc – Green",
             "Engine Monitor~1 => JPI – Hold LF 3s",
-            "Magnetos R, L => Mags R, L – Max 175, Diff 50",
+            "Magnetos R, L => Mags – Max 175, Diff 50, EGTs Rise",
             "Propeller => Prop – Cycle 3X",
             "Alternator, Volts => Alt / Volts – Load, Voltage",
             "Oil Temp, Pressure => Oil Temp, Pressure – Green",
