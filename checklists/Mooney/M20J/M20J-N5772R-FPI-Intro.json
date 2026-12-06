@@ -1475,14 +1475,7 @@
               "expectation": "UP (< 107)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Positive rate and no runway remaining, then gear up (below 107 KIAS).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Positive rate first, THEN gear up: do not retract early.",
-              "type": "ITEM_WARNING"
-            },
+            {"prompt": "Positive rate and no runway remaining, THEN gear up (below 107 KIAS). Do not retract early.", "type": "ITEM_WARNING"},
             {
               "prompt": "Wing Flaps",
               "expectation": "RETRACT (BELOW 115 KIAS)",
@@ -1493,14 +1486,7 @@
               "expectation": "100 KIAS (VY 88)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "100 KIAS (preferred to 88 KIAS VY).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "FPI practice: preferred over VY for engine cooling.",
-              "type": "ITEM_NOTE"
-            }
+            {"prompt": "FPI practice: 100 KIAS, preferred over 88 KIAS VY for engine cooling.", "type": "ITEM_NOTE"}
           ]
         },
         {
