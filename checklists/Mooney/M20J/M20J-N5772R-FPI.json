@@ -788,12 +788,7 @@
               "prompt": "Hold LF about 3 seconds until the JPI shows Normalize.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Magnetos R, L",
-              "expectation": "MAX 175, DIFF 50",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "EGTs (Each Mag)", "expectation": "ALL RISE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Magnetos R, L", "expectation": "MAX 175/DIFF 50, ALL EGTS RISE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Propeller",
               "expectation": "CYCLE 3X, HIGH RPM",

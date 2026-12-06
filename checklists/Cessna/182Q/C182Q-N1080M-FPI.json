@@ -646,12 +646,7 @@
               "prompt": "EIS: outer knob CHT/EGT, inner knob Normalized (GI 275 AFMS).",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Magnetos",
-              "expectation": "R, L | DROP 150, DIFF 50",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "EGTs (Each Mag)", "expectation": "ALL RISE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Magnetos", "expectation": "R, L | DROP 150/DIFF 50, ALL EGTS RISE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Propeller",
               "expectation": "CYCLE, RETURN FULL IN",

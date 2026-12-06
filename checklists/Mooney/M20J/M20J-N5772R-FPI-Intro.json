@@ -1117,12 +1117,7 @@
               "prompt": "Hold LF about 3 seconds until the JPI shows Normalize.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Magnetos R, L",
-              "expectation": "MAX 175, DIFF 50",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "EGTs (Each Mag)", "expectation": "ALL RISE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Magnetos R, L", "expectation": "MAX 175/DIFF 50, ALL EGTS RISE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Technique: on each magneto every EGT should rise. One that drops or does not rise points to a fouled plug or lead.", "type": "ITEM_NOTE"},
             {
               "prompt": "Propeller",
