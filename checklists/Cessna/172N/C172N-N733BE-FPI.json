@@ -713,7 +713,7 @@
               "expectation": "SLIGHTLY TAIL LOW",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Liftoff", "expectation": "52 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Lift Off", "expectation": "52 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Obstacle Speed",
               "expectation": "57 KIAS",
@@ -1191,6 +1191,7 @@
               "expectation": "FULL, THEN ADJUST",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Engine", "expectation": "ROUGH, THEN SMOOTH", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Mixture",
               "expectation": "LEAN FOR SMOOTH",

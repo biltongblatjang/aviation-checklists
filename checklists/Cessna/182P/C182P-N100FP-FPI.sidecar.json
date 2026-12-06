@@ -182,6 +182,7 @@
             "Brakes~1 => Brakes – Hold (Short)",
             "Power => Full · 2600 RPM",
             "Elevator => Slightly Tail Low",
+            "Lift Off => Lift Off – 60",
             "Climb~1 => Climb – 60 to Clear",
             "Flaps~2 => Flaps – Up Slowly (>80)"
           ]
@@ -405,6 +406,7 @@
           "lines": [
             "Carb Heat => Carb Heat – Full On",
             "Throttle~1 => Throttle – Full",
+            "Engine => Engine – Rough, then Smooth",
             "Carb Heat~2 => Carb Heat – Off When Clear",
             "Throttle~2 => Throttle – Readjust"
           ]

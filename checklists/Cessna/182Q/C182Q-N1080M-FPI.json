@@ -790,11 +790,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cowl Flaps",
-              "expectation": "OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Power",
               "expectation": "FULL, 2400 RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"

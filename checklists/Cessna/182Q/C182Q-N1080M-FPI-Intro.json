@@ -1124,10 +1124,7 @@
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After liftoff: 70 KIAS (65 flaps down), land ahead.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After lift off: 70 KIAS (65 flaps down), land ahead.", "type": "ITEM_NOTE"},
             {
               "prompt": "Lights",
               "expectation": "ON",
@@ -1163,11 +1160,6 @@
             {
               "prompt": "Carb Heat",
               "expectation": "COLD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Cowl Flaps",
-              "expectation": "OPEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

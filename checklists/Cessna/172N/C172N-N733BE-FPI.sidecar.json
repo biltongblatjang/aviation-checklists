@@ -227,7 +227,7 @@
             "Mixture => Mixt. – Rich (Lean >3000)",
             "Brakes~2 => Brakes – Release",
             "Elevator => Elevator – Slightly Tail Low",
-            "Liftoff => Liftoff – 52",
+            "Lift Off => Lift Off – 52",
             "Obstacle Speed => Climb – 57 to Clear"
           ]
         },
@@ -451,6 +451,7 @@
           "lines": [
             "Carburetor Heat => Carb Heat – Full on",
             "Throttle => Throttle – Full, Then Adjust",
+            "Engine => Engine – Rough, then Smooth",
             "Mixture => Mixt. – Lean for Smooth",
             "When Smooth => When Smooth – Heat Off"
           ]

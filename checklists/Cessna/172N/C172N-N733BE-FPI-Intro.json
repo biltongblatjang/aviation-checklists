@@ -830,10 +830,7 @@
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After liftoff: 65 KIAS (60 flaps down), land ahead.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After lift off: 65 KIAS (60 flaps down), land ahead.", "type": "ITEM_NOTE"},
             {
               "prompt": "Lights",
               "expectation": "ON",
@@ -935,7 +932,7 @@
               "expectation": "SLIGHTLY TAIL LOW",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Liftoff", "expectation": "52 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Lift Off", "expectation": "52 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Obstacle Speed",
               "expectation": "57 KIAS",
@@ -946,7 +943,7 @@
               "expectation": "RETRACT AFTER CLEAR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "STC supplement: 10° flaps, liftoff 52, obstacle 57 KIAS. Retract the flaps only once clear of the obstacle.", "type": "ITEM_NOTE"}
+            {"prompt": "STC supplement: 10° flaps, lift off 52, obstacle 57 KIAS. Retract the flaps only once clear of the obstacle.", "type": "ITEM_NOTE"}
           ]
         },
         {
@@ -1484,6 +1481,8 @@
               "expectation": "FULL, THEN ADJUST",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Engine", "expectation": "ROUGH, THEN SMOOTH", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Melting ice can make it run rough for a minute or two. Keep the heat on until smooth (PHAK Ch. 7).", "type": "ITEM_NOTE"},
             {
               "prompt": "Mixture",
               "expectation": "LEAN FOR SMOOTH",

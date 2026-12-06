@@ -1072,10 +1072,7 @@
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After liftoff: 80 MPH, land ahead.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After lift off: 80 MPH, land ahead.", "type": "ITEM_NOTE"},
             {
               "prompt": "Landing Light, Strobes",
               "expectation": "ON",
@@ -1142,20 +1139,6 @@
               "prompt": "Flaps",
               "expectation": "UP ABOVE 80 MPH",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Power",
-              "expectation": "23 IN, 2450 RPM",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Climb power as soon as practical (OM). Throttle sets MP, prop sets RPM: reduce throttle first, then prop.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Cowl Flaps",
-              "expectation": "OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
         },
@@ -1197,6 +1180,8 @@
               "expectation": "SLIGHTLY TAIL LOW",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Lift Off", "expectation": "60 MPH", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "The OM gives 60 MPH as the climb speed to the obstacle; lift off at the same speed.", "type": "ITEM_NOTE"},
             {
               "prompt": "Climb",
               "expectation": "60 MPH, OBSTACLE",
@@ -1985,11 +1970,8 @@
               "expectation": "FULL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Engine",
-              "expectation": "SMOOTH",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Engine", "expectation": "ROUGH, THEN SMOOTH", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Melting ice can make it run rough for a minute or two. Keep the heat on until smooth (PHAK Ch. 7).", "type": "ITEM_NOTE"},
             {
               "prompt": "Carb Heat",
               "expectation": "OFF",

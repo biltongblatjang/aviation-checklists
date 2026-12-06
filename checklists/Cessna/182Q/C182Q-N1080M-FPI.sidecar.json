@@ -226,7 +226,6 @@
           "color": "green",
           "lines": [
             "Flaps~1 => Flaps – 10° (FPI)",
-            "Cowl Flaps => Cowl Flaps – Open",
             "Power~1 => Power – Full, 2400 RPM",
             "Engine Instruments => Engine – Check, Green",
             "EGT => EGT – Low 1400s °F",

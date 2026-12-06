@@ -1331,10 +1331,7 @@
               "prompt": "When: holding short, stopped.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, boost pump, prop, doors, red gear handle.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, cowl flaps, boost pump, prop, doors, red gear handle.", "type": "ITEM_NOTE"},
             {
               "prompt": "Elevator Trim",
               "expectation": "TAKEOFF",
@@ -1357,6 +1354,11 @@
             {
               "prompt": "FPI practice: no tank switch before takeoff. Confirm the fuller tank chosen before taxi.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Cowl Flaps",
+              "expectation": "OPEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Boost Pump",
@@ -1415,10 +1417,7 @@
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After liftoff: nose down, 91 KIAS, land ahead.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After lift off: nose down, 91 KIAS, land ahead.", "type": "ITEM_NOTE"},
             {
               "prompt": "Landing Light, Strobe Light",
               "expectation": "ON",
@@ -1468,6 +1467,10 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Let the airspeed reach VY before raising the nose: early rotation leaves this airplane sluggish in the climb.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Gear, Positive Rate",
               "expectation": "UP (< 107)",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1513,11 +1516,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Boost Pump",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Brakes",
               "expectation": "HOLD",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1546,10 +1544,6 @@
               "prompt": "Climb Speed (Obstacle)",
               "expectation": "66 KIAS (VX)",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Let the airspeed reach VY before raising the nose: early rotation leaves this airplane sluggish in the climb.",
-              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Landing Gear (Positive Rate, Clear)",
@@ -1980,11 +1974,7 @@
               "prompt": "When: clear of the runway, stopped.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Cowl Flaps",
-              "expectation": "OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Cowl Flaps", "expectation": "OPEN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Boost Pump",
               "expectation": "OFF",

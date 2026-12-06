@@ -229,8 +229,9 @@
             "Flaps~1 => Flaps – 25°",
             "Brakes => Brakes – Hold",
             "Throttle => Throttle – Full Before Release",
+            "Brakes~2 => Brakes – Release",
             "Rotate => Rotate – 49 KIAS",
-            "After Liftoff => After Liftoff – 54 KIAS",
+            "After Lift Off => After Lift Off – 54 KIAS",
             "Obstacle (Vx) => Obstacle – 64 KIAS",
             "After Clear => After Clear – 76 KIAS",
             "Soft Field Takeoff|Nose Gear => Soft: Nose Up ASAP"
@@ -444,6 +445,7 @@
           "color": "blue",
           "lines": [
             "Carburetor Heat => Carb Heat – Full on",
+            "Engine => Engine – Rough, then Smooth",
             "Mixture => Mixt. – Adjust for Smooth"
           ]
         },
@@ -732,8 +734,9 @@
             "Flaps~1 => Flaps – 25°",
             "Brakes => Brakes – Hold",
             "Throttle => Throttle – Full Before Release",
+            "Brakes~2 => Brakes – Release",
             "Rotate => Rotate – 49 (56 MPH)",
-            "After Liftoff => After Liftoff – 54 (62 MPH)",
+            "After Lift Off => After Lift Off – 54 (62 MPH)",
             "Obstacle (Vx) => Obstacle – 64 (74 MPH)",
             "After Clear => After Clear – 76 (87 MPH)",
             "Soft Field Takeoff|Nose Gear => Soft: Nose Up ASAP"
@@ -945,6 +948,7 @@
           "color": "blue",
           "lines": [
             "Carburetor Heat => Carb Heat – Full on",
+            "Engine => Engine – Rough, then Smooth",
             "Mixture => Mixt. – Adjust for Smooth"
           ]
         },

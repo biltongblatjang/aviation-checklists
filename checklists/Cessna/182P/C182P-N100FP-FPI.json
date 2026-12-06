@@ -855,16 +855,6 @@
               "prompt": "Flaps",
               "expectation": "UP ABOVE 80 MPH",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Power",
-              "expectation": "23 IN, 2450 RPM",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Cowl Flaps",
-              "expectation": "OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
         },
@@ -906,6 +896,7 @@
               "expectation": "SLIGHTLY TAIL LOW",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Lift Off", "expectation": "60 MPH", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Climb",
               "expectation": "60 MPH, OBSTACLE",
@@ -1569,11 +1560,7 @@
               "expectation": "FULL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Engine",
-              "expectation": "SMOOTH",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Engine", "expectation": "ROUGH, THEN SMOOTH", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Carb Heat",
               "expectation": "OFF",

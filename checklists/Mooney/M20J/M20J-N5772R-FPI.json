@@ -936,6 +936,11 @@
             },
             {"prompt": "Fuel Selector", "expectation": "FULLER, NO SWITCHING", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
+              "prompt": "Cowl Flaps",
+              "expectation": "OPEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Boost Pump",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1028,11 +1033,6 @@
             {
               "prompt": "Wing Flaps",
               "expectation": "TAKEOFF (15°)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Boost Pump",
-              "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1355,11 +1355,7 @@
           "title": "After Landing",
           "items": [
             {"prompt": "When: clear of the runway, stopped.", "type": "ITEM_NOTE"},
-            {
-              "prompt": "Cowl Flaps",
-              "expectation": "OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Cowl Flaps", "expectation": "OPEN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Boost Pump",
               "expectation": "OFF",

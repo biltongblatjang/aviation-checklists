@@ -848,6 +848,7 @@
               "expectation": "FULL BEFORE RELEASE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Brakes", "expectation": "RELEASE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Rotate",
               "expectation": "52 KIAS",
@@ -883,11 +884,7 @@
               "expectation": "LIFT OFF ASAP",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Liftoff",
-              "expectation": "LOWEST AIRSPEED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Lift Off", "expectation": "LOWEST AIRSPEED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Ground Effect",
               "expectation": "ACCELERATE",
@@ -1361,15 +1358,13 @@
               "expectation": "FULL ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Engine", "expectation": "ROUGH, THEN SMOOTH", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Mixture",
               "expectation": "ADJUST FOR SMOOTH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Ice shows as a drop in RPM. Expect more roughness as it melts, then smoothness.",
-              "type": "ITEM_NOTE"
-            }
+            {"prompt": "Ice shows as a drop in RPM. RPM drops slightly and roughness increases as it melts, then smooths (POH).", "type": "ITEM_NOTE"}
           ]
         },
         {

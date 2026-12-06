@@ -225,6 +225,7 @@
             "Flaps~1 => Flaps – 25°",
             "Brakes => Brakes – Hold",
             "Throttle => Throttle – Full Before Release",
+            "Brakes~2 => Brakes – Release",
             "Rotate => Rotate – 52 KIAS",
             "Obstacle Speed => Climb – 57 to Clear",
             "Soft Field Takeoff|Nose Gear => Soft: Nose Up ASAP"
@@ -430,6 +431,7 @@
           "color": "blue",
           "lines": [
             "Carburetor Heat => Carb Heat – Full on",
+            "Engine => Engine – Rough, then Smooth",
             "Mixture => Mixt. – Adjust for Smooth"
           ]
         },
