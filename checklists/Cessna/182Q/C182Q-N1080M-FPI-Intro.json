@@ -90,10 +90,7 @@
               "prompt": "VNAV is installed and working. No yaw damper is fitted.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "The analog altimeter is the primary altimeter: set it with every altimeter setting.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "The analog altimeter is the primary altimeter (to be confirmed): set it with every altimeter setting.", "type": "ITEM_NOTE"},
             {
               "prompt": "GI 275 steps follow N1080M's GI 275 AFMS 190-02246-12 Rev. 8. Section numbers cited are from Rev. 11: TBC.",
               "type": "ITEM_NOTE"
@@ -610,20 +607,13 @@
               "expectation": "OPEN 1/2 IN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Primer",
-              "expectation": "COLD: AS REQUIRED, LOCK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Primer", "expectation": "COLD: 3 PRIMES, LOCK", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Primer",
               "expectation": "WARM: NONE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "POH: one or two strokes in warm weather, up to six when cold. A warm engine needs no priming.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "FPI practice: 3 primes when cold. POH: one or two strokes in warm weather, up to six when cold. No priming when warm.", "type": "ITEM_NOTE"},
             {
               "prompt": "Master Switch",
               "expectation": "ON",
@@ -665,10 +655,7 @@
               "expectation": "START",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "Sky-Tec placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.", "type": "ITEM_NOTE"},
             {
               "prompt": "Throttle",
               "expectation": "1000 RPM",
@@ -818,10 +805,7 @@
               "expectation": "SET, FIELD ELEV ±75 FT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "The analog altimeter is the primary altimeter.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "The analog altimeter is the primary altimeter (to be confirmed).", "type": "ITEM_NOTE"},
             {
               "prompt": "Altimeter (GI 275) (FPI)",
               "expectation": "MATCHES ANALOG",
@@ -971,11 +955,7 @@
               "expectation": "CHECK, GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Ammeter, Volts",
-              "expectation": "CHARGING, IN GREEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Amps, Volts (EIS)", "expectation": "CHARGING", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Night or IFR: landing light ON 3 to 5 s at 1700 RPM. Ammeter within a needle width of the first reading (POH).",
               "type": "ITEM_NOTE"
@@ -1186,6 +1166,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Cowl Flaps",
+              "expectation": "OPEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Power",
               "expectation": "FULL, 2400 RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1231,24 +1216,6 @@
               "prompt": "Flaps",
               "expectation": "UP ABOVE 70 KIAS",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Power",
-              "expectation": "23 IN, 2400 RPM",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Throttle sets manifold pressure; the propeller sets RPM.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Climb power is 23 in or full throttle, whichever is greater, at 2400 RPM (POH).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Cowl Flaps",
-              "expectation": "OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
         },
@@ -1290,6 +1257,8 @@
               "expectation": "SLIGHTLY TAIL LOW",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Lift Off", "expectation": "49 KIAS AT 2,950 LB", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Lift off and 50 ft speeds are from the short field takeoff chart, Figure 5-4 (POH).", "type": "ITEM_NOTE"},
             {
               "prompt": "Climb (Obstacle) (FPI)",
               "expectation": "57 KIAS",
@@ -1422,10 +1391,7 @@
               "expectation": "15-23 IN, 2100-2400",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "No more than 75% power. Normal cruise is 55% to 75% (POH).",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "No more than 75% power. Normal cruise is 55% to 75%, see Figure 5-7 (POH).", "type": "ITEM_NOTE"},
             {
               "prompt": "Elevator, Rudder Trim",
               "expectation": "TRIMMED, NO FORCE",

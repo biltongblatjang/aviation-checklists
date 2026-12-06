@@ -141,7 +141,7 @@
             "Propeller => Prop – High RPM (In)",
             "Carb Heat => Carb Heat – Cold (In)",
             "Throttle~1 => Throttle – Open 1/2 In",
-            "Primer~1 => Primer – Cold: As Req'd",
+            "Primer~1 => Primer – Cold: 3, Lock",
             "Primer~2 => Primer – Warm: None",
             "Master Switch => Master Switch – On",
             "EIS Fuel => EIS Fuel – Set to Preflight",
@@ -189,7 +189,7 @@
             "Propeller => Prop – Cycle, Full In",
             "Carb Heat => Carb Heat – Check, Cold",
             "Engine Monitor => EIS – Check, Green",
-            "Ammeter, Volts => Ammeter, Volts – Check",
+            "Amps, Volts (EIS) => Amps, Volts – Charging",
             "Throttle~2 => Throttle – Idle, 1000 RPM",
             "EIS~2 => EIS – Monitor, Main Page",
             "Autopilot => Autopilot – Off",
@@ -226,14 +226,13 @@
           "color": "green",
           "lines": [
             "Flaps~1 => Flaps – 10° (FPI)",
+            "Cowl Flaps => Cowl Flaps – Open",
             "Power~1 => Power – Full, 2400 RPM",
             "Engine Instruments => Engine – Check, Green",
             "EGT => EGT – Low 1400s °F",
             "Rotate (Lift Nose Wheel) => Rotate – 50 KIAS",
             "Climb => Climb – 70 (F20), 80 (Up)",
-            "Flaps~2 => Flaps – Up Above 70 KIAS",
-            "Power~2 => Power – 23 In, 2400 RPM",
-            "Cowl Flaps => Cowl Flaps – Open"
+            "Flaps~2 => Flaps – Up Above 70 KIAS"
           ]
         },
         "SHORT / SOFT TAKEOFF": {
@@ -243,6 +242,7 @@
             "Flaps~1 => Flaps – 20°",
             "Power => Brakes, Full, 2400 RPM",
             "Elevator => Slightly Tail Low",
+            "Lift Off => Lift Off – 49 KIAS",
             "Climb (Obstacle) => Obstacle – 57 KIAS",
             "Flaps~2 => Flaps – Up Slowly >70",
             "Climb => Then – 78 KIAS"

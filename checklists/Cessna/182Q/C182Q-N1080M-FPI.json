@@ -417,11 +417,7 @@
               "expectation": "OPEN 1/2 IN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Primer",
-              "expectation": "COLD: AS REQUIRED, LOCK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Primer", "expectation": "COLD: 3 PRIMES, LOCK", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Primer",
               "expectation": "WARM: NONE",
@@ -452,10 +448,7 @@
               "expectation": "START",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "Sky-Tec placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.", "type": "ITEM_NOTE"},
             {
               "prompt": "Throttle",
               "expectation": "1000 RPM",
@@ -537,10 +530,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Altimeter (Analog)", "expectation": "SET, FIELD ELEV ±75 FT", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "The analog altimeter is the primary altimeter.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "The analog altimeter is the primary altimeter (to be confirmed).", "type": "ITEM_NOTE"},
             {"prompt": "Altimeter (GI 275)", "expectation": "MATCHES ANALOG", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "ATIS, Radios, NAV 2",
@@ -662,7 +652,7 @@
               "expectation": "CHECK, GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Ammeter, Volts", "expectation": "CHARGING, IN GREEN", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Amps, Volts (EIS)", "expectation": "CHARGING", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Throttle",
               "expectation": "IDLE CHECK, 1000 RPM",
@@ -800,6 +790,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Cowl Flaps",
+              "expectation": "OPEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Power",
               "expectation": "FULL, 2400 RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -832,16 +827,6 @@
             {
               "prompt": "Flaps",
               "expectation": "UP ABOVE 70 KIAS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Power",
-              "expectation": "23 IN, 2400 RPM",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Cowl Flaps",
-              "expectation": "OPEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
@@ -884,6 +869,7 @@
               "expectation": "SLIGHTLY TAIL LOW",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Lift Off", "expectation": "49 KIAS AT 2,950 LB", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Climb (Obstacle)",
               "expectation": "57 KIAS",
@@ -988,10 +974,7 @@
               "expectation": "15-23 IN, 2100-2400",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "No more than 75% power. Normal cruise is 55% to 75% (POH).",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "No more than 75% power. Normal cruise is 55% to 75%, see Figure 5-7 (POH).", "type": "ITEM_NOTE"},
             {
               "prompt": "Elevator, Rudder Trim",
               "expectation": "TRIMMED, NO FORCE",
