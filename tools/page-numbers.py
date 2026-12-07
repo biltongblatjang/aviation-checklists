@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Stamp "Page n of N" at the bottom centre of each 4col checklist PDF.
+"""Stamp "Page n of N" at the bottom of each 4col checklist PDF, centred on the
+gap between columns 1 and 2 (the middle of the left half when the page is
+folded in half for a half-letter binder).
 
 The compiler leaves a 20 pt bottom margin; the number sits inside it, so it
 never overlaps the checklist. Usage: page-numbers.py FILE.4col.pdf [...]
@@ -21,7 +23,9 @@ def stamp(path):
         c = canvas.Canvas(buf, pagesize=(w, float(page.mediabox.height)))
         c.setFont('Helvetica', 7)
         c.setFillGray(0.35)
-        c.drawCentredString(w / 2, 8, f'Page {n} of {total}')
+        # 4 columns of a landscape letter page: column 1 ends at 196 pt and
+        # column 2 starts at 206 pt, so the gap is centred at 201 of 792.
+        c.drawCentredString(w * 201 / 792, 8, f'Page {n} of {total}')
         c.save()
         buf.seek(0)
         page.merge_page(PdfReader(buf).pages[0])
