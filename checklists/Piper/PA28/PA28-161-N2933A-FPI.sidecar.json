@@ -24,6 +24,7 @@
             "START",
             "FLOODED START",
             "BEFORE TAXI",
+            "TAXI",
             "RUN-UP"
           ],
           [
@@ -158,12 +159,22 @@
           "from": "Before Taxi",
           "color": "blue",
           "lines": [
-            "Warm-Up => Warm-Up – 800 to 1200 RPM",
             "Mixture => Mixt. – Lean for Taxi",
-            "Brakes => Brakes – Check",
-            "Steering => Steering – Check",
-            "Flight Instruments => Flight Instruments – Check",
-            "Taxi Briefing => Taxi Briefing – Aloud"
+            "Attitude Indicator => Attitude, Hdg – Upright, Set",
+            "Altimeter => Altimeter – Set",
+            "Transponder => XPDR – Alt",
+            "Fuel Selector => Fuel Sel. – Test Each, Fullest",
+            "Taxi Briefing => Taxi Briefing – Aloud",
+            "Parking Brake => Parking Brake – Release"
+          ]
+        },
+        "TAXI": {
+          "from": "Taxi",
+          "color": "blue",
+          "lines": [
+            "Taxi Area => Taxi Area – Clear",
+            "Brakes, Steering => Brakes, Steering – Check",
+            "Turn Coordinator => Instr. – Correct in Turns"
           ]
         },
         "RUN-UP": {
@@ -200,10 +211,11 @@
             "Primer => Primer – Locked",
             "Doors => Doors – Latched",
             "Transponder => XPDR – Alt",
+            "Parking Brake => Parking Brake – Release",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
             "Lights => Lights – On",
-            "Lineup => Lineup – Final Clear, Wind, Hdg"
+            "Lineup => Lineup – Final Clr, Wind, Hdg"
           ]
         },
         "TAKEOFF": {

@@ -27,6 +27,7 @@
             "FLOODED START",
             "START",
             "BEFORE TAXI",
+            "TAXI",
             "RUN-UP"
           ],
           [
@@ -123,25 +124,30 @@
             "Ignition Switch => Ignition – Start",
             "Mixture~3 => Mixt. – Advance Slowly",
             "Throttle~2 => Throttle – 1000 RPM",
-            "Oil Pressure => Oil Press – Green, 30 Sec",
-            "Mixture~4 => Mixt. – Lean for Taxi"
+            "Oil Pressure => Oil Press – Green, 30 Sec"
           ]
         },
         "BEFORE TAXI": {
           "from": "Before Taxi",
           "color": "blue",
           "lines": [
-            "Flaps => Flaps – Up",
+            "Mixture => Mixt. – Lean for Taxi",
             "Avionics Master => Avionics Master – On",
             "Rev Switch => Rev Switch – Off",
-            "Attitude, HDG Displays => ATT, HDG – Aligned",
-            "ATIS, AWOS => ATIS / AWOS – Record",
+            "GI 275 ADI, HSI => ADI, HSI – No Flags",
             "Altimeter => Altimeter – Set",
             "Transponder => XPDR – Set",
-            "Parking Brake => Parking Brake – Release",
+            "Fuel Selector => Fuel Sel. – Test Each, Fuller",
+            "Taxi Briefing => Taxi Briefing – Aloud",
+            "Parking Brake => Parking Brake – Release"
+          ]
+        },
+        "TAXI": {
+          "from": "Taxi",
+          "color": "blue",
+          "lines": [
             "Brakes => Brakes – Test",
-            "Flight Instruments => Flight Instruments – Turns",
-            "Taxi Briefing => Taxi Briefing – Aloud"
+            "Turn Coordinator => Instr. – Correct in Turns"
           ]
         },
         "RUN-UP": {
@@ -181,10 +187,11 @@
             "Autopilot => Autopilot – Off",
             "Pitot Heat => Pitot Heat – As Req'd",
             "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
+            "Parking Brake => Parking Brake – Release",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
             "Landing Light, Strobe Light => Ldg Light, Strobe – On",
-            "Lineup => Lineup – Final Clear, Wind, Hdg"
+            "Lineup => Lineup – Final Clr, Wind, Hdg"
           ]
         },
         "TAKEOFF": {
@@ -242,8 +249,7 @@
           "from": "Descent / Approach",
           "color": "yellow",
           "lines": [
-            "ATIS, AWOS => ATIS / AWOS – Record",
-            "Altimeter => Altimeter – Set",
+            "ATIS, AWOS => ATIS, Altimeter – Set",
             "Avionics, Briefing => Avionics, Briefing – Set",
             "Retarding throttle below 12\" MP causes gear warning horn if gear retracted. => Gear Horn if MP <12\"",
             "Fuel Selector => Fuel Selector – Fuller Tank",

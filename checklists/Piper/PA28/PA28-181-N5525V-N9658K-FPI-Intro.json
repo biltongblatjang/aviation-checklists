@@ -551,6 +551,7 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "POH: avoid prolonged ground operation with carb heat on; the air is unfiltered.", "type": "ITEM_NOTE"},
             {
               "prompt": "Fuel Selector",
               "expectation": "DESIRED TANK",
@@ -785,10 +786,7 @@
         {
           "title": "Before Taxi",
           "items": [
-            {
-              "prompt": "When: engine running, before moving.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "When: engine running, parking brake set.", "type": "ITEM_NOTE"},
             {
               "prompt": "Warm-Up",
               "expectation": "1000 TO 1200 RPM",
@@ -807,59 +805,58 @@
               "prompt": "FPI practice: lean on the ground to avoid plug fouling. Enrich before takeoff.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Radios, Transponder",
-              "expectation": "SET, XPDR ALT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Attitude Indicator", "expectation": "UPRIGHT, STABLE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Vacuum gyros need a few minutes to spin up. Do not taxi with a tumbling or tilted attitude indicator.", "type": "ITEM_NOTE"},
+            {"prompt": "Heading Indicator", "expectation": "SET TO COMPASS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "ATIS, Clearance",
               "expectation": "OBTAIN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Altimeter", "expectation": "SET, FIELD ELEV ±75 FT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
-              "prompt": "Chocks",
-              "expectation": "REMOVED",
+              "prompt": "Transponder",
+              "expectation": "ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Taxi Area",
-              "expectation": "CLEAR",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Throttle",
-              "expectation": "APPLY SLOWLY",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Brakes",
-              "expectation": "TEST",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Steering",
-              "expectation": "TEST",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flight Instruments",
-              "expectation": "CORRECT IN TURNS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Fuel Selector (FPI)", "expectation": "TEST EACH, FULLEST", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI: not in the Piper POH. Confirm the other tank feeds, then select the fullest. No tank changes after this.", "type": "ITEM_NOTE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings. Last item before moving.", "type": "ITEM_NOTE"},
+            {"prompt": "Parking Brake", "expectation": "RELEASE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "BEFORE TAXI COMPLETE",
               "type": "ITEM_TITLE"
             }
+          ]
+        },
+        {
+          "title": "Taxi",
+          "items": [
+            {"prompt": "When: as the airplane starts to roll.", "type": "ITEM_NOTE"},
+            {"prompt": "POH Taxiing list starts with Chocks REMOVED: done on the walkaround.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "Taxi Area",
+              "expectation": "CLEAR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {"prompt": "POH: propeller blast and taxi areas clear before applying power.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "Throttle",
+              "expectation": "APPLY SLOWLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {"prompt": "Brakes, Steering", "expectation": "CHECK", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "POH: taxi a few feet and apply the brakes, then make slight turns to check the steering.", "type": "ITEM_NOTE"},
+            {"prompt": "Turn Coordinator", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Turning left: turn coordinator shows a left turn, ball swings right, heading and compass decrease, attitude stays steady.", "type": "ITEM_NOTE"},
+            {"prompt": "Attitude", "expectation": "STEADY IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Heading, Compass", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "TAXI COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
@@ -1050,11 +1047,7 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Transponder",
-              "expectation": "ALT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Transponder", "expectation": "ALT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "ADS-B (GDL 88)",
               "expectation": "NO DATALINK MSG",
@@ -1064,6 +1057,8 @@
               "prompt": "MSG flashing on the GTN: touch it, read the DATALINK message. Normal until GPS is acquired (GDL 88 AFMS 4.1).",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Parking Brake (FPI)", "expectation": "RELEASE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI: set in the runup, so release it here. Not in the Piper POH.", "type": "ITEM_NOTE"},
             {
               "prompt": "Departure Briefing",
               "expectation": "BRIEFED ALOUD",

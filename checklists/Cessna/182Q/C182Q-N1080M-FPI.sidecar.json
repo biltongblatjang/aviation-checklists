@@ -24,6 +24,7 @@
           ],
           [
             "BEFORE TAXI",
+            "TAXI",
             "RUN-UP",
             "PRE-TAKEOFF"
           ],
@@ -157,19 +158,22 @@
           "color": "blue",
           "lines": [
             "Mixture => Mixt. – Lean for Taxi",
-            "Avionics Master => Avionics Master – On",
-            "Autopilot PFT => Autopilot PFT – Complete",
-            "GI 275 ADI, HSI~1 => ADI, HSI – No Flags",
+            "Avionics Master => Avionics, PFT – On, Passed",
+            "GI 275 ADI, HSI => ADI, HSI – No Flags",
             "GI 275 Battery Icon => GI 275 Battery – No Icon",
             "Display Backup Switch => Display Backup – Auto",
-            "Altimeter (Analog) => Altimeter (Analog) – Set",
-            "Altimeter (GI 275) => Altimeter (GI 275) – Set",
-            "ATIS, Radios, NAV 2 => ATIS, Radios, NAV 2 – Set",
+            "Altimeter (Analog) => Altimeters – Set, Match",
             "Transponder => XPDR – ALT, VFR",
-            "Brakes => Brakes – Release, Test",
-            "!Stay Off Brakes (Placard)",
-            "Turn Coordinator => Turn Coord., ADI – Check",
-            "Taxi Briefing => Taxi Briefing – Aloud"
+            "Taxi Briefing => Taxi Briefing – Aloud",
+            "Parking Brake => Parking Brake – Release"
+          ]
+        },
+        "TAXI": {
+          "from": "Taxi",
+          "color": "blue",
+          "lines": [
+            "Brakes => Brakes – Test",
+            "Turn Coordinator => Instr. – Correct in Turns"
           ]
         },
         "RUN-UP": {
@@ -218,7 +222,7 @@
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
             "Lights => Lights – On",
-            "Lineup => Lineup – Final Clear, Wind, Hdg"
+            "Lineup => Lineup – Final Clr, Wind, Hdg"
           ]
         },
         "TAKEOFF": {

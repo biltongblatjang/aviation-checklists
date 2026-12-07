@@ -552,11 +552,6 @@
               "expectation": "LDG LT ON, MOVES NEG",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Mixture",
-              "expectation": "LEAN FOR TAXI",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
             {"prompt": "START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -607,7 +602,6 @@
               "expectation": "LDG LT ON, MOVES NEG",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Mixture", "expectation": "LEAN FOR TAXI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -661,15 +655,10 @@
         {
           "title": "Before Taxi",
           "items": [
-            {"prompt": "When: engine running, before moving.", "type": "ITEM_NOTE"},
+            {"prompt": "When: engine running, parking brake set.", "type": "ITEM_NOTE"},
             {
-              "prompt": "Seat Belts, Harnesses",
-              "expectation": "SECURE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "UP",
+              "prompt": "Mixture",
+              "expectation": "LEAN FOR TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -682,22 +671,9 @@
               "expectation": "OFF (NORMAL)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Attitude, HDG Displays",
-              "expectation": "CHECK ALIGNED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "ATIS, AWOS",
-              "expectation": "RECORD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "GI 275 ADI, HSI", "expectation": "NO FLAGS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "ATIS, Radios", "expectation": "RECORD, SET", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Altimeter", "expectation": "SET, FIELD ELEV ±75 FT", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Heading Indicator, Compass",
-              "expectation": "ALIGNED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
             {"prompt": "Transponder", "expectation": "CODE SET, ALT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Fuel Selector",
@@ -705,26 +681,31 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Taxi Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Parking Brake",
               "expectation": "RELEASE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "BEFORE TAXI COMPLETE", "type": "ITEM_TITLE"}
+          ]
+        },
+        {
+          "title": "Taxi",
+          "items": [
+            {"prompt": "When: as the airplane starts to roll.", "type": "ITEM_NOTE"},
             {
               "prompt": "Brakes",
               "expectation": "TEST",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Flight Instruments",
-              "expectation": "CHECK IN TURNS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Taxi Briefing",
-              "expectation": "BRIEFED ALOUD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "BEFORE TAXI COMPLETE", "type": "ITEM_TITLE"}
+            {"prompt": "Turn Coordinator", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "GI 275 Attitude", "expectation": "STEADY IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "HSI, Compass", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "TAXI COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
@@ -960,6 +941,7 @@
               "expectation": "NO DATALINK MSG",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Parking Brake", "expectation": "RELEASE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Departure Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Emergency Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
@@ -1355,11 +1337,7 @@
               "expectation": "UP",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Mixture",
-              "expectation": "LEAN FOR TAXI",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Mixture", "expectation": "LEAN FOR TAXI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Strobes, Ldg Light",
               "expectation": "OFF, AS REQUIRED",

@@ -789,11 +789,6 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Mixture",
-              "expectation": "LEAN FOR TAXI",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "START COMPLETE",
               "type": "ITEM_TITLE"
             }
@@ -862,7 +857,6 @@
               "prompt": "Check (landing light on, needle moves negative).",
               "type": "ITEM_NOTE"
             },
-            {"prompt": "Mixture", "expectation": "LEAN FOR TAXI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "START COMPLETE",
               "type": "ITEM_TITLE"
@@ -938,20 +932,13 @@
         {
           "title": "Before Taxi",
           "items": [
+            {"prompt": "When: engine running, parking brake set.", "type": "ITEM_NOTE"},
             {
-              "prompt": "When: engine running, before moving.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Seat Belts, Harnesses",
-              "expectation": "SECURE",
+              "prompt": "Mixture",
+              "expectation": "LEAN FOR TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Flaps",
-              "expectation": "UP",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "FPI practice: lean on the ground to avoid plug fouling. Rich again for the runup.", "type": "ITEM_NOTE"},
             {
               "prompt": "Avionics Master",
               "expectation": "ON",
@@ -966,33 +953,13 @@
               "prompt": "Use ON only if the primary GI 275 fails: it puts the PFD on the second GI 275, which then cannot show the HSI.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Attitude, HDG Displays",
-              "expectation": "CHECK ALIGNED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Check aligned on the GI 275 ADI and HSI.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "ATIS, AWOS",
-              "expectation": "RECORD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "GI 275 ADI, HSI", "expectation": "NO FLAGS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "The POH Directional Gyro SET item is replaced by the GI 275 HSI: check it against the compass in the taxi.", "type": "ITEM_NOTE"},
+            {"prompt": "ATIS, Radios", "expectation": "RECORD, SET", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Altimeter",
               "expectation": "SET, FIELD ELEV ±75 FT",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Heading Indicator, Compass",
-              "expectation": "ALIGNED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Set to compass.",
-              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Transponder",
@@ -1009,34 +976,38 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "Taxi Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {"prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings. Last item before moving.", "type": "ITEM_NOTE"},
+            {
               "prompt": "Parking Brake",
               "expectation": "RELEASE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "BEFORE TAXI COMPLETE",
+              "type": "ITEM_TITLE"
+            }
+          ]
+        },
+        {
+          "title": "Taxi",
+          "items": [
+            {"prompt": "When: as the airplane starts to roll.", "type": "ITEM_NOTE"},
+            {"prompt": "POH: taxi to position with minimum power as quickly as possible.", "type": "ITEM_NOTE"},
+            {
               "prompt": "Brakes",
               "expectation": "TEST",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Flight Instruments",
-              "expectation": "CHECK IN TURNS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Taxi Briefing",
-              "expectation": "BRIEFED ALOUD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "Turn Coordinator", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Turning left: turn coordinator shows a left turn, ball swings right, heading and compass decrease, attitude stays steady.", "type": "ITEM_NOTE"},
+            {"prompt": "GI 275 Attitude", "expectation": "STEADY IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "HSI, Compass", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Nose gear travel is far less than on other club airplanes: plan wide turns taxiing and towing.", "type": "ITEM_NOTE"},
-            {
-              "prompt": "BEFORE TAXI COMPLETE",
-              "type": "ITEM_TITLE"
-            }
+            {"prompt": "TAXI COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
@@ -1396,6 +1367,8 @@
               "prompt": "MSG flashing on the GTN: touch it, read the DATALINK message. Normal until GPS is acquired (GDL 88 AFMS 4.1).",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Parking Brake", "expectation": "RELEASE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "POH Before Takeoff: parking brake set for the runup, released as the last item.", "type": "ITEM_NOTE"},
             {
               "prompt": "Departure Briefing",
               "expectation": "BRIEFED ALOUD",
@@ -1962,11 +1935,7 @@
               "expectation": "UP",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Mixture",
-              "expectation": "LEAN FOR TAXI",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Mixture", "expectation": "LEAN FOR TAXI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Strobes, Ldg Light",
               "expectation": "OFF, AS REQUIRED",

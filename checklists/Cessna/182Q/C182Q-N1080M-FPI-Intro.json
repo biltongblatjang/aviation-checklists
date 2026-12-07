@@ -602,6 +602,7 @@
               "expectation": "COLD (IN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "POH: carb heat full in for all ground operations unless needed for smooth running.", "type": "ITEM_NOTE"},
             {
               "prompt": "Throttle",
               "expectation": "OPEN 1/2 IN",
@@ -738,19 +739,13 @@
         {
           "title": "Before Taxi",
           "items": [
-            {
-              "prompt": "When: engine running, before moving.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "When: engine running, parking brake set.", "type": "ITEM_NOTE"},
             {
               "prompt": "Mixture",
               "expectation": "LEAN FOR TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "FPI practice: lean on the ground to avoid plug fouling. Full rich for the runup.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "FPI practice: lean on the ground to avoid plug fouling. Full rich again for the runup.", "type": "ITEM_NOTE"},
             {
               "prompt": "Avionics Master (FPI)",
               "expectation": "ON",
@@ -801,6 +796,11 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "ATIS, Radios, NAV 2",
+              "expectation": "SET",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Altimeter (Analog)",
               "expectation": "SET, FIELD ELEV ±75 FT",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -812,37 +812,8 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "ATIS, Radios, NAV 2",
-              "expectation": "SET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Transponder",
               "expectation": "ALT, VFR",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Carb Heat",
-              "expectation": "COLD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Brakes",
-              "expectation": "RELEASE, TEST",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Placard: STAY OFF BRAKES. Do not ride the brakes while taxiing.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Turn Coordinator",
-              "expectation": "CHECK ON TAXI",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "GI 275 ADI, HSI",
-              "expectation": "CHECK ON TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -850,14 +821,33 @@
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings. Last item before moving.", "type": "ITEM_NOTE"},
             {
-              "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
-              "type": "ITEM_NOTE"
+              "prompt": "Parking Brake",
+              "expectation": "RELEASE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "BEFORE TAXI COMPLETE",
               "type": "ITEM_TITLE"
             }
+          ]
+        },
+        {
+          "title": "Taxi",
+          "items": [
+            {"prompt": "When: as the airplane starts to roll.", "type": "ITEM_NOTE"},
+            {"prompt": "POH: keep speed and braking to a minimum, and hold the controls for the wind (Taxiing Diagram, Section 4).", "type": "ITEM_NOTE"},
+            {"prompt": "Brakes", "expectation": "TEST", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Placard: STAY OFF BRAKES. Do not ride the brakes while taxiing.",
+              "type": "ITEM_NOTE"
+            },
+            {"prompt": "Turn Coordinator", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Turning left: turn coordinator shows a left turn, ball swings right, heading and compass decrease, attitude stays steady.", "type": "ITEM_NOTE"},
+            {"prompt": "GI 275 Attitude", "expectation": "STEADY IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "HSI, Compass", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "TAXI COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
@@ -1105,11 +1095,7 @@
               "prompt": "The autopilot follows the CDI source on the GI 275 HSI, not the GTN (GI 275 AFMS 4.2.2).",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Parking Brake",
-              "expectation": "RELEASE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Parking Brake", "expectation": "RELEASE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Departure Briefing",
               "expectation": "BRIEFED ALOUD",

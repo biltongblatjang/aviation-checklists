@@ -484,6 +484,7 @@
               "expectation": "COLD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "POH: carb heat full in for all ground operations unless needed for smooth running.", "type": "ITEM_NOTE"},
             {
               "prompt": "Master Switch",
               "expectation": "ON",
@@ -611,10 +612,7 @@
         {
           "title": "Before Taxi",
           "items": [
-            {
-              "prompt": "When: engine running, before moving.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "When: engine running, parking brake set.", "type": "ITEM_NOTE"},
             {
               "prompt": "Mixture",
               "expectation": "LEAN FOR TAXI",
@@ -624,25 +622,15 @@
               "prompt": "FPI practice: lean on the ground to avoid plug fouling. Rich again for the runup.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Brakes",
-              "expectation": "TEST",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flight Instruments",
-              "expectation": "CORRECT IN TURNS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Compass swings, turn coordinator turns the correct way, attitude erect, ball moves.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "Attitude Indicator", "expectation": "UPRIGHT, STABLE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Vacuum gyros need a few minutes to spin up. Do not taxi with a tumbling or tilted attitude indicator.", "type": "ITEM_NOTE"},
+            {"prompt": "Heading Indicator", "expectation": "SET TO COMPASS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "ATIS, Clearance",
               "expectation": "OBTAIN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Altimeter", "expectation": "SET, FIELD ELEV ±75 FT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Transponder",
               "expectation": "ALT",
@@ -657,14 +645,29 @@
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings. Last item before moving.", "type": "ITEM_NOTE"},
+            {"prompt": "Parking Brake", "expectation": "RELEASE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "BEFORE TAXI COMPLETE",
               "type": "ITEM_TITLE"
             }
+          ]
+        },
+        {
+          "title": "Taxi",
+          "items": [
+            {"prompt": "When: as the airplane starts to roll.", "type": "ITEM_NOTE"},
+            {"prompt": "POH: keep speed and braking to a minimum, and hold the controls for the wind (Taxiing Diagram, Section 4).", "type": "ITEM_NOTE"},
+            {
+              "prompt": "Brakes",
+              "expectation": "TEST",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {"prompt": "Turn Coordinator", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Turning left: turn coordinator shows a left turn, ball swings right, heading and compass decrease, attitude stays steady.", "type": "ITEM_NOTE"},
+            {"prompt": "Attitude", "expectation": "STEADY IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Heading, Compass", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "TAXI COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {

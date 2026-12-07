@@ -24,6 +24,7 @@
             "START",
             "FLOODED START",
             "BEFORE TAXI",
+            "TAXI",
             "RUN-UP"
           ],
           [
@@ -89,7 +90,7 @@
             "Before Start|Seats, Belts, Harness => Seats · Belts – Set",
             "Before Start|Radio Master => Radio Master – Off",
             "Before Start|Radios, Autopilot, Elect. => Radios · A/P · Elect – Off",
-            "Before Start|Brakes => Brakes – Test, Hold",
+            "Before Start|Brakes => Brakes – Test, Set",
             "Before Start|Cowl Flaps => Cowl Flaps – Open",
             "Before Start|Fuel Selector => Fuel – Both",
             "Mixture => Mixt. – Rich",
@@ -112,12 +113,19 @@
           "lines": [
             "Mixture => Mixt. – Lean for Taxi",
             "Radio Master => Radio Master – On",
-            "ATIS, Radios => ATIS · Radios – Set",
+            "Attitude Indicator => Attitude, Hdg – Upright, Set",
             "Altimeter => Altimeter – Set",
             "Transponder => XPDR – Alt, VFR",
+            "Taxi Briefing => Taxi Briefing – Aloud",
+            "Parking Brake => Parking Brake – Release"
+          ]
+        },
+        "TAXI": {
+          "from": "Taxi",
+          "color": "blue",
+          "lines": [
             "Brakes => Brakes – Test",
-            "Flight Instruments => Instruments – Check",
-            "Taxi Briefing => Taxi Briefing – Aloud"
+            "Turn Coordinator => Instr. – Correct in Turns"
           ]
         },
         "RUN-UP": {
@@ -135,8 +143,7 @@
             "Magnetos => Mags – Drop 150/Diff 50, All EGTs Rise",
             "Propeller => Prop – Cycle",
             "Carb Heat => Carb Heat – Test",
-            "Suction => Suction – 4.6-5.4",
-            "Ammeter => Ammeter",
+            "Suction => Suction 4.6-5.4 · Ammeter",
             "Engine Monitor~2 => EDM – Exit Normalize",
             "Doors, Window => Doors · Window – Locked",
             "Throttle Friction => Throttle Friction"
@@ -160,7 +167,7 @@
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
             "Landing Light, Strobes => Ldg Light · Strobes – On",
-            "Lineup => Lineup – Final Clear, Wind, Hdg"
+            "Lineup => Lineup – Final Clr, Wind, Hdg"
           ]
         },
         "TAKEOFF": {

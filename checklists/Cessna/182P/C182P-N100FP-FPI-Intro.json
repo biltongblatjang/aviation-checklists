@@ -527,11 +527,7 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Brakes",
-              "expectation": "TEST, HOLD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Brakes", "expectation": "TEST, SET", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Cowl Flaps",
               "expectation": "OPEN",
@@ -569,6 +565,10 @@
               "prompt": "Carb Heat",
               "expectation": "COLD (IN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Carb heat stays IN on the ground unless needed for smooth running; it is unfiltered air (OM).",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Throttle",
@@ -787,19 +787,13 @@
         {
           "title": "Before Taxi",
           "items": [
+            {"prompt": "When: engine running, parking brake set.", "type": "ITEM_NOTE"},
             {
-              "prompt": "When: engine running, before moving.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "type": "ITEM_CHALLENGE_RESPONSE",
               "prompt": "Mixture",
-              "expectation": "LEAN FOR TAXI"
+              "expectation": "LEAN FOR TAXI",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "type": "ITEM_NOTE",
-              "prompt": "FPI practice: lean on the ground to avoid plug fouling. Best power again for the runup."
-            },
+            {"prompt": "FPI practice: lean on the ground to avoid plug fouling. Best power again for the runup.", "type": "ITEM_NOTE"},
             {
               "prompt": "Radio Master (FPI)",
               "expectation": "ON",
@@ -809,6 +803,9 @@
               "prompt": "The avionics master on N100FP is labeled RADIO MASTER, next to the pitot heat switch.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Attitude Indicator", "expectation": "UPRIGHT, STABLE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Vacuum gyros need a few minutes to spin up. Do not taxi with a tumbling or tilted attitude indicator.", "type": "ITEM_NOTE"},
+            {"prompt": "Heading Indicator", "expectation": "SET TO COMPASS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "ATIS, Radios",
               "expectation": "SET",
@@ -825,37 +822,33 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Carb Heat",
-              "expectation": "COLD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Carb heat stays IN on the ground unless needed for smooth running; it is unfiltered air (OM).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Brakes",
-              "expectation": "RELEASE, TEST",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flight Instruments",
-              "expectation": "CHECK ON TAXI",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings. Last item before moving.", "type": "ITEM_NOTE"},
             {
-              "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
-              "type": "ITEM_NOTE"
+              "prompt": "Parking Brake",
+              "expectation": "RELEASE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "BEFORE TAXI COMPLETE",
               "type": "ITEM_TITLE"
             }
+          ]
+        },
+        {
+          "title": "Taxi",
+          "items": [
+            {"prompt": "When: as the airplane starts to roll.", "type": "ITEM_NOTE"},
+            {"prompt": "POH: keep speed and braking to a minimum, and hold the controls for the wind (Taxiing Diagram, Section 4).", "type": "ITEM_NOTE"},
+            {"prompt": "Brakes", "expectation": "TEST", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Turn Coordinator", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Turning left: turn coordinator shows a left turn, ball swings right, heading and compass decrease, attitude stays steady.", "type": "ITEM_NOTE"},
+            {"prompt": "Attitude", "expectation": "STEADY IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Heading, Compass", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "TAXI COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
@@ -1053,11 +1046,7 @@
               "expectation": "CODE SET, ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Parking Brake",
-              "expectation": "RELEASE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Parking Brake", "expectation": "RELEASE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Departure Briefing",
               "expectation": "BRIEFED ALOUD",
@@ -1687,11 +1676,7 @@
               "expectation": "OPEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Mixture",
-              "expectation": "LEAN FOR TAXI",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Mixture", "expectation": "LEAN FOR TAXI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Strobes, Landing Light",
               "expectation": "OFF",

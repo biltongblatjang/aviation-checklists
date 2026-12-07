@@ -594,7 +594,7 @@
         {
           "title": "Before Taxi",
           "items": [
-            {"prompt": "When: engine running, before moving.", "type": "ITEM_NOTE"},
+            {"prompt": "When: engine running, parking brake set.", "type": "ITEM_NOTE"},
             {
               "prompt": "Warm-Up",
               "expectation": "1000 TO 1200 RPM",
@@ -605,17 +605,33 @@
               "expectation": "LEAN FOR TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Radios, Transponder", "expectation": "SET, XPDR ALT", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Attitude Indicator", "expectation": "UPRIGHT, STABLE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Heading Indicator", "expectation": "SET TO COMPASS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "ATIS, Clearance",
               "expectation": "OBTAIN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Altimeter", "expectation": "SET, FIELD ELEV ±75 FT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
-              "prompt": "Chocks",
-              "expectation": "REMOVED",
+              "prompt": "Transponder",
+              "expectation": "ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Fuel Selector", "expectation": "TEST EACH, FULLEST", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Taxi Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {"prompt": "Parking Brake", "expectation": "RELEASE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "BEFORE TAXI COMPLETE", "type": "ITEM_TITLE"}
+          ]
+        },
+        {
+          "title": "Taxi",
+          "items": [
+            {"prompt": "When: as the airplane starts to roll.", "type": "ITEM_NOTE"},
             {
               "prompt": "Taxi Area",
               "expectation": "CLEAR",
@@ -626,23 +642,11 @@
               "expectation": "APPLY SLOWLY",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Brakes",
-              "expectation": "TEST",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Steering",
-              "expectation": "TEST",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "Flight Instruments", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Taxi Briefing",
-              "expectation": "BRIEFED ALOUD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "BEFORE TAXI COMPLETE", "type": "ITEM_TITLE"}
+            {"prompt": "Brakes, Steering", "expectation": "CHECK", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Turn Coordinator", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Attitude", "expectation": "STEADY IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Heading, Compass", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "TAXI COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
@@ -774,16 +778,13 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Transponder",
-              "expectation": "ALT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Transponder", "expectation": "ALT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "ADS-B (GDL 88)",
               "expectation": "NO DATALINK MSG",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Parking Brake", "expectation": "RELEASE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Departure Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Emergency Briefing",

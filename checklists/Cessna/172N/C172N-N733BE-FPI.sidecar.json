@@ -23,6 +23,7 @@
             "START",
             "FLOODED START",
             "BEFORE TAXI",
+            "TAXI",
             "RUN-UP"
           ],
           [
@@ -162,11 +163,19 @@
           "color": "blue",
           "lines": [
             "Mixture => Mixt. – Lean for Taxi",
-            "Brakes => Brakes – Check",
-            "Flight Instruments => Flight Instruments – Check",
-            "ATIS, Clearance => ATIS, Clearance – Obtain",
+            "Attitude Indicator => Attitude, Hdg – Upright, Set",
+            "Altimeter => Altimeter – Set",
             "Transponder => XPDR – Alt",
-            "Taxi Briefing => Taxi Briefing – Aloud"
+            "Taxi Briefing => Taxi Briefing – Aloud",
+            "Parking Brake => Parking Brake – Release"
+          ]
+        },
+        "TAXI": {
+          "from": "Taxi",
+          "color": "blue",
+          "lines": [
+            "Brakes => Brakes – Test",
+            "Turn Coordinator => Instr. – Correct in Turns"
           ]
         },
         "RUN-UP": {
@@ -203,7 +212,7 @@
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
             "Lights => Lights – On",
-            "Lineup => Lineup – Final Clear, Wind, Hdg"
+            "Lineup => Lineup – Final Clr, Wind, Hdg"
           ]
         },
         "TAKEOFF": {
