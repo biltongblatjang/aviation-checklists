@@ -360,6 +360,8 @@
             {"prompt": "EDM Normalize", "expectation": "ON (HOLD LF 3 SEC)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Magnetos", "expectation": "R, L | DROP 150/DIFF 50, ALL EGTS RISE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "R mag: top plugs, EGTs 1, 3, 5 run high. L mag: the reverse.", "type": "ITEM_NOTE"},
+            {"prompt": "One EGT drops: dead or fouled plug. No RPM drop, no EGT rise: P-lead open (hot mag). Do not fly.", "type": "ITEM_NOTE"},
+            {"prompt": "Fouled plug: both mags, 2200 RPM, lean to peak RPM for 10 sec, rich, recheck.", "type": "ITEM_NOTE"},
             {"prompt": "Prop Check 1", "expectation": "1900, PROP 1700, -2 IN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Throttle to 1900 RPM, prop back to 1700 RPM, then throttle back 2 in MP.", "type": "ITEM_NOTE"},
             {"prompt": "Prop Check 2", "expectation": "PROP MAX, THR 1700", "type": "ITEM_CHALLENGE_RESPONSE"},
