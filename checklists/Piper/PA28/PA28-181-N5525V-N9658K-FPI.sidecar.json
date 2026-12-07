@@ -37,8 +37,8 @@
             "DESCENT",
             "BEFORE LANDING",
             "LANDING",
-            "SHORT FIELD LANDING",
             "GO AROUND",
+            "SHORT FIELD LANDING",
             "AFTER LANDING",
             "SECURING"
           ]
@@ -145,7 +145,7 @@
             "Electric Fuel Pump => Electric Fuel Pump – On",
             "Mixture => Mixt. – Full Rich",
             "Beacon => Beacon – On",
-            "Primer => Primer – 3-4 Strokes, Lock",
+            "Primer => Primer – 5-6 Strokes, Lock",
             "Propeller Area => Propeller Area – Clear",
             "Starter => Starter – Engage",
             "!Crank 10s Max, Cool 20s",
@@ -173,6 +173,9 @@
           "color": "green",
           "lines": [
             "Parking Brake => Parking Brake – Set",
+            "Belts (Empty Seats Too) => Belts – Fastened (All Seats)",
+            "Controls => Controls – Free, Correct",
+            "Flight Instruments => Flight Instruments – Set",
             "Throttle~1 => Throttle – 2000 RPM",
             "Magnetos => Mags – 175 Max Drop",
             "Vacuum => Vacuum – 4.9 to 5.1 in Hg",
@@ -182,7 +185,8 @@
             "Electric Fuel Pump => Elec. Pump – Off, Then On",
             "Fuel Pressure => Fuel Pressure – Check",
             "Idle => Idle – Check",
-            "Throttle Friction => Throttle Friction – Set"
+            "Throttle Friction => Throttle Friction – Set",
+            "Master Switch => Master Switch – On"
           ]
         },
         "PRE-TAKEOFF": {
@@ -196,10 +200,6 @@
             "Carburetor Heat => Carb Heat – Off",
             "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Primer => Primer – Locked",
-            "Master Switch => Master Switch – On",
-            "Flight Instruments => Flight Instruments – Set",
-            "Belts (Empty Seats Too) => Belts – Fastened (All Seats)",
-            "Controls => Controls – Free, Correct",
             "Doors => Doors – Latched",
             "Autopilot (25V) => Autopilot – Off",
             "Transponder => XPDR – Alt",
@@ -207,7 +207,7 @@
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
             "Lights => Lights – On",
-            "Lineup => Lineup – Rwy, Hdg, Signs"
+            "Lineup => Lineup – Final Clear, Wind, Hdg"
           ]
         },
         "TAKEOFF": {
@@ -258,7 +258,7 @@
           ]
         },
         "DESCENT": {
-          "from": "Descent",
+          "from": "Descent / Approach",
           "color": "yellow",
           "lines": [
             "ATIS, Altimeter => ATIS, Altimeter – Set",
@@ -545,8 +545,8 @@
             "DESCENT",
             "BEFORE LANDING",
             "LANDING",
-            "SHORT FIELD LANDING",
             "GO AROUND",
+            "SHORT FIELD LANDING",
             "AFTER LANDING",
             "SECURING"
           ]
@@ -651,7 +651,7 @@
             "Electric Fuel Pump => Electric Fuel Pump – On",
             "Mixture => Mixt. – Full Rich",
             "Beacon => Beacon – On",
-            "Primer => Primer – 3-4 Strokes, Lock",
+            "Primer => Primer – 5-6 Strokes, Lock",
             "Propeller Area => Propeller Area – Clear",
             "Starter => Starter – Engage",
             "!Crank 10s Max, Cool 20s",
@@ -679,6 +679,9 @@
           "color": "green",
           "lines": [
             "Parking Brake => Parking Brake – Set",
+            "Belts (Empty Seats Too) => Belts – Fastened (All Seats)",
+            "Controls => Controls – Free, Correct",
+            "Flight Instruments => Flight Instruments – Set",
             "Throttle~1 => Throttle – 2000 RPM",
             "Magnetos => Mags – 175 Max Drop",
             "Vacuum => Vacuum – 4.9 to 5.1 in Hg",
@@ -688,7 +691,8 @@
             "Electric Fuel Pump => Elec. Pump – Off, Then On",
             "Fuel Pressure => Fuel Pressure – Check",
             "Idle => Idle – Check",
-            "Throttle Friction => Throttle Friction – Set"
+            "Throttle Friction => Throttle Friction – Set",
+            "Master Switch => Master Switch – On"
           ]
         },
         "PRE-TAKEOFF": {
@@ -702,17 +706,13 @@
             "Carburetor Heat => Carb Heat – Off",
             "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Primer => Primer – Locked",
-            "Master Switch => Master Switch – On",
-            "Flight Instruments => Flight Instruments – Set",
-            "Belts (Empty Seats Too) => Belts – Fastened (All Seats)",
-            "Controls => Controls – Free, Correct",
             "Doors => Doors – Latched",
             "Transponder => XPDR – Alt",
             "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
             "Lights => Lights – On",
-            "Lineup => Lineup – Rwy, Hdg, Signs"
+            "Lineup => Lineup – Final Clear, Wind, Hdg"
           ]
         },
         "TAKEOFF": {
@@ -763,7 +763,7 @@
           ]
         },
         "DESCENT": {
-          "from": "Descent",
+          "from": "Descent / Approach",
           "color": "yellow",
           "lines": [
             "ATIS, Altimeter => ATIS, Altimeter – Set",

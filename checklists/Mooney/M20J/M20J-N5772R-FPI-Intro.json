@@ -1133,10 +1133,7 @@
               "expectation": "CHECK LOAD, VOLTAGE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "There is no alternator field switch, check alternator through load only, DO NOT turn of master.",
-              "type": "ITEM_WARNING"
-            },
+            {"prompt": "No alternator field switch: check the alternator by load only. Do not turn off the master.", "type": "ITEM_WARNING"},
             {
               "prompt": "Vacuum Gauge",
               "expectation": "NONE - UNINSTALLED",
@@ -1427,11 +1424,8 @@
               "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Lineup",
-              "expectation": "CHECK RWY, HDG, SIGNS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Lineup", "expectation": "FINAL CLEAR, WIND, HDG", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Check the runway signs too: the right runway, from the right place.", "type": "ITEM_NOTE"},
             {
               "prompt": "PRE TAKEOFF COMPLETE",
               "type": "ITEM_TITLE"
@@ -1660,7 +1654,7 @@
           ]
         },
         {
-          "title": "Before Approach / Descent",
+          "title": "Descent / Approach",
           "items": [
             {
               "prompt": "When: before top of descent, or about 20 nm out.",
@@ -1833,6 +1827,7 @@
               "prompt": "Final: 12 to 14\" MAP, 70 KIAS.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "A go-around is good ADM, never a failure. Train it and keep it sharp in instruction and flight reviews.", "type": "ITEM_NOTE"},
             {
               "prompt": "BEFORE LANDING COMPLETE",
               "type": "ITEM_TITLE"

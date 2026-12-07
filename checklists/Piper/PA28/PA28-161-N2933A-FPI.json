@@ -449,11 +449,7 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Primer",
-              "expectation": "3 STROKES, LOCK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Primer", "expectation": "5-6 STROKES, LOCK", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Propeller Area",
               "expectation": "CLEAR",
@@ -656,6 +652,22 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Seat Backs",
+              "expectation": "ERECT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Belts (Empty Seats Too)",
+              "expectation": "FASTEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Controls",
+              "expectation": "FREE, CORRECT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {"prompt": "Flight Instruments", "expectation": "SET, HDG TO COMPASS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
               "prompt": "Throttle",
               "expectation": "2000 RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -706,6 +718,12 @@
               "expectation": "RETARD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {
+              "prompt": "Master Switch",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {"prompt": "Engine Gauges", "expectation": "IN GREEN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "RUNUP COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -745,28 +763,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Master Switch",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "Engine Gauges", "expectation": "IN GREEN", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Flight Instruments", "expectation": "SET, HDG TO COMPASS", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Seat Backs",
-              "expectation": "ERECT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Belts (Empty Seats Too)",
-              "expectation": "FASTEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Controls",
-              "expectation": "FREE, CORRECT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Doors",
               "expectation": "LATCHED",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -787,11 +783,7 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Lineup",
-              "expectation": "CHECK RWY, HDG, SIGNS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Lineup", "expectation": "FINAL CLEAR, WIND, HDG", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "PRE TAKEOFF COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -968,7 +960,7 @@
           ]
         },
         {
-          "title": "Descent",
+          "title": "Descent / Approach",
           "items": [
             {"prompt": "When: leaving cruise altitude.", "type": "ITEM_NOTE"},
             {
@@ -1090,6 +1082,36 @@
           ]
         },
         {
+          "title": "Go Around",
+          "items": [
+            {
+              "prompt": "Throttle",
+              "expectation": "FULL OPEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Carburetor Heat",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Climb",
+              "expectation": "POSITIVE RATE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flaps",
+              "expectation": "RETRACT SLOWLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Airspeed",
+              "expectation": "79 KIAS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
           "title": "Short Field Landing",
           "items": [
             {
@@ -1125,36 +1147,6 @@
             {
               "prompt": "Flaps",
               "expectation": "RETRACT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
-          "title": "Go Around",
-          "items": [
-            {
-              "prompt": "Throttle",
-              "expectation": "FULL OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Carburetor Heat",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Climb",
-              "expectation": "POSITIVE RATE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "RETRACT SLOWLY",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Airspeed",
-              "expectation": "79 KIAS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]

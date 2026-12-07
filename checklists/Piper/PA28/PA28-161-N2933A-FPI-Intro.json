@@ -582,15 +582,8 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Primer (FPI)",
-              "expectation": "3 STROKES, LOCK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "FPI practice: 3 strokes, primed last so the fuel stays atomized. No start in 5 to 10 seconds: prime and try again.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "Primer (FPI)", "expectation": "5-6 STROKES, LOCK", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI practice: 5 to 6 strokes, primed last. The POH tries a start first and primes only if no start in 10 seconds.", "type": "ITEM_NOTE"},
             {
               "prompt": "Pull the primer out slowly so it fills with fuel, push it in firmly and lock it.",
               "type": "ITEM_NOTE"
@@ -844,6 +837,26 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Seat Backs",
+              "expectation": "ERECT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Belts (Empty Seats Too)",
+              "expectation": "FASTEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Controls",
+              "expectation": "FREE, CORRECT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flight Instruments",
+              "expectation": "SET, HDG TO COMPASS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Throttle",
               "expectation": "2000 RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -915,6 +928,16 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "Master Switch",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Engine Gauges",
+              "expectation": "IN GREEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "RUNUP COMPLETE",
               "type": "ITEM_TITLE"
             }
@@ -967,36 +990,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Master Switch",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Engine Gauges",
-              "expectation": "IN GREEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flight Instruments",
-              "expectation": "SET, HDG TO COMPASS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Seat Backs",
-              "expectation": "ERECT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Belts (Empty Seats Too)",
-              "expectation": "FASTEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Controls",
-              "expectation": "FREE, CORRECT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Doors",
               "expectation": "LATCHED",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1030,11 +1023,8 @@
               "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Lineup",
-              "expectation": "CHECK RWY, HDG, SIGNS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Lineup", "expectation": "FINAL CLEAR, WIND, HDG", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Check the runway signs too: the right runway, from the right place.", "type": "ITEM_NOTE"},
             {
               "prompt": "PRE TAKEOFF COMPLETE",
               "type": "ITEM_TITLE"
@@ -1242,7 +1232,7 @@
           ]
         },
         {
-          "title": "Descent",
+          "title": "Descent / Approach",
           "items": [
             {
               "prompt": "When: leaving cruise altitude.",
@@ -1342,6 +1332,7 @@
               "expectation": "FASTEN, ADJUST",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "A go-around is good ADM, never a failure. Train it and keep it sharp in instruction and flight reviews.", "type": "ITEM_NOTE"},
             {
               "prompt": "BEFORE LANDING COMPLETE",
               "type": "ITEM_TITLE"
@@ -1392,6 +1383,40 @@
           ]
         },
         {
+          "title": "Go Around",
+          "items": [
+            {
+              "prompt": "Throttle",
+              "expectation": "FULL OPEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Carburetor Heat",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Climb",
+              "expectation": "POSITIVE RATE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flaps",
+              "expectation": "RETRACT SLOWLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Airspeed",
+              "expectation": "79 KIAS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "The POH has no separate go around checklist: this follows its flap and climb speeds.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
           "title": "Short Field Landing",
           "items": [
             {
@@ -1432,40 +1457,6 @@
               "prompt": "Flaps",
               "expectation": "RETRACT",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
-          "title": "Go Around",
-          "items": [
-            {
-              "prompt": "Throttle",
-              "expectation": "FULL OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Carburetor Heat",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Climb",
-              "expectation": "POSITIVE RATE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "RETRACT SLOWLY",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Airspeed",
-              "expectation": "79 KIAS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "The POH has no separate go around checklist: this follows its flap and climb speeds.",
-              "type": "ITEM_NOTE"
             }
           ]
         },

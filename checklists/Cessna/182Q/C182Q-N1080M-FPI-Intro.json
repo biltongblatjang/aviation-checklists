@@ -1134,11 +1134,8 @@
               "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Lineup",
-              "expectation": "CHECK RWY, HDG, SIGNS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Lineup", "expectation": "FINAL CLEAR, WIND, HDG", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Check the runway signs too: the right runway, from the right place.", "type": "ITEM_NOTE"},
             {
               "prompt": "PRE TAKEOFF COMPLETE",
               "type": "ITEM_TITLE"
@@ -1461,7 +1458,7 @@
           ]
         },
         {
-          "title": "Descent",
+          "title": "Descent / Approach",
           "items": [
             {
               "prompt": "When: leaving cruise altitude.",
@@ -1583,6 +1580,7 @@
               "prompt": "Trim nose-up on final so you can hold the nose off and land on the main wheels.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "A go-around is good ADM, never a failure. Train it and keep it sharp in instruction and flight reviews.", "type": "ITEM_NOTE"},
             {
               "prompt": "BEFORE LANDING COMPLETE",
               "type": "ITEM_TITLE"
@@ -1633,55 +1631,6 @@
             },
             {
               "prompt": "In a strong crosswind use the least flaps needed for the field length (POH).",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
-          "title": "Short Field Landing (FPI)",
-          "items": [
-            {
-              "prompt": "Airspeed",
-              "expectation": "70-80 KIAS (FLAPS UP)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "40° (<95 KIAS)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Airspeed",
-              "expectation": "60 KIAS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Trim",
-              "expectation": "ADJUST",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Power",
-              "expectation": "IDLE AT OBSTACLE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Touchdown",
-              "expectation": "MAIN WHEELS FIRST",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Brakes",
-              "expectation": "APPLY HEAVILY",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "RETRACT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "With all three wheels down: flaps up, full up elevator, and brake hard without sliding the tires (POH).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1752,6 +1701,55 @@
             },
             {
               "prompt": "Set the CDI and the lateral and vertical modes for the missed approach (GFC 500 AFMS).",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Short Field Landing (FPI)",
+          "items": [
+            {
+              "prompt": "Airspeed",
+              "expectation": "70-80 KIAS (FLAPS UP)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flaps",
+              "expectation": "40° (<95 KIAS)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Airspeed",
+              "expectation": "60 KIAS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Trim",
+              "expectation": "ADJUST",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Power",
+              "expectation": "IDLE AT OBSTACLE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Touchdown",
+              "expectation": "MAIN WHEELS FIRST",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brakes",
+              "expectation": "APPLY HEAVILY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flaps",
+              "expectation": "RETRACT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "With all three wheels down: flaps up, full up elevator, and brake hard without sliding the tires (POH).",
               "type": "ITEM_NOTE"
             }
           ]

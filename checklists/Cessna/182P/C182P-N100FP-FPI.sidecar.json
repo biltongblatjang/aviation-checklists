@@ -37,8 +37,8 @@
           [
             "BEFORE LANDING",
             "LANDING",
-            "SHORT FIELD LANDING",
             "GO AROUND",
+            "SHORT FIELD LANDING",
             "AFTER LANDING",
             "SECURING"
           ]
@@ -160,7 +160,7 @@
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
             "Landing Light, Strobes => Ldg Light · Strobes – On",
-            "Lineup => Lineup – Rwy, Hdg, Signs"
+            "Lineup => Lineup – Final Clear, Wind, Hdg"
           ]
         },
         "TAKEOFF": {
@@ -211,7 +211,7 @@
           ]
         },
         "DESCENT": {
-          "from": "Descent",
+          "from": "Descent / Approach",
           "color": "yellow",
           "lines": [
             "Cowl Flaps => Cowl Flaps – Close",

@@ -1082,11 +1082,8 @@
               "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Lineup",
-              "expectation": "CHECK RWY, HDG, SIGNS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Lineup", "expectation": "FINAL CLEAR, WIND, HDG", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Check the runway signs too: the right runway, from the right place.", "type": "ITEM_NOTE"},
             {
               "prompt": "PRE TAKEOFF COMPLETE",
               "type": "ITEM_TITLE"
@@ -1413,45 +1410,7 @@
           ]
         },
         {
-          "title": "Before Approach (5 A'S)",
-          "items": [
-            {
-              "prompt": "When: before top of descent, or about 20 nm out.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "ATIS",
-              "expectation": "RECORD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Altimeter",
-              "expectation": "SET, DESTINATION",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Avionics",
-              "expectation": "SET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Approach Briefing",
-              "expectation": "BRIEFED ALOUD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Airplane Configuration",
-              "expectation": "REVIEW",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "BEFORE APPROACH COMPLETE",
-              "type": "ITEM_TITLE"
-            }
-          ]
-        },
-        {
-          "title": "Descent",
+          "title": "Descent / Approach",
           "items": [
             {
               "prompt": "When: leaving cruise altitude.",
@@ -1572,6 +1531,7 @@
               "prompt": "Pitch forces are heavier than a C172 or PA-28. Trim nose-up on final to hold the nose off and land on the mains.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "A go-around is good ADM, never a failure. Train it and keep it sharp in instruction and flight reviews.", "type": "ITEM_NOTE"},
             {
               "prompt": "BEFORE LANDING COMPLETE",
               "type": "ITEM_TITLE"
@@ -1613,45 +1573,6 @@
             },
             {
               "prompt": "Hold the nose off; never land nose-low. A bounce means go around. Strong crosswind: least flaps for the field (OM).",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
-          "title": "Short Field Landing",
-          "items": [
-            {
-              "prompt": "Flaps",
-              "expectation": "40°",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Airspeed",
-              "expectation": "69 MPH, POWER OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Touchdown",
-              "expectation": "MAIN WHEELS FIRST",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Nose Wheel",
-              "expectation": "LOWER AT ONCE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Brakes",
-              "expectation": "HEAVY, NO SKID",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "UP, FULL BACK ELEVATOR",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "On all three wheels: flaps up, full up elevator, brake hard without sliding the tires (OM).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1702,6 +1623,45 @@
               "prompt": "Cowl Flaps",
               "expectation": "OPEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
+          "title": "Short Field Landing",
+          "items": [
+            {
+              "prompt": "Flaps",
+              "expectation": "40°",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Airspeed",
+              "expectation": "69 MPH, POWER OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Touchdown",
+              "expectation": "MAIN WHEELS FIRST",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Nose Wheel",
+              "expectation": "LOWER AT ONCE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brakes",
+              "expectation": "HEAVY, NO SKID",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flaps",
+              "expectation": "UP, FULL BACK ELEVATOR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "On all three wheels: flaps up, full up elevator, brake hard without sliding the tires (OM).",
+              "type": "ITEM_NOTE"
             }
           ]
         },

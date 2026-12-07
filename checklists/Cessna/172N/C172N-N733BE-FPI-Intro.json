@@ -840,11 +840,8 @@
               "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Lineup",
-              "expectation": "CHECK RWY, HDG, SIGNS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Lineup", "expectation": "FINAL CLEAR, WIND, HDG", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Check the runway signs too: the right runway, from the right place.", "type": "ITEM_NOTE"},
             {
               "prompt": "PRE TAKEOFF COMPLETE",
               "type": "ITEM_TITLE"
@@ -1063,7 +1060,7 @@
           ]
         },
         {
-          "title": "Descent",
+          "title": "Descent / Approach",
           "items": [
             {
               "prompt": "When: leaving cruise altitude.",
@@ -1135,6 +1132,7 @@
               "expectation": "AS REQUIRED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "A go-around is good ADM, never a failure. Train it and keep it sharp in instruction and flight reviews.", "type": "ITEM_NOTE"},
             {
               "prompt": "BEFORE LANDING COMPLETE",
               "type": "ITEM_TITLE"
@@ -1189,6 +1187,45 @@
           ]
         },
         {
+          "title": "Go Around",
+          "items": [
+            {
+              "prompt": "Throttle",
+              "expectation": "FULL OPEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Carburetor Heat",
+              "expectation": "COLD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flaps",
+              "expectation": "20° IMMEDIATELY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Airspeed",
+              "expectation": "55 KIAS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Obstacles",
+              "expectation": "FLAPS 10°",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flaps",
+              "expectation": "RETRACT, 60 KIAS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Trim for climb at once. A landing trim setting pitches the nose up at full power.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
           "title": "Short Field Landing",
           "items": [
             {
@@ -1228,45 +1265,6 @@
             },
             {
               "prompt": "Control wheel full aft, brake hard without skidding.",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
-          "title": "Go Around",
-          "items": [
-            {
-              "prompt": "Throttle",
-              "expectation": "FULL OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Carburetor Heat",
-              "expectation": "COLD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "20° IMMEDIATELY",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Airspeed",
-              "expectation": "55 KIAS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Obstacles",
-              "expectation": "FLAPS 10°",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "RETRACT, 60 KIAS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Trim for climb at once. A landing trim setting pitches the nose up at full power.",
               "type": "ITEM_NOTE"
             }
           ]

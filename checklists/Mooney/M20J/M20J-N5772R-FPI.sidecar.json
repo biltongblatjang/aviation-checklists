@@ -184,7 +184,7 @@
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
             "Landing Light, Strobe Light => Ldg Light, Strobe – On",
-            "Lineup => Lineup – Rwy, Hdg, Signs"
+            "Lineup => Lineup – Final Clear, Wind, Hdg"
           ]
         },
         "TAKEOFF": {
@@ -239,7 +239,7 @@
           ]
         },
         "DESCENT": {
-          "from": "Before Approach / Descent",
+          "from": "Descent / Approach",
           "color": "yellow",
           "lines": [
             "ATIS, AWOS => ATIS / AWOS – Record",
