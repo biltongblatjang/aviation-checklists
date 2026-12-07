@@ -532,7 +532,7 @@
             {"prompt": "Mixture", "expectation": "ENRICH 50-100°F ROP", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "POH recommended lean: 50°F rich of peak (POH Section 4).", "type": "ITEM_NOTE"},
             {"prompt": "JPI", "expectation": "STEP TO EXIT", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Re-lean after altitude, power or carb heat change.", "type": "ITEM_NOTE"},
+            {"prompt": "Re-lean: altitude, power, carb heat.", "type": "ITEM_NOTE"},
             {"prompt": "LEANING COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -551,7 +551,7 @@
             {"prompt": "RICHEST flashes when the last cylinder peaks. Never lean to rough running (EDM-930 Pilot's Guide).", "type": "ITEM_NOTE"},
             {"prompt": "Mixture", "expectation": "~50°F LOP, OR SMOOTH", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "JPI", "expectation": "STEP TO EXIT", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Re-lean after altitude, power or carb heat change.", "type": "ITEM_NOTE"},
+            {"prompt": "Re-lean: altitude, power, carb heat.", "type": "ITEM_NOTE"},
             {"prompt": "LEANING COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
