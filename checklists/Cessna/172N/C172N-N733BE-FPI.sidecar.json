@@ -173,7 +173,7 @@
           "from": "Runup",
           "color": "green",
           "lines": [
-            "Parking Brake => Parking Brake – Set",
+            "Brakes => Brakes – Hold, Set",
             "Fuel Selector => Fuel Selector – Both",
             "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Throttle~1 => Throttle – 1700 RPM",

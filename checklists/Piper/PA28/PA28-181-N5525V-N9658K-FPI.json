@@ -652,11 +652,7 @@
               "prompt": "When: in the run-up area, into wind.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Parking Brake",
-              "expectation": "SET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Brakes", "expectation": "HOLD, SET", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Seat Backs",
               "expectation": "ERECT",

@@ -124,7 +124,7 @@
           "from": "Runup",
           "color": "green",
           "lines": [
-            "Brakes => Brakes – Hold",
+            "Brakes => Brakes – Hold, Set",
             "Flight Controls => Flight Controls",
             "Elevator, Rudder Trim => Trim – Takeoff",
             "Fuel Selector => Fuel – Both",

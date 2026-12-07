@@ -148,7 +148,7 @@
           "from": "Runup",
           "color": "green",
           "lines": [
-            "Brakes => Brakes – Hold",
+            "Brakes => Brakes – Hold, Set",
             "Flight Controls => Flight Controls – Free",
             "Cowl Flaps => Cowl Flaps – Open",
             "Ram Air => Ram Air – In",

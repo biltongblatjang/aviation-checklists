@@ -172,7 +172,7 @@
           "from": "Runup",
           "color": "green",
           "lines": [
-            "Parking Brake => Parking Brake – Set",
+            "Brakes => Brakes – Hold, Set",
             "Belts (Empty Seats Too) => Belts – Fastened (All Seats)",
             "Controls => Controls – Free, Correct",
             "Flight Instruments => Flight Instruments – Set",
@@ -678,7 +678,7 @@
           "from": "Runup",
           "color": "green",
           "lines": [
-            "Parking Brake => Parking Brake – Set",
+            "Brakes => Brakes – Hold, Set",
             "Belts (Empty Seats Too) => Belts – Fastened (All Seats)",
             "Controls => Controls – Free, Correct",
             "Flight Instruments => Flight Instruments – Set",
