@@ -493,7 +493,7 @@
           "color": "yellow",
           "lines": [
             "Control Wheel => Control Wheel – Hold, Overpower",
-            "Autopilot Rocker => AP Rocker – Off",
+            "AP ON/OFF Button => AP On/Off – Push Off",
             "Autopilot Breaker => AP Breaker – Pull if Req'd"
           ]
         },
