@@ -8,6 +8,7 @@
   "groups": [
     {
       "title": "Normal Procedures",
+      "category": "normal",
       "checklists": [
         {
           "title": "How To Use",
@@ -26,7 +27,7 @@
             {"prompt": "VFE 95 (flaps 10° to 40°)", "type": "ITEM_PLAINTEXT"},
             {"prompt": "VS 48 fwd CG, 41 aft (flaps up)", "type": "ITEM_PLAINTEXT"},
             {"prompt": "VSO 45 fwd CG, 38 aft (flaps 40°)", "type": "ITEM_PLAINTEXT"},
-            {"prompt": "VR 50 (lift nose wheel)", "type": "ITEM_PLAINTEXT"},
+            {"prompt": "VR 50 (flaps 10°)", "type": "ITEM_PLAINTEXT"},
             {"prompt": "VX 54 (62 at 10,000 ft)", "type": "ITEM_PLAINTEXT"},
             {"prompt": "VY 78 (72 at 10,000 ft)", "type": "ITEM_PLAINTEXT"},
             {"prompt": "Normal climb 85 to 95", "type": "ITEM_PLAINTEXT"},
@@ -126,7 +127,6 @@
               "prompt": "EMPENNAGE",
               "type": "ITEM_TITLE"
             },
-            {"prompt": "Rudder Gust Lock", "expectation": "REMOVE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Elevator, Rudder, Trim", "expectation": "CHECK", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Tail Tie-Down", "expectation": "REMOVE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
@@ -162,7 +162,7 @@
         {
           "title": "Before Start",
           "items": [
-            {"prompt": "When: preflight done, passengers aboard.", "type": "ITEM_NOTE"},
+            {"prompt": "When: preflight done, all aboard.", "type": "ITEM_NOTE"},
             {"prompt": "Tow Bar", "expectation": "STOWED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Passenger Briefing (SAFETY)", "expectation": "GIVEN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Seats, Seat Track, Belts", "expectation": "ADJUST, LOCK", "type": "ITEM_CHALLENGE_RESPONSE"},
@@ -258,11 +258,7 @@
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Nav, Taxi, Landing, Panel Lights",
-              "expectation": "ON at required",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Nav, Taxi, Landing, Panel Lights", "expectation": "ON AS REQUIRED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Overprimed or flooded: see Start (Flooded).", "type": "ITEM_WARNING"},
             {"prompt": "START COMPLETE", "type": "ITEM_TITLE"}
           ]
@@ -290,7 +286,7 @@
         {
           "title": "Before Taxi",
           "items": [
-            {"prompt": "When: engine running, parking brake set.", "type": "ITEM_NOTE"},
+            {"prompt": "When: engine running, brakes on.", "type": "ITEM_NOTE"},
             {"prompt": "Mixture", "expectation": "LEAN FOR TAXI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Avionics Master",
@@ -402,7 +398,7 @@
             {"prompt": "Mixture", "expectation": "RICH (BEST PWR MTN)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Propeller", "expectation": "HIGH RPM (FULL IN)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Pitot Heat", "expectation": "ON IF VISIBLE MOISTURE", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Placard: pitot heat must be on in IMC below 40°F.", "type": "ITEM_NOTE"},
+            {"prompt": "Placard: pitot heat ON in IMC <40°F.", "type": "ITEM_NOTE"},
             {"prompt": "Transponder", "expectation": "ALT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Flight Plan (GTN)", "expectation": "SET, CHECKED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "CDI Source (GTN)", "expectation": "SET", "type": "ITEM_CHALLENGE_RESPONSE"},
@@ -411,7 +407,7 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Go Around Button", "expectation": "PRESS (TO MODE)", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "GO AROUND Button", "expectation": "PRESS (TO MODE)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Lateral Mode", "expectation": "HDG OR NAV", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Altitude Preselect", "expectation": "SET", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "IAS Reference", "expectation": "78 (VY) OR 90 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"},
@@ -451,7 +447,7 @@
             {"prompt": "Airspeed Indicator", "expectation": "ALIVE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Rotate (Lift Nose Wheel)", "expectation": "50 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Climb", "expectation": "70 (FLAPS 20°), 80 (UP)", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Flaps", "expectation": "UP ABOVE 70 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"}
+            {"prompt": "Flaps", "expectation": "UP >70 KIAS & 200 FT AGL", "type": "ITEM_CHALLENGE_RESPONSE"}
           ]
         },
         {
@@ -478,7 +474,7 @@
             {"prompt": "Elevator", "expectation": "SLIGHTLY TAIL LOW", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Lift Off", "expectation": "49 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Climb (Obstacle)", "expectation": "57 KIAS", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Flaps", "expectation": "UP SLOWLY, ABOVE 70", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Flaps", "expectation": "UP SLOWLY >70 & 200 FT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Climb", "expectation": "78 KIAS (VY)", "type": "ITEM_CHALLENGE_RESPONSE"}
           ]
         },
@@ -525,9 +521,9 @@
         {
           "title": "Leaning (Rich of Peak)",
           "items": [
-            {"prompt": "When: cruise power set, CHT below 380°F.", "type": "ITEM_NOTE"},
-            {"prompt": "Power", "expectation": "65% OR LESS, MP, RPM SET", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "POH: lean by EGT at 75% power or less; peak EGT only at 65% or less. Own practice: 65% or less.", "type": "ITEM_NOTE"},
+            {"prompt": "When: cruise, CHT <380°F.", "type": "ITEM_NOTE"},
+            {"prompt": "Power", "expectation": "<65%, MP, RPM", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "POH: lean <75% power; peak EGT only <65%.", "type": "ITEM_NOTE"},
             {"prompt": "Mixture", "expectation": "PRE-LEAN, WAIT 1 MIN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "JPI LF", "expectation": "TAP, ROP SHOWN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "If LOP shows, hold STEP and LF until ROP appears (EDM-930 Pilot's Guide, Section 5).", "type": "ITEM_NOTE"},
@@ -535,9 +531,27 @@
             {"prompt": "Lean about 10°F per second without pausing. LEANEST flashes on the first cylinder to peak.", "type": "ITEM_NOTE"},
             {"prompt": "Mixture", "expectation": "ENRICH 50-100°F ROP", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "POH recommended lean: 50°F rich of peak (POH Section 4).", "type": "ITEM_NOTE"},
-            {"prompt": "POH: no lean of peak. Own practice: LOP allowed with the EDM-930 engine monitor (Mike Busch guidance).", "type": "ITEM_NOTE"},
             {"prompt": "JPI", "expectation": "STEP TO EXIT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Re-lean after any change of altitude, power or carb heat (POH).", "type": "ITEM_NOTE"},
+            {"prompt": "LEANING COMPLETE", "type": "ITEM_TITLE"}
+          ]
+        },
+        {
+          "title": "Leaning (Lean of Peak)",
+          "items": [
+            {"prompt": "When: cruise, CHT <380°F.", "type": "ITEM_NOTE"},
+            {"prompt": "POH: no lean of peak. Own practice: LOP with the EDM-930 engine monitor (Mike Busch guidance).", "type": "ITEM_NOTE"},
+            {"prompt": "Throttle", "expectation": "JUST BELOW FULL", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Carb Heat", "expectation": "SLIGHTLY ON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Propeller", "expectation": "2200 RPM OR LESS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Mixture", "expectation": "PRE-LEAN, WAIT 1 MIN", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "JPI LF", "expectation": "TAP, LOP SHOWN", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "If ROP shows, hold STEP and LF until LOP appears (EDM-930 Pilot's Guide, Section 5).", "type": "ITEM_NOTE"},
+            {"prompt": "Mixture", "expectation": "LEAN UNTIL RICHEST", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "RICHEST flashes when the last cylinder peaks. Never lean to rough running (EDM-930 Pilot's Guide).", "type": "ITEM_NOTE"},
+            {"prompt": "Mixture", "expectation": "~50°F LOP, OR SMOOTH", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "JPI", "expectation": "STEP TO EXIT", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Re-lean after any change of altitude, power or carb heat.", "type": "ITEM_NOTE"},
             {"prompt": "LEANING COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -588,7 +602,7 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Disengage the autopilot below 800 ft AGL, or 200 ft AGL on an approach (GFC 500 AFMS).", "type": "ITEM_NOTE"},
+            {"prompt": "Autopilot off <800 ft AGL, <200 ft AGL on an approach (GFC 500 AFMS).", "type": "ITEM_NOTE"},
             {"prompt": "BEFORE LANDING COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -623,7 +637,7 @@
               "expectation": "OPEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Go Around Button", "expectation": "AS REQUIRED", "type": "ITEM_CHALLENGE_RESPONSE"}
+            {"prompt": "GO AROUND Button", "expectation": "PRESS", "type": "ITEM_CHALLENGE_RESPONSE"}
           ]
         },
         {
@@ -716,9 +730,9 @@
             {"prompt": "Oil Level", "expectation": "CHECK, 2 QT SPARE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Tach Logbook", "expectation": "ENTRY MADE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Cabin, Windshield", "expectation": "CLEAN", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Control Lock", "expectation": "INSTALL IF REQUIRED", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Chocks", "expectation": "INSTALL", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Pitot Cover, Cowl Plugs", "expectation": "INSTALL", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Control Lock", "expectation": "IF REQUIRED", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Chocks", "expectation": "IF REQUIRED", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Pitot Cover, Cowl Plugs", "expectation": "IF REQUIRED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Personal Items, Trash",
               "expectation": "REMOVE",
@@ -736,6 +750,7 @@
     },
     {
       "title": "Abnormal Procedures",
+      "category": "abnormal",
       "checklists": [
         {
           "title": "Carburetor Icing",
@@ -859,6 +874,7 @@
     },
     {
       "title": "Emergency Procedures",
+      "category": "emergency",
       "checklists": [
         {
           "title": "Engine Fire During Start",

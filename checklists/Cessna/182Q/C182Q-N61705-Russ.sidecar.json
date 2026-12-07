@@ -104,7 +104,6 @@
           "from": "Preflight Inspection",
           "color": "blue",
           "lines": [
-            "Rudder Gust Lock => Rudder Gust Lock – Remove",
             "Elevator, Rudder, Trim => Elevator · Rudder · Trim"
           ]
         },
@@ -213,7 +212,7 @@
             "Flight Plan (GTN) => Flight Plan – Set",
             "CDI Source (GTN) => CDI Source – Set",
             "Autopilot => Autopilot – Off",
-            "Go Around Button => Go Around Btn – Press (TO)",
+            "GO AROUND Button => GA Button – Press (TO)",
             "Lateral Mode => Lateral – HDG or NAV",
             "Altitude Preselect => Alt Preselect – Set",
             "IAS Reference => IAS – 78 (VY) or 90",
@@ -235,7 +234,7 @@
             "EGT => EGT – Low 1400s °F",
             "Rotate (Lift Nose Wheel) => Rotate – 50 KIAS",
             "Climb => Climb – 70 (F20), 80 (Up)",
-            "Flaps~2 => Flaps – Up Above 70 KIAS"
+            "Flaps~2 => Flaps – Up >70, 200 AGL"
           ]
         },
         "SHORT / SOFT TAKEOFF": {
@@ -247,7 +246,7 @@
             "Elevator => Slightly Tail Low",
             "Lift Off => Lift Off – 49 KIAS",
             "Climb (Obstacle) => Obstacle – 57 KIAS",
-            "Flaps~2 => Flaps – Up Slowly >70",
+            "Flaps~2 => Flaps – Up >70, 200 AGL",
             "Climb => Then – 78 KIAS"
           ]
         },
@@ -345,9 +344,7 @@
             "Oil Level => Oil – Check, 2 Qt Spare",
             "Tach Logbook => Tach Logbook – Entry",
             "Cabin, Windshield => Cabin, Windshield – Clean",
-            "Control Lock => Control Lock – If Req'd",
-            "Chocks => Chocks – In",
-            "Pitot Cover, Cowl Plugs => Pitot Cover, Plugs – In",
+            "!Away: Lock, Chocks, Covers",
             "Doors, Baggage Door => Doors – Lock"
           ]
         },
@@ -471,7 +468,7 @@
             "Trim => Trim – Adjust",
             "Flaps~2 => Flaps – Up Slowly Above 70",
             "Cowl Flaps => Cowl Flaps – Open",
-            "Go Around Button => Go Around Btn – As Req'd"
+            "GO AROUND Button => GO AROUND Btn – Press"
           ]
         },
         "CARB ICE": {
@@ -503,7 +500,7 @@
             "V Speeds (KIAS) MGW 2,950 lb|VFE 95 (flaps 10° to 40°) => VFE 95 (flaps past 10°)",
             "V Speeds (KIAS) MGW 2,950 lb|VS 48 fwd CG, 41 aft (flaps up) => VS 48 (flaps up, fwd CG)",
             "V Speeds (KIAS) MGW 2,950 lb|VSO 45 fwd CG, 38 aft (flaps 40°) => VSO 45 (flaps 40°, fwd CG)",
-            "V Speeds (KIAS) MGW 2,950 lb|VR 50 (lift nose wheel) => VR 50",
+            "V Speeds (KIAS) MGW 2,950 lb|VR 50 (flaps 10°) => VR 50 (flaps 10°)",
             "V Speeds (KIAS) MGW 2,950 lb|VX 54 (62 at 10,000 ft) => VX 54 (62 at 10,000)",
             "V Speeds (KIAS) MGW 2,950 lb|VY 78 (72 at 10,000 ft) => VY 78 (72 at 10,000)",
             "V Speeds (KIAS) MGW 2,950 lb|Normal climb 85 to 95 => Climb 85 to 95",
