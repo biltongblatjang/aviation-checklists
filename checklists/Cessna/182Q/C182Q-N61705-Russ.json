@@ -359,9 +359,7 @@
             },
             {"prompt": "EDM Normalize", "expectation": "ON (HOLD LF 3 SEC)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Magnetos", "expectation": "R, L | DROP 150/DIFF 50, ALL EGTS RISE", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "R mag: top plugs, EGTs 1, 3, 5 run high. L mag: the reverse.", "type": "ITEM_NOTE"},
-            {"prompt": "One EGT drops: dead or fouled plug. No RPM drop, no EGT rise: P-lead open (hot mag). Do not fly.", "type": "ITEM_NOTE"},
-            {"prompt": "Fouled plug: both mags, 2200 RPM, lean to peak RPM for 10 sec, rich, recheck.", "type": "ITEM_NOTE"},
+            {"prompt": "One EGT drops: fouled plug; 2200 RPM, lean to RPM peak 10 s, rich, recheck. No drop or rise: hot mag, no flight.", "type": "ITEM_NOTE"},
             {"prompt": "Prop Check 1", "expectation": "1900, PROP 1700, -2 IN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Throttle to 1900 RPM, prop back to 1700 RPM, then throttle back 2 in MP.", "type": "ITEM_NOTE"},
             {"prompt": "Prop Check 2", "expectation": "PROP MAX, THR 1700", "type": "ITEM_CHALLENGE_RESPONSE"},
@@ -528,13 +526,13 @@
             {"prompt": "POH: lean <75% power; peak EGT only <65%.", "type": "ITEM_NOTE"},
             {"prompt": "Mixture", "expectation": "PRE-LEAN, WAIT 1 MIN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "JPI LF", "expectation": "TAP, ROP SHOWN", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "If LOP shows, hold STEP and LF until ROP appears (EDM-930 Pilot's Guide, Section 5).", "type": "ITEM_NOTE"},
+            {"prompt": "If LOP shows, hold STEP and LF until ROP appears (EDM-930 guide).", "type": "ITEM_NOTE"},
             {"prompt": "Mixture", "expectation": "LEAN UNTIL LEANEST", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Lean about 10°F per second without pausing. LEANEST flashes on the first cylinder to peak.", "type": "ITEM_NOTE"},
             {"prompt": "Mixture", "expectation": "ENRICH 50-100°F ROP", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "POH recommended lean: 50°F rich of peak (POH Section 4).", "type": "ITEM_NOTE"},
             {"prompt": "JPI", "expectation": "STEP TO EXIT", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Re-lean after any change of altitude, power or carb heat (POH).", "type": "ITEM_NOTE"},
+            {"prompt": "Re-lean after altitude, power or carb heat change.", "type": "ITEM_NOTE"},
             {"prompt": "LEANING COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -542,18 +540,18 @@
           "title": "Leaning (Lean of Peak)",
           "items": [
             {"prompt": "When: cruise, CHT <380°F.", "type": "ITEM_NOTE"},
-            {"prompt": "POH: no lean of peak. Own practice: LOP with the EDM-930 engine monitor (Mike Busch guidance).", "type": "ITEM_NOTE"},
+            {"prompt": "POH: no LOP. Mike Busch: LOP with the EDM-930 engine monitor.", "type": "ITEM_NOTE"},
             {"prompt": "Throttle", "expectation": "JUST BELOW FULL", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Carb Heat", "expectation": "SLIGHTLY ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Propeller", "expectation": "2200 RPM OR LESS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Mixture", "expectation": "PRE-LEAN, WAIT 1 MIN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "JPI LF", "expectation": "TAP, LOP SHOWN", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "If ROP shows, hold STEP and LF until LOP appears (EDM-930 Pilot's Guide, Section 5).", "type": "ITEM_NOTE"},
+            {"prompt": "If ROP shows, hold STEP and LF until LOP appears (EDM-930 guide).", "type": "ITEM_NOTE"},
             {"prompt": "Mixture", "expectation": "LEAN UNTIL RICHEST", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "RICHEST flashes when the last cylinder peaks. Never lean to rough running (EDM-930 Pilot's Guide).", "type": "ITEM_NOTE"},
             {"prompt": "Mixture", "expectation": "~50°F LOP, OR SMOOTH", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "JPI", "expectation": "STEP TO EXIT", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Re-lean after any change of altitude, power or carb heat.", "type": "ITEM_NOTE"},
+            {"prompt": "Re-lean after altitude, power or carb heat change.", "type": "ITEM_NOTE"},
             {"prompt": "LEANING COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -582,7 +580,7 @@
         {
           "title": "Before Landing",
           "items": [
-            {"prompt": "When: midfield downwind, or 5 nm out on a straight-in.", "type": "ITEM_NOTE"},
+            {"prompt": "When: downwind or 5 nm final.", "type": "ITEM_NOTE"},
             {
               "prompt": "Cowl Flaps",
               "expectation": "CLOSED",
@@ -799,7 +797,7 @@
             {"prompt": "Volts (JPI)", "expectation": "CHECK NORMAL", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Alarm Again", "expectation": "LAND SOON AS PRACTICAL", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Electrical Load", "expectation": "MINIMIZE", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "N61705 has no ammeter or voltage light: the JPI 930 is the only volts and amps display.", "type": "ITEM_NOTE"},
+            {"prompt": "No ammeter or volts light: the JPI 930 shows volts and amps.", "type": "ITEM_NOTE"},
             {"prompt": "The battery can supply the system for a limited time only. At night, keep power for the flaps and landing light (POH).", "type": "ITEM_NOTE"}
           ]
         },
