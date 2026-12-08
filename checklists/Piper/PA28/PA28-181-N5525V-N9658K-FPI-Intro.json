@@ -888,6 +888,11 @@
               "expectation": "SET, HDG TO COMPASS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Autopilot (25V)", "expectation": "ROLL, HDG, OVERPOWER", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Supplement 3: coupler HDG, AP ON; roll knob left, right: wheel follows. Then HDG mode: bug left, right: wheel follows.", "type": "ITEM_NOTE"},
+            {"prompt": "Overpower the servo both ways, then AP OFF.", "type": "ITEM_NOTE"},
+            {"prompt": "Electric Trim (FPI)", "expectation": "BOTH WAYS, OVERPOWER", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI: not in Supplement 4. Yoke switch both ways, wheel moves; overpower by hand; manual trim free.", "type": "ITEM_NOTE"},
             {
               "prompt": "Throttle",
               "expectation": "2000 RPM",
@@ -1972,20 +1977,13 @@
               "expectation": "HOLD, OVERPOWER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Autopilot Rocker",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "AP ON/OFF Button", "expectation": "PUSH OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Autopilot Breaker",
               "expectation": "PULL IF REQUIRED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "AutoControl IIIB: rocker OFF or pull the AP breaker (25V S/N is in range). Overpower at either wheel (Supplement 3).",
-              "type": "ITEM_NOTE"
-            }
+            {"prompt": "AutoControl IIIB: ON/OFF button OFF (POH: rocker) or pull the AP breaker. Overpower at either wheel (Supplement 3).", "type": "ITEM_NOTE"}
           ]
         },
         {

@@ -49,6 +49,12 @@ jobs:
           create_release: false
           formats: 4col,csv,ace,gplt,fmd,card
 
+      - name: Number the 4col pages (Page n of N in the bottom margin)
+        continue-on-error: true
+        run: |
+          python3 -m pip install -q --break-system-packages pypdf reportlab || python3 -m pip install -q pypdf reportlab
+          python3 tools/page-numbers.py output-release/*.4col.pdf
+
       - name: Add the card table to the release notes
         run: node tools/release-table.js latest > output.md
         

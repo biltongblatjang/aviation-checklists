@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "name": "C182Q",
+    "makeAndModel": "Cessna Skylane 182Q (C182)",
+    "aircraftInfo": "N61705 Maintenance",
+    "copyrightInfo": "DRAFT. Owner maintenance checklists for N61705. Not for flight use."
+  },
+  "groups": [
+    {
+      "title": "Maintenance",
+      "category": "normal",
+      "checklists": [
+        {
+          "title": "Oil Change Part 1 (Drain)",
+          "items": [
+            {
+              "prompt": "PREPARATION",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Engine",
+              "expectation": "RUN TO OPERATING TEMP",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Shut Down, In Hangar",
+              "expectation": "ENGINE WARM",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Top Cowling",
+              "expectation": "REMOVE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Lower Cowling",
+              "expectation": "LOOSEN R SIDE BOLTS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Drain Bucket",
+              "expectation": "UNDER COWLING",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Sample Bottle",
+              "expectation": "READY BY BUCKET",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "SUMP DRAIN, FILTER LOOSENING",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Drain Tube",
+              "expectation": "THRU COWLING TO BUCKET",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Drain Hose",
+              "expectation": "ATTACH TO SUMP DRAIN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Sump Drain",
+              "expectation": "PUSH, TWIST, OIL RUNS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Oil Sample",
+              "expectation": "COLLECT IN BOTTLE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Filter Safety Wire",
+              "expectation": "CUT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Oil Filter",
+              "expectation": "CRACK OPEN 1-2 TURNS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Oil Filler Cap",
+              "expectation": "OPEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Oil System",
+              "expectation": "DRAIN OVERNIGHT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
+          "title": "Oil Change Part 2 (Filter, Refill)",
+          "items": [
+            {
+              "prompt": "SUMP DISCONNECT, FILTER REMOVAL",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Drain Hose",
+              "expectation": "PULL OFF, THREAD OUT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Sump Drain Nipple",
+              "expectation": "WIPE CLEAN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Drain Bucket",
+              "expectation": "MOVE AWAY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Rags",
+              "expectation": "UNDER FILTER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Filter (Socket Wrench)",
+              "expectation": "UNSCREW 2-3 TURNS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Ziplock Bag",
+              "expectation": "OVER FILTER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Oil Filter",
+              "expectation": "OFF BY HAND, INTO BAG",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Mount Spill",
+              "expectation": "ONTO RAGS, REPLACE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "SAFETY WIRE, NEW FILTER",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Old Safety Wire",
+              "expectation": "CUT, REMOVE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "New Wire, 80 cm",
+              "expectation": "THRU BOLT HOLE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Wire to Bolt",
+              "expectation": "TWIST ½ TO FILTER DEPTH",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "New Oil Filter",
+              "expectation": "HAND TIGHT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Filter (Torque Wrench)",
+              "expectation": "16-18 FT-LBS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Wire to Filter",
+              "expectation": "TWIST, SECURE, TRIM",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "OIL REFILL, LEAK CHECK",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "First Quart",
+              "expectation": "ADD VIA FILLER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Sump, Filter Mount",
+              "expectation": "CHECK FOR LEAKS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Remaining Oil",
+              "expectation": "ADD 9 QT (10 TOTAL)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Sump, Filter Mount",
+              "expectation": "RECHECK FOR LEAKS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Oil Filler Cap",
+              "expectation": "SECURE, TIGHT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Rags, Oil Residue",
+              "expectation": "REMOVE, WIPE CLEAN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
+          "title": "Oil Change Part 3 (Check, Run)",
+          "items": [
+            {
+              "prompt": "INSPECTION BEFORE RUN",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Sump Drain Nipple",
+              "expectation": "NO LEAKS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Oil Filler Cap",
+              "expectation": "TIGHT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Filter, Safety Wire",
+              "expectation": "CHECK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Engine Compartment",
+              "expectation": "NO RAGS OR TOOLS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "LEAK CHECK RUN",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Airplane",
+              "expectation": "OUT OF HANGAR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Engine",
+              "expectation": "RUN 1200 RPM, 3 MIN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Oil Pressure",
+              "expectation": "GREEN IN 30 SEC",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Engine",
+              "expectation": "SHUT DOWN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Compartment, Filter",
+              "expectation": "CHECK FOR LEAKS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "POST-RUN SECURING",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Airplane",
+              "expectation": "BACK IN HANGAR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Tools, Rags",
+              "expectation": "ALL ACCOUNTED FOR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cowlings (Top, Lower R Bolts)",
+              "expectation": "REPLACE, SECURE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Dipstick",
+              "expectation": "ADD TO 10 QT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Oil Sample",
+              "expectation": "FORM DONE, MAIL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Logbook Entry",
+              "expectation": "COMPLETE, SIGN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
