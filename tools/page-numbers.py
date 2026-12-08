@@ -14,10 +14,9 @@ from reportlab.pdfgen import canvas
 
 
 def stamp(path):
-    reader = PdfReader(path)
-    total = len(reader.pages)
-    writer = PdfWriter()
-    for n, page in enumerate(reader.pages, start=1):
+    writer = PdfWriter(clone_from=path)   # pages attached to the writer (pypdf 6 and 7)
+    total = len(writer.pages)
+    for n, page in enumerate(writer.pages, start=1):
         w = float(page.mediabox.width)
         buf = io.BytesIO()
         c = canvas.Canvas(buf, pagesize=(w, float(page.mediabox.height)))
@@ -29,9 +28,6 @@ def stamp(path):
         c.save()
         buf.seek(0)
         page.merge_page(PdfReader(buf).pages[0])
-        writer.add_page(page)
-    if reader.metadata:
-        writer.add_metadata(dict(reader.metadata))
     with open(path, 'wb') as f:
         writer.write(f)
 
