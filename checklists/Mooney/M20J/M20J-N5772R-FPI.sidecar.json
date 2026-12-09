@@ -168,7 +168,7 @@
             "Engine Monitor~1 => JPI – Hold LF 3s",
             "Magnetos R, L => Mags – Max 175/Diff 50, All EGTs Rise",
             "Propeller => Prop – Cycle 3X",
-            "Alternator, Volts => Alt / Volts – Load, Voltage",
+            "Alternator (FPI) => Alt – Ldg Lt On, Charging",
             "Oil Temp, Pressure => Oil Temp, Pressure – Green",
             "Throttle~2 => Throttle – Idle, then 1000",
             "Engine Monitor~2 => JPI – Exit Normalize",
@@ -524,8 +524,8 @@
           "color": "orange",
           "lines": [
             "Volts Warning Light => Volts Light – Steady",
-            "Radio, Avionics Master => Avionics Master – Off",
-            "Master Switch (ALT, BAT) => Master – Off, then On",
+            "Avionics Master => Avionics Master – Off",
+            "Master Switch => Master – Off, then On",
             "Alternator Field Circuit Breaker => Light On: Alt Field CB – Pull",
             "Nonessential Electrical => Nonessential – Off"
           ]

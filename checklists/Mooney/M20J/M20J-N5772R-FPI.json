@@ -763,12 +763,8 @@
               "expectation": "CYCLE 3X, HIGH RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Alternator, Volts",
-              "expectation": "CHECK LOAD, VOLTAGE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "No alternator field switch: check the alternator by load only. Do not turn off the master.", "type": "ITEM_WARNING"},
+            {"prompt": "Alternator (FPI)", "expectation": "LDG LT ON, CHARGING", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "No field switch: never turn off the master to test.", "type": "ITEM_WARNING"},
             {
               "prompt": "Vacuum Gauge",
               "expectation": "NONE - UNINSTALLED",
@@ -1842,12 +1838,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Radio, Avionics Master",
+              "prompt": "Avionics Master",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Master Switch (ALT, BAT)",
+              "prompt": "Master Switch",
               "expectation": "OFF, THEN ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -2548,11 +2544,7 @@
               "prompt": "Stall warning and gear warning are not available with the Master Switch OFF.",
               "type": "ITEM_WARNING"
             },
-            {
-              "prompt": "Avionics Master",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Avionics Master", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "All Electrical Switches",
               "expectation": "OFF",

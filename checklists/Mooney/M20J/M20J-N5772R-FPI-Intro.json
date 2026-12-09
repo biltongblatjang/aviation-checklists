@@ -618,6 +618,7 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "AVIONICS MASTER: just right of the red master switch, right of the ignition. The POH calls it the Radio Master.", "type": "ITEM_NOTE"},
             {
               "prompt": "Circuit Breakers",
               "expectation": "CHECK IN",
@@ -959,6 +960,7 @@
             {"prompt": "FPI: JPI Fuel On Board", "expectation": "SET (50 GAL AT LVK)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "FPI practice: at the REFUEL? prompt, 50 gal after Livermore refueling (25 per tank). Elsewhere, enter what is aboard.", "type": "ITEM_NOTE"},
             {"prompt": "JPI fuel figures are not primary: use the gauges and a visual check.", "type": "ITEM_NOTE"},
+            {"prompt": "EGT/FF switch: 3 positions; the unmarked center is ALL (temps and fuel flow). FPI practice: ALL (JPI Guide p. 44).", "type": "ITEM_NOTE"},
             {
               "prompt": "Fuel Selector",
               "expectation": "TEST EACH, FULLER",
@@ -1090,12 +1092,10 @@
               "prompt": "Cycle 3X, return to high RPM (check MP rises).",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Alternator, Volts",
-              "expectation": "CHECK LOAD, VOLTAGE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "No alternator field switch: check the alternator by load only. Do not turn off the master.", "type": "ITEM_WARNING"},
+            {"prompt": "Alternator (FPI)", "expectation": "LDG LT ON, CHARGING", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI: not in the POH run-up (its ammeter check is after start). At 1900 RPM the alternator should carry the landing light.", "type": "ITEM_NOTE"},
+            {"prompt": "Ammeter is center-zero: needle at zero or plus with the light on.", "type": "ITEM_NOTE"},
+            {"prompt": "No field switch: never turn off the master to test.", "type": "ITEM_WARNING"},
             {
               "prompt": "Vacuum Gauge",
               "expectation": "NONE - UNINSTALLED",
@@ -2135,6 +2135,7 @@
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI practice: leave the airplane better than you found it.", "type": "ITEM_NOTE"},
             {
               "prompt": "SECURING COMPLETE",
               "type": "ITEM_TITLE"
@@ -2596,12 +2597,12 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Radio, Avionics Master",
+              "prompt": "Avionics Master",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Master Switch (ALT, BAT)",
+              "prompt": "Master Switch",
               "expectation": "OFF, THEN ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -2614,6 +2615,7 @@
               "expectation": "PULL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "ALTNR FIELD (5 A): breaker panel, second row from the top, far right.", "type": "ITEM_NOTE"},
             {
               "prompt": "Nonessential Electrical",
               "expectation": "OFF",
@@ -2643,6 +2645,7 @@
               "expectation": "RESET ONCE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "ALTNR FIELD (5 A): breaker panel, second row from the top, far right.", "type": "ITEM_NOTE"},
             {
               "prompt": "If Warning Light Still Flashing:",
               "type": "ITEM_TITLE"
@@ -3399,11 +3402,7 @@
               "prompt": "Stall warning and gear warning are not available with the Master Switch OFF.",
               "type": "ITEM_WARNING"
             },
-            {
-              "prompt": "Avionics Master",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Avionics Master", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "All Electrical Switches",
               "expectation": "OFF",

@@ -1955,6 +1955,7 @@
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI practice: leave the airplane better than you found it.", "type": "ITEM_NOTE"},
             {
               "prompt": "SECURING COMPLETE",
               "type": "ITEM_TITLE"
