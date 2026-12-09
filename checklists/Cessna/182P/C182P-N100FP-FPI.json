@@ -399,6 +399,7 @@
               "expectation": "BOTH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "BEFORE START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -616,6 +617,7 @@
               "expectation": "ALT, VFR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Taxi Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
@@ -713,6 +715,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Ammeter", "expectation": "CHARGING", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Throttle", "expectation": "IDLE CHECK, 1000 RPM", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Engine Monitor",
               "expectation": "HOLD LF, EXIT",
@@ -1357,6 +1360,7 @@
               "expectation": "SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "ELT", "expectation": "VERIFY SILENT (121.5)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Avionics, Electrical",
               "expectation": "OFF",
@@ -1399,11 +1403,6 @@
             {
               "prompt": "EMERG AVIONICS",
               "expectation": "OFF, COVER DOWN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "ELT",
-              "expectation": "VERIFY SILENT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

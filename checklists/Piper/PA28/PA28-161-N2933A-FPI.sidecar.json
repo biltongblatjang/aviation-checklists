@@ -140,11 +140,11 @@
           "color": "blue",
           "lines": [
             "Before Start|FPI: Tow Bar => Tow Bar – Stowed",
+            "Before Start|FPI: Keys => Keys – In Ignition",
             "Throttle => Throttle – Open 1/4 Inch",
             "Master Switch => Master Switch – On",
             "Electric Fuel Pump => Electric Fuel Pump – On",
             "Mixture => Mixt. – Full Rich",
-            "Beacon => Beacon – On",
             "Primer => Primer – 5-6 Strokes, Lock",
             "Propeller Area => Propeller Area – Clear",
             "Starter => Starter – Engage",
@@ -164,6 +164,7 @@
             "Altimeter => Altimeter – Set",
             "Transponder => XPDR – Alt",
             "Fuel Selector => Fuel Sel. – Test Each, Fullest",
+            "FPI: Landing Light => Ldg Light – On (Taxi)",
             "Taxi Briefing => Taxi Briefing – Aloud",
             "Parking Brake => Parking Brake – Release"
           ]
@@ -195,6 +196,7 @@
             "Fuel Pressure => Fuel Pressure – Check",
             "Idle => Idle – Check",
             "Throttle Friction => Throttle Friction – Set",
+            "Throttle~2 => Throttle – Retard, 1000 RPM",
             "Master Switch => Master Switch – On"
           ]
         },
@@ -504,7 +506,7 @@
           "color": "red",
           "lines": [
             "*Control Wheel => Control Wheel – Hold Firmly",
-            "*Pitch Trim Switch => Pitch Trim – Off",
+            "*Elec Pitch Trim Switch => Elec Trim – Push Off",
             "Trim => Trim – Reset Manually"
           ]
         }

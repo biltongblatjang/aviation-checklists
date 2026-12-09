@@ -538,6 +538,7 @@
               "expectation": "BOTH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "BEFORE START COMPLETE",
               "type": "ITEM_TITLE"
@@ -821,6 +822,8 @@
               "expectation": "ALT, VFR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Taxi Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI practice: On when moving, off when stopped or facing others (AIM 4-3-23).", "type": "ITEM_NOTE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
@@ -941,6 +944,7 @@
               "prompt": "Night or IFR: landing light ON 3 to 5 s at 1700 RPM. Ammeter within a needle width of zero (OM).",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Throttle", "expectation": "IDLE CHECK, 1000 RPM", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Engine Monitor (FPI)",
               "expectation": "HOLD LF, EXIT",
@@ -1715,6 +1719,11 @@
               "expectation": "SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "ELT", "expectation": "VERIFY SILENT (121.5)", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "The ELT remote switch is on the right side of the panel (TEST/RESET, ARM, ON). Leave it in ARM.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Avionics, Electrical",
               "expectation": "OFF",
@@ -1725,6 +1734,7 @@
               "expectation": "IDLE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "POH: IDLE, then mixture. Technique: some hold about 1000 RPM briefly first to clear the plugs.", "type": "ITEM_NOTE"},
             {
               "prompt": "Mixture",
               "expectation": "IDLE CUTOFF",
@@ -1762,15 +1772,6 @@
               "prompt": "EMERG AVIONICS",
               "expectation": "OFF, COVER DOWN",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "ELT",
-              "expectation": "VERIFY SILENT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "The ELT remote switch is on the right side of the panel (TEST/RESET, ARM, ON). Leave it in ARM.",
-              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Flight Plan",

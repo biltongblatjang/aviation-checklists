@@ -578,6 +578,7 @@
               "expectation": "CHECK IN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "BEFORE START COMPLETE",
               "type": "ITEM_TITLE"
@@ -816,6 +817,8 @@
               "expectation": "ALT, VFR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Taxi Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI practice: On when moving, off when stopped or facing others (AIM 4-3-23).", "type": "ITEM_NOTE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
@@ -1805,6 +1808,7 @@
               "expectation": "SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "ELT", "expectation": "VERIFY SILENT (121.5)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Radios, Elect., Autopilot",
               "expectation": "OFF",
@@ -1820,6 +1824,7 @@
               "expectation": "IDLE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "POH: IDLE, then mixture. Technique: some hold about 1000 RPM briefly first to clear the plugs.", "type": "ITEM_NOTE"},
             {
               "prompt": "Mixture",
               "expectation": "IDLE CUTOFF",
@@ -1847,11 +1852,6 @@
             {
               "prompt": "Master Switch",
               "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "ELT",
-              "expectation": "VERIFY SILENT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

@@ -691,6 +691,7 @@
               "prompt": "Test: GEAR DOWN and L/R FUEL LOW on, VOLTS flashing. Ignore the VAC light.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "FPI: Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "BEFORE START COMPLETE",
               "type": "ITEM_TITLE"
@@ -740,11 +741,6 @@
             {
               "prompt": "Propeller Area",
               "expectation": "CLEAR",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Keys",
-              "expectation": "IN IGNITION",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -805,11 +801,6 @@
             {
               "prompt": "Propeller Area",
               "expectation": "CLEAR",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Keys",
-              "expectation": "IN IGNITION",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -890,7 +881,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Propeller Area", "expectation": "CLEAR", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Ignition Switch",
               "expectation": "START, RELEASE",
@@ -966,6 +956,9 @@
               "expectation": "CODE SET, ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: JPI Fuel On Board", "expectation": "SET (50 GAL AT LVK)", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI practice: at the REFUEL? prompt, 50 gal after Livermore refueling (25 per tank). Elsewhere, enter what is aboard.", "type": "ITEM_NOTE"},
+            {"prompt": "JPI fuel figures are not primary: use the gauges and a visual check.", "type": "ITEM_NOTE"},
             {
               "prompt": "Fuel Selector",
               "expectation": "TEST EACH, FULLER",
@@ -975,6 +968,8 @@
               "prompt": "Switch tanks, verify engine runs on each, return to fuller tank.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "FPI: Taxi Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI practice: On when moving, off when stopped or facing others (AIM 4-3-23).", "type": "ITEM_NOTE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",

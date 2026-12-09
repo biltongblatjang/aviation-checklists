@@ -391,6 +391,7 @@
               "expectation": "CHECK IN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "BEFORE START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -542,6 +543,7 @@
               "expectation": "ALT, VFR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Taxi Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
@@ -1282,6 +1284,7 @@
               "expectation": "SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "ELT", "expectation": "VERIFY SILENT (121.5)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Radios, Elect., Autopilot",
               "expectation": "OFF",
@@ -1324,11 +1327,6 @@
             {
               "prompt": "Master Switch",
               "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "ELT",
-              "expectation": "VERIFY SILENT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

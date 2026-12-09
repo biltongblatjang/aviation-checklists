@@ -96,7 +96,8 @@
             "Mixture => Mixt. – Idle Cutoff",
             "Boost Pump => Boost Pump – Off",
             "Master Switch => Master – On",
-            "Start (Cold)|Throttle => Throttle – ¼ In (Warm: Leave)"
+            "Start (Cold)|Throttle => Throttle – ¼ In (Warm: Leave)",
+            "FPI: Keys => Keys – In Ignition"
           ]
         },
         "COLD START: PRIME": {
@@ -137,7 +138,9 @@
             "GI 275 ADI, HSI => ADI, HSI – No Flags",
             "Altimeter => Altimeter – Set",
             "Transponder => XPDR – Set",
+            "FPI: JPI Fuel On Board => JPI Fuel – Set (50 Gal at LVK)",
             "Fuel Selector => Fuel Sel. – Test Each, Fuller",
+            "FPI: Taxi Light => Taxi Light – On",
             "Taxi Briefing => Taxi Briefing – Aloud",
             "Parking Brake => Parking Brake – Release"
           ]

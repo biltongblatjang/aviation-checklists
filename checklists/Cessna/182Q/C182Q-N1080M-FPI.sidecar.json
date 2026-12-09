@@ -138,6 +138,7 @@
             "Before Start|Radios, Autopilot, Elect. => Radios, AP, Elect. – Off",
             "Before Start|Brakes => Brakes – Test, Set",
             "Before Start|Cowl Flaps => Cowl Flaps – Open",
+            "Before Start|FPI: Keys => Keys – In Ignition",
             "Mixture => Mixt. – Rich",
             "Propeller => Prop – High RPM (In)",
             "Carb Heat => Carb Heat – Cold (In)",
@@ -164,6 +165,7 @@
             "Display Backup Switch => Display Backup – Auto",
             "Altimeter (Analog) => Altimeters – Set, Match",
             "Transponder => XPDR – ALT, VFR",
+            "FPI: Taxi Light => Taxi Light – On",
             "Taxi Briefing => Taxi Briefing – Aloud",
             "Parking Brake => Parking Brake – Release"
           ]
@@ -336,13 +338,13 @@
           "from": "Securing Airplane",
           "color": "blue",
           "lines": [
+            "ELT => ELT – Verify Silent (121.5)",
             "Avionics Master => Avionics Master – Off",
             "Mixture => Mixt. – Idle Cutoff",
             "Ignition => Ignition – Off, Key Out",
             "FPI: Keys => FPI: Keys – On Dash",
             "FPI: Tach => FPI: Tach – Record (EIS)",
             "Master Switch => Master – Off",
-            "ELT => ELT – Verify Silent",
             "FPI: Oil Level => Oil – Check, 2 Qt Spare",
             "FPI: Tach Logbook => Tach Logbook – Entry",
             "FPI: Squawks => Squawks – ScheduleMaster",

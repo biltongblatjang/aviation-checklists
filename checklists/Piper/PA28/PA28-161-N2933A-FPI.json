@@ -145,11 +145,7 @@
               "expectation": "ARMED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Alternate Static (TBC)",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Alternate Static", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Flaps, Trim",
               "expectation": "CHECK, TRIM NEUTRAL",
@@ -414,6 +410,7 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "BEFORE START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -444,11 +441,6 @@
               "expectation": "FULL RICH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Beacon",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
             {"prompt": "Primer", "expectation": "5-6 STROKES, LOCK", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Propeller Area",
@@ -471,9 +463,10 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No oil pressure in 30 seconds: shut down. Limit cranking to 30 seconds with a 2 minute rest.",
+              "prompt": "No oil pressure in 30 seconds: shut down.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.", "type": "ITEM_NOTE"},
             {
               "prompt": "Electric Fuel Pump",
               "expectation": "OFF",
@@ -509,11 +502,6 @@
             {
               "prompt": "Mixture",
               "expectation": "FULL RICH",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Beacon",
-              "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -613,6 +601,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Fuel Selector", "expectation": "TEST EACH, FULLEST", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI: Landing Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
@@ -667,6 +656,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Flight Instruments", "expectation": "SET, HDG TO COMPASS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Electric Trim", "expectation": "BOTH WAYS, OVERPOWER", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Throttle",
               "expectation": "2000 RPM",
@@ -713,11 +703,7 @@
               "expectation": "SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Throttle",
-              "expectation": "RETARD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Throttle", "expectation": "RETARD, 1000 RPM", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Master Switch",
               "expectation": "ON",
@@ -1557,11 +1543,7 @@
         {
           "title": "Static Source Blocked",
           "items": [
-            {
-              "prompt": "Alternate Static (TBC)",
-              "expectation": "ALTERNATE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Alternate Static", "expectation": "ALTERNATE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Cabin Vents, Storm Window",
               "expectation": "CLOSED",
@@ -1572,10 +1554,7 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "If fitted (TBC). Altimeter error is under 50 ft unless placarded (POH 7.21).",
-              "type": "ITEM_NOTE"
-            }
+            {"prompt": "Altimeter error is under 50 ft unless placarded (POH 7.21).", "type": "ITEM_NOTE"}
           ]
         },
         {
@@ -1937,11 +1916,7 @@
               "expectation": "HOLD FIRMLY",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Pitch Trim Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Elec Pitch Trim Switch", "expectation": "PUSH OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "CONFIRM, THEN CONTINUE",
               "type": "ITEM_TITLE"
@@ -1956,6 +1931,7 @@
               "expectation": "LEAVE OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "If Still Running", "expectation": "PITCH TRIM CB PULL", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Trim ON/OFF switch: POH Supplement 1 puts it above the ignition switch.",
               "type": "ITEM_NOTE"

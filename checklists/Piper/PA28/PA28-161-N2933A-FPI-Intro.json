@@ -78,14 +78,9 @@
               "prompt": "BATT and ALT switches are reversed: BATT is on the LEFT, ALT on the RIGHT.",
               "type": "ITEM_WARNING"
             },
-            {
-              "prompt": "TBC: propeller model (sets static RPM) and whether an alternate static source is installed.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "TBC: electric pitch trim (POH Supplement 1). If fitted: OFF switch above the ignition key, overpower by hand.",
-              "type": "ITEM_NOTE"
-            }
+            {"prompt": "TBC: propeller model (sets static RPM). Alternate static lever: under the far left of the panel.", "type": "ITEM_NOTE"},
+            {"prompt": "Electric pitch trim (Supplement 1): white ON/OFF switch under the pilot yoke shaft. Also a PITCH TRIM breaker.", "type": "ITEM_NOTE"},
+            {"prompt": "No beacon: the ANTI COLL switch runs the strobes, on at the hold short line. AVIONICS switch powers the avionics bus.", "type": "ITEM_NOTE"}
           ]
         },
         {
@@ -232,11 +227,7 @@
               "expectation": "ARMED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Alternate Static (TBC)",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Alternate Static", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Flaps, Trim",
               "expectation": "CHECK, TRIM NEUTRAL",
@@ -545,6 +536,7 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "BEFORE START COMPLETE",
               "type": "ITEM_TITLE"
@@ -576,11 +568,6 @@
             {
               "prompt": "Mixture",
               "expectation": "FULL RICH",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Beacon",
-              "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Primer (FPI)", "expectation": "5-6 STROKES, LOCK", "type": "ITEM_CHALLENGE_RESPONSE"},
@@ -617,10 +604,8 @@
               "expectation": "CHECK IN 30 SEC",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "No oil pressure in 30 seconds: shut down. Limit cranking to 30 seconds with a 2 minute rest.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "No oil pressure in 30 seconds: shut down.", "type": "ITEM_NOTE"},
+            {"prompt": "Sky-Tec starter placard: crank 10 sec max, cool 20 sec, up to 6 tries, then cool 30 min.", "type": "ITEM_NOTE"},
             {
               "prompt": "Electric Fuel Pump",
               "expectation": "OFF",
@@ -663,11 +648,6 @@
             {
               "prompt": "Mixture",
               "expectation": "FULL RICH",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Beacon",
-              "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -783,6 +763,8 @@
             },
             {"prompt": "Fuel Selector (FPI)", "expectation": "TEST EACH, FULLEST", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "FPI: not in the Piper POH. Confirm the other tank feeds, then select the fullest. No tank changes after this.", "type": "ITEM_NOTE"},
+            {"prompt": "FPI: Landing Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI practice: no taxi light, so the landing light serves. On when moving, off when stopped or facing others (AIM 4-3-23).", "type": "ITEM_NOTE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
@@ -850,6 +832,8 @@
               "expectation": "SET, HDG TO COMPASS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Electric Trim (FPI)", "expectation": "BOTH WAYS, OVERPOWER", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI: not in Supplement 1. Yoke switch both ways, wheel moves; overpower by hand; manual trim free.", "type": "ITEM_NOTE"},
             {
               "prompt": "Throttle",
               "expectation": "2000 RPM",
@@ -912,11 +896,7 @@
               "expectation": "SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Throttle",
-              "expectation": "RETARD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Throttle", "expectation": "RETARD, 1000 RPM", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Warm enough when the throttle opens without faltering. Pump OFF proves the engine pump.",
               "type": "ITEM_NOTE"
@@ -1637,10 +1617,7 @@
               "expectation": "STRAP FITTED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "FPI practice: Piper lock strap from wheel to throttle quadrant. No strap: seat belt through the wheel, snug (POH 4.35).",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "FPI practice: red strap round both yokes, clipped left of the throttle quadrant. No strap: belt the wheel (POH 4.35).", "type": "ITEM_NOTE"},
             {
               "prompt": "Throttle Lock",
               "expectation": "INSTALL",
@@ -1903,11 +1880,7 @@
         {
           "title": "Static Source Blocked",
           "items": [
-            {
-              "prompt": "Alternate Static (TBC)",
-              "expectation": "ALTERNATE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Alternate Static", "expectation": "ALTERNATE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Cabin Vents, Storm Window",
               "expectation": "CLOSED",
@@ -1918,18 +1891,8 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Use it if airspeed, altimeter or VSI is erratic or frozen with pitot heat on. Valve: below the panel, left (POH 7.21).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "TBC: the POH lists alternate static as optional. Confirm it is fitted before relying on this checklist.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "If fitted (TBC). Altimeter error is under 50 ft unless placarded (POH 7.21).",
-              "type": "ITEM_NOTE"
-            }
+            {"prompt": "Use it if airspeed, altimeter or VSI is erratic or frozen with pitot heat on. Lever under the far left of the panel (POH 7.21).", "type": "ITEM_NOTE"},
+            {"prompt": "Altimeter error is under 50 ft unless placarded (POH 7.21).", "type": "ITEM_NOTE"}
           ]
         },
         {
@@ -2307,11 +2270,7 @@
               "expectation": "HOLD FIRMLY",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Pitch Trim Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Elec Pitch Trim Switch", "expectation": "PUSH OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "CONFIRM, THEN CONTINUE",
               "type": "ITEM_TITLE"
@@ -2326,14 +2285,9 @@
               "expectation": "LEAVE OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Trim ON/OFF switch: POH Supplement 1 puts it above the ignition switch.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "The plane captain reports a white push button under the left side of the panel. To be confirmed.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "ELEC PITCH TRIM PUSH-ON/OFF switch: under the pilot yoke shaft, above the ignition key (POH Supplement 1).", "type": "ITEM_NOTE"},
+            {"prompt": "If Still Running", "expectation": "PITCH TRIM CB PULL", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Technique, not in Supplement 1: the PITCH TRIM breaker also cuts power to the trim motor.", "type": "ITEM_NOTE"},
             {
               "prompt": "A runaway can be overpowered by the trim wheel. Expect about 10° and 200 ft in cruise, 5° and 50 ft on approach (Supp. 1).",
               "type": "ITEM_NOTE"

@@ -93,6 +93,7 @@
             "Before Start|Brakes => Brakes – Test, Set",
             "Before Start|Cowl Flaps => Cowl Flaps – Open",
             "Before Start|Fuel Selector => Fuel – Both",
+            "Before Start|FPI: Keys => Keys – In Ignition",
             "Mixture => Mixt. – Rich",
             "Propeller => Prop – High RPM",
             "Carb Heat => Carb Heat – Cold",
@@ -116,6 +117,7 @@
             "Attitude Indicator => Attitude, Hdg – Upright, Set",
             "Altimeter => Altimeter – Set",
             "Transponder => XPDR – Alt, VFR",
+            "FPI: Taxi Light => Taxi Light – On",
             "Taxi Briefing => Taxi Briefing – Aloud",
             "Parking Brake => Parking Brake – Release"
           ]
@@ -135,17 +137,14 @@
             "Brakes => Brakes – Hold, Set",
             "Flight Controls => Flight Controls",
             "Elevator, Rudder Trim => Trim – Takeoff",
-            "Fuel Selector => Fuel – Both",
-            "Cowl Flaps => Cowl Flaps – Open",
+            "Fuel Selector => Fuel – Both · Cowl Flaps – Open",
             "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Throttle => Throttle – 1700 RPM",
             "Engine Monitor~1 => EDM – Hold LF 5s",
             "Magnetos => Mags – Drop 150/Diff 50, All EGTs Rise",
-            "Propeller => Prop – Cycle",
-            "Carb Heat => Carb Heat – Test",
+            "Propeller => Prop – Cycle · Carb Heat – Test",
             "Suction => Suction 4.6-5.4 · Ammeter",
-            "Engine Monitor~2 => EDM – Exit Normalize",
-            "Doors, Window => Doors · Window – Locked",
+            "Throttle~2 => Idle, 1000 RPM · EDM – Exit Norm.",
             "Throttle Friction => Throttle Friction"
           ]
         },
@@ -283,6 +282,7 @@
           "from": "Securing Airplane",
           "color": "blue",
           "lines": [
+            "ELT => ELT – Verify Silent (121.5)",
             "Avionics, Electrical => Avionics – Off",
             "Mixture => Mixt. – Idle Cutoff",
             "Ignition => Ignition – Off, Key Out",
@@ -290,7 +290,6 @@
             "FPI: Tach => FPI: Tach – Hold L, Record",
             "Master Switch => Master – Off",
             "EMERG AVIONICS => EMERG AVIONICS – Off",
-            "ELT => ELT – Verify Silent",
             "FPI: Tach Logbook => FPI Logbook – Complete",
             "Fuel Selector (Refuel) => Refuel – Selector L or R",
             "Pitot Cover => Pitot Cover",

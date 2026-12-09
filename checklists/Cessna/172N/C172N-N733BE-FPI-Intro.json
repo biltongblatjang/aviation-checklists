@@ -465,6 +465,7 @@
               "expectation": "IN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "BEFORE START COMPLETE",
               "type": "ITEM_TITLE"
@@ -640,6 +641,8 @@
               "prompt": "Set ALT before moving: altitude reporting and ADS-B Out on the airport surface (AIM 4-1-20).",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "FPI: Taxi Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI practice: On when moving, off when stopped or facing others (AIM 4-3-23).", "type": "ITEM_NOTE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",

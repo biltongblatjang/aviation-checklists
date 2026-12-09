@@ -482,6 +482,7 @@
               "prompt": "Test: GEAR DOWN and L/R FUEL LOW on, VOLTS flashing. Ignore the VAC light.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "FPI: Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "BEFORE START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -516,11 +517,6 @@
             {
               "prompt": "Propeller Area",
               "expectation": "CLEAR",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Keys",
-              "expectation": "IN IGNITION",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -566,11 +562,6 @@
             {
               "prompt": "Propeller Area",
               "expectation": "CLEAR",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Keys",
-              "expectation": "IN IGNITION",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -628,7 +619,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Propeller Area", "expectation": "CLEAR", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Ignition Switch",
               "expectation": "START, RELEASE",
@@ -675,11 +665,13 @@
             {"prompt": "ATIS, Radios", "expectation": "RECORD, SET", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Altimeter", "expectation": "SET, FIELD ELEV ±75 FT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Transponder", "expectation": "CODE SET, ALT", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI: JPI Fuel On Board", "expectation": "SET (50 GAL AT LVK)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Fuel Selector",
               "expectation": "TEST EACH, FULLER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Taxi Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",

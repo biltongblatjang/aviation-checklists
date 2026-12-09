@@ -351,6 +351,7 @@
               "expectation": "IN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "BEFORE START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -495,6 +496,7 @@
               "expectation": "ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Taxi Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Taxi Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Parking Brake", "expectation": "RELEASE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "BEFORE TAXI COMPLETE", "type": "ITEM_TITLE"}

@@ -424,6 +424,7 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "BEFORE START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -619,6 +620,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Fuel Selector", "expectation": "TEST EACH, FULLEST", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI: Landing Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
@@ -721,11 +723,7 @@
               "expectation": "SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Throttle",
-              "expectation": "RETARD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Throttle", "expectation": "RETARD, 1000 RPM", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Master Switch",
               "expectation": "ON",
