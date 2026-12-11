@@ -344,7 +344,6 @@
               "expectation": "BOTH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Mixture", "expectation": "RICH (BEST PWR MTN)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Elevator, Rudder Trim", "expectation": "TAKEOFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Electric Trim", "expectation": "CHECK BOTH WAYS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
@@ -352,6 +351,7 @@
               "expectation": "OPEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Mixture", "expectation": "RICH (BEST PWR MTN)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Throttle",
               "expectation": "1700 RPM",
@@ -367,6 +367,7 @@
             {"prompt": "Carb Heat", "expectation": "CHECK RPM DROP, COLD", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Oil Pressure, Temp", "expectation": "GREEN, MIN 75°F", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Alternator", "expectation": "OFF, CHECK AMPS, ON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "ALT: left half of the master.", "type": "ITEM_NOTE"},
             {"prompt": "Throttle", "expectation": "IDLE CHECK, 1000 RPM", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "EDM Normalize", "expectation": "OFF (HOLD LF 3 SEC)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Radios, Avionics", "expectation": "SET", "type": "ITEM_CHALLENGE_RESPONSE"},
