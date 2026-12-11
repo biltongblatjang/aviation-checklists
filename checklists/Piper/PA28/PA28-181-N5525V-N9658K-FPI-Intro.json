@@ -66,10 +66,7 @@
               "prompt": "(FPI) on a title or item marks an entry on the PA28 checkout form rev. 11/22/2026.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "N9658K: 1976, POH VB-760, MPH/knot ASI, GTN 650, BendixKing nav/com 2, GMA 350.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "N9658K: 1976, POH VB-760, MPH/knot ASI, GTN 650, BendixKing KX 200 nav/com 2, GMA 350.", "type": "ITEM_NOTE"},
             {
               "prompt": "N5525V: 1977, POH VB-790, knots ASI, GTN 750 and SL30.",
               "type": "ITEM_NOTE"
@@ -195,11 +192,7 @@
               "expectation": "RELEASE BELTS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Radio Master",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Avionics Master", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Parking Brake",
               "expectation": "SET",
@@ -557,15 +550,8 @@
               "expectation": "DESIRED TANK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Radio Master",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "58K placard: leave radios on, use the radio master. 25V: Radio Master switch beside the CDI.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "Avionics Master", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "58K: AVIONICS switch on the breaker panel. 25V: Radio Master switch beside the CDI.", "type": "ITEM_NOTE"},
             {
               "prompt": "Autopilot (25V)",
               "expectation": "OFF",
@@ -666,11 +652,7 @@
               "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Radio Master",
-              "expectation": "ON, SET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Avionics Master", "expectation": "ON, SET", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "START COMPLETE",
               "type": "ITEM_TITLE"
@@ -972,6 +954,7 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Split master on the club Pipers: BAT left, ALT right. The club Cessnas are the reverse.", "type": "ITEM_NOTE"},
             {
               "prompt": "Engine Gauges",
               "expectation": "IN GREEN",
@@ -1013,10 +996,7 @@
               "expectation": "FULLEST TANK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Set the selector by reading its label, not by feel. Cessna habits have put it on OFF when LEFT was meant.",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "58K: OFF 9 o'clock, L 12, R 3, detent at each. OFF needs the release button. Read the label, not by feel.", "type": "ITEM_NOTE"},
             {
               "prompt": "Electric Fuel Pump",
               "expectation": "ON",
@@ -1593,11 +1573,7 @@
               "expectation": "VERIFY SILENT (121.5)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Radio Master",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Avionics Master", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Throttle",
               "expectation": "FULL AFT",
@@ -1726,10 +1702,9 @@
               "expectation": "BELT (POH)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Loop the seat belt through the control wheel and pull it snug (POH).",
-              "type": "ITEM_NOTE"
-            },
+            {"prompt": "POH 4.33: loop the seat belt through the control wheel, pull it snug. Flaps up (locked). Rudder needs no lock.", "type": "ITEM_NOTE"},
+            {"prompt": "Tie down at both wings and the tail. Do not tow with the controls secured. Release the belt at preflight (POH).", "type": "ITEM_NOTE"},
+            {"prompt": "58K: no control lock aboard. The belt holds the stabilator up, so always tie the tail down too.", "type": "ITEM_NOTE"},
             {
               "prompt": "Throttle Lock",
               "expectation": "INSTALL",

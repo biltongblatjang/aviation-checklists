@@ -671,7 +671,7 @@
               "expectation": "TEST EACH, FULLER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "FPI: Taxi Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI: Landing Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
@@ -729,13 +729,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Mixture",
-              "expectation": "RICH (BEST PWR MTN)",
+              "prompt": "Oil Temp",
+              "expectation": "OFF WHITE DOT (75°F)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Oil Temp",
-              "expectation": "OFF WHITE DOT (75°F)",
+              "prompt": "Mixture",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -932,11 +932,7 @@
             {"prompt": "Parking Brake", "expectation": "RELEASE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Departure Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Emergency Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Landing Light, Strobe Light",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Ldg Lt, Strobes, Pulselite", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Lineup", "expectation": "FINAL CLEAR, WIND, HDG", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "PRE TAKEOFF COMPLETE", "type": "ITEM_TITLE"}
           ]
@@ -1105,11 +1101,7 @@
               "expectation": "CHT <= 380°F",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Landing, Rec Lights",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
+            {"prompt": "Landing, Rec Lights", "expectation": "OFF, PULSELITE ON", "type": "ITEM_CHALLENGE_RESPONSE"}
           ]
         },
         {
@@ -1326,11 +1318,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Mixture", "expectation": "LEAN FOR TAXI", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Strobes, Ldg Light",
-              "expectation": "OFF, AS REQUIRED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Strobes, Pulselite", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Elevator Trim", "expectation": "TAKEOFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Pitot Heat",
@@ -1460,6 +1448,7 @@
               "expectation": "WING, TAIL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Control Wheel", "expectation": "SEAT BELT (POH)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Pitot Cover",
               "expectation": "INSTALL",

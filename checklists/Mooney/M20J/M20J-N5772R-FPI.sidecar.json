@@ -140,7 +140,7 @@
             "Transponder => XPDR – Set",
             "FPI: JPI Fuel On Board => JPI Fuel – Set (50 Gal at LVK)",
             "Fuel Selector => Fuel Sel. – Test Each, Fuller",
-            "FPI: Taxi Light => Taxi Light – On",
+            "FPI: Landing Light => Ldg Light – On (Taxi)",
             "Taxi Briefing => Taxi Briefing – Aloud",
             "Parking Brake => Parking Brake – Release"
           ]
@@ -161,8 +161,8 @@
             "Flight Controls => Flight Controls – Free",
             "Cowl Flaps => Cowl Flaps – Open",
             "Ram Air => Ram Air – In",
-            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Oil Temp => Oil Temp – Off Dot (75°F)",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Throttle => Throttle – 1900 RPM",
             "Engine Gauges, Annunc => Gauges, Annunc – Green",
             "Engine Monitor~1 => JPI – Hold LF 3s",
@@ -193,7 +193,7 @@
             "Parking Brake => Parking Brake – Release",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
-            "Landing Light, Strobe Light => Ldg Light, Strobe – On",
+            "Ldg Lt, Strobes, Pulselite => Ldg Lt, Strobe, Pulse – On",
             "Lineup => Lineup – Final Clr, Wind, Hdg"
           ]
         },
@@ -245,7 +245,7 @@
             "Elevator Trim => Trim – Set",
             "Mixture => Mixt. – Peak / 50-100° ROP",
             "Engine Gauges => CHT – 380°F Max",
-            "Landing, Rec Lights => Landing / Rec Lights – Off"
+            "Landing, Rec Lights => Ldg / Rec Lts – Off, Pulse On"
           ]
         },
         "DESCENT": {
@@ -301,7 +301,7 @@
             "Boost Pump => Boost Pump – Off",
             "Flaps => Flaps – Up",
             "Mixture => Mixt. – Lean for Taxi",
-            "Strobes, Ldg Light => Strobes, Ldg Light – Off",
+            "Strobes, Pulselite => Strobes, Pulse – Off",
             "Elevator Trim => Trim – Takeoff",
             "Pitot Heat => Pitot Heat – Off",
             "Transponder => XPDR – VFR"

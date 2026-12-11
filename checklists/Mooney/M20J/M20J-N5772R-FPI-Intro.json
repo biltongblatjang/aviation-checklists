@@ -544,7 +544,8 @@
               "expectation": "SECURED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Do not slam the baggage door (familiarization sheet).", "type": "ITEM_NOTE"},
+            {"prompt": "Before closing, open the handle fully so the latch pins are clear. Pins left out dent the fuselage edge.", "type": "ITEM_NOTE"},
+            {"prompt": "Then close gently and latch; do not slam it (familiarization sheet).", "type": "ITEM_NOTE"},
             {
               "prompt": "Final Walkaround",
               "expectation": "COVERS, CHOCKS OFF",
@@ -970,8 +971,8 @@
               "prompt": "Switch tanks, verify engine runs on each, return to fuller tank.",
               "type": "ITEM_NOTE"
             },
-            {"prompt": "FPI: Taxi Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "FPI practice: On when moving, off when stopped or facing others (AIM 4-3-23).", "type": "ITEM_NOTE"},
+            {"prompt": "FPI: Landing Light", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "FPI practice: no taxi light, so the landing light serves. On when moving, off when stopped or facing others (AIM 4-3-23).", "type": "ITEM_NOTE"},
             {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
@@ -1044,11 +1045,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Mixture",
-              "expectation": "RICH (BEST PWR MTN)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Oil Temp",
               "expectation": "OFF WHITE DOT (75°F)",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1058,6 +1054,11 @@
               "type": "ITEM_NOTE"
             },
             {"prompt": "Limits (POH 2-5): 2700 RPM, CHT 475°F, oil 245°F, oil 25 to 100 psi, fuel 14 to 30 psi.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "Mixture",
+              "expectation": "RICH (BEST PWR MTN)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {
               "prompt": "Throttle",
               "expectation": "1900 RPM",
@@ -1379,15 +1380,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After lift off: nose down, 91 KIAS, land ahead.", "type": "ITEM_NOTE"},
-            {
-              "prompt": "Landing Light, Strobe Light",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Ldg Lt, Strobes, Pulselite", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "PULSELITE pulses the landing light at about 1 to 2 Hz. LDG LITE on overrides it to steady.", "type": "ITEM_NOTE"},
+            {"prompt": "FPI practice: Pulselite in flight only. Off at night in cloud, fog or haze.", "type": "ITEM_NOTE"},
             {"prompt": "Lineup", "expectation": "FINAL CLEAR, WIND, HDG", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Check the runway signs too: the right runway, from the right place.", "type": "ITEM_NOTE"},
             {
@@ -1610,11 +1609,7 @@
               "prompt": "Check, CHT <= 380°F.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Landing, Rec Lights",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
+            {"prompt": "Landing, Rec Lights", "expectation": "OFF, PULSELITE ON", "type": "ITEM_CHALLENGE_RESPONSE"}
           ]
         },
         {
@@ -1931,11 +1926,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Mixture", "expectation": "LEAN FOR TAXI", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Strobes, Ldg Light",
-              "expectation": "OFF, AS REQUIRED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Strobes, Pulselite", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Elevator Trim",
               "expectation": "TAKEOFF",
@@ -2110,6 +2101,8 @@
               "expectation": "WING, TAIL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Control Wheel", "expectation": "SEAT BELT (POH)", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "POH: for extended parking or gusty wind, seat belt round the control wheel; tie down wings and tail.", "type": "ITEM_NOTE"},
             {
               "prompt": "Pitot Cover",
               "expectation": "INSTALL",

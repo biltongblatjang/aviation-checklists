@@ -732,6 +732,7 @@
               "prompt": "Low suction: the attitude and heading indicators may be unreliable (POH Section 3, amplified procedures).",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Split master on the club Cessnas: ALT left, BAT right (POH). The club Pipers are the reverse.", "type": "ITEM_NOTE"},
             {
               "prompt": "Throttle",
               "expectation": "IDLE, THEN 1000 RPM",

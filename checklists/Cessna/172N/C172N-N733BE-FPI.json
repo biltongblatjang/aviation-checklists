@@ -564,6 +564,7 @@
               "expectation": "CHARGING, IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "ALT: left half of the master.", "type": "ITEM_NOTE"},
             {
               "prompt": "Throttle",
               "expectation": "IDLE, THEN 1000 RPM",

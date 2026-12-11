@@ -715,6 +715,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Ammeter", "expectation": "CHARGING", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "ALT: left half of the master.", "type": "ITEM_NOTE"},
             {"prompt": "Throttle", "expectation": "IDLE CHECK, 1000 RPM", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Engine Monitor",

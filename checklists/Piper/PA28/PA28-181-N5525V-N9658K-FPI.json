@@ -104,11 +104,7 @@
               "expectation": "RELEASE BELTS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Radio Master",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Avionics Master", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Parking Brake",
               "expectation": "SET",
@@ -414,11 +410,7 @@
               "expectation": "DESIRED TANK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Radio Master",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Avionics Master", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Autopilot (25V)",
               "expectation": "OFF",
@@ -487,11 +479,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Fuel Pressure", "expectation": "IN GREEN", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Radio Master",
-              "expectation": "ON, SET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Avionics Master", "expectation": "ON, SET", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -729,6 +717,7 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "ALT: right half of the master.", "type": "ITEM_NOTE"},
             {"prompt": "Engine Gauges", "expectation": "IN GREEN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "RUNUP COMPLETE", "type": "ITEM_TITLE"}
           ]
@@ -1208,11 +1197,7 @@
               "expectation": "VERIFY SILENT (121.5)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Radio Master",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Avionics Master", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Throttle",
               "expectation": "FULL AFT",

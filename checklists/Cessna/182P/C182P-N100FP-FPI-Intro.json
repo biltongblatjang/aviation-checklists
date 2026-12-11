@@ -944,6 +944,7 @@
               "prompt": "Night or IFR: landing light ON 3 to 5 s at 1700 RPM. Ammeter within a needle width of zero (OM).",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Split master on the club Cessnas: ALT left, BAT right (POH). The club Pipers are the reverse.", "type": "ITEM_NOTE"},
             {"prompt": "Throttle", "expectation": "IDLE CHECK, 1000 RPM", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Engine Monitor (FPI)",

@@ -886,11 +886,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Mixture",
-              "expectation": "RICH (BEST PWR MTN)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Elevator, Rudder Trim",
               "expectation": "TAKEOFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -911,6 +906,11 @@
             {
               "prompt": "Cowl Flaps",
               "expectation": "OPEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Mixture",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -953,6 +953,7 @@
               "prompt": "Night or IFR: landing light ON 3 to 5 s at 1700 RPM. Ammeter within a needle width of the first reading (POH).",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Split master on the club Cessnas: ALT left, BAT right (POH). The club Pipers are the reverse.", "type": "ITEM_NOTE"},
             {
               "prompt": "Throttle",
               "expectation": "IDLE CHECK, 1000 RPM",

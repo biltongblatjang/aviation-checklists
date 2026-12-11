@@ -601,11 +601,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Mixture",
-              "expectation": "RICH (BEST PWR MTN)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Elevator, Rudder Trim",
               "expectation": "TAKEOFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -618,6 +613,11 @@
             {
               "prompt": "Cowl Flaps",
               "expectation": "OPEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Mixture",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -651,6 +651,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Amps, Volts (EIS)", "expectation": "CHARGING", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "ALT: left half of the master.", "type": "ITEM_NOTE"},
             {
               "prompt": "Throttle",
               "expectation": "IDLE CHECK, 1000 RPM",

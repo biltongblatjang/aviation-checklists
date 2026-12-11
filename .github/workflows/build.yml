@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - main
+    tags:
+      - 'v*'
   pull_request:
 
 permissions:
@@ -20,11 +22,17 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Set build stamp (rolling builds are DRAFT)
+      - name: Set build stamp (rolling builds are DRAFT; a v* tag is a release for use)
         run: |
-          echo "BUILD_STAMP=Build ${GITHUB_RUN_NUMBER} (${GITHUB_SHA::7}) $(date -u +'%Y-%m-%d %H:%MZ')" >> "$GITHUB_ENV"
-          echo "DRAFT_LABEL=DRAFT" >> "$GITHUB_ENV"
-          echo "CHECKLIST_DRAFT=1" >> "$GITHUB_ENV"
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            echo "BUILD_STAMP=Release ${GITHUB_REF_NAME} · Build ${GITHUB_RUN_NUMBER} (${GITHUB_SHA::7}) $(date -u +'%Y-%m-%d')" >> "$GITHUB_ENV"
+            echo "DRAFT_LABEL=" >> "$GITHUB_ENV"
+            echo "CHECKLIST_DRAFT=0" >> "$GITHUB_ENV"
+          else
+            echo "BUILD_STAMP=Build ${GITHUB_RUN_NUMBER} (${GITHUB_SHA::7}) $(date -u +'%Y-%m-%d %H:%MZ')" >> "$GITHUB_ENV"
+            echo "DRAFT_LABEL=DRAFT" >> "$GITHUB_ENV"
+            echo "CHECKLIST_DRAFT=1" >> "$GITHUB_ENV"
+          fi
 
       - name: Stamp copyright, revision and build into each checklist
         run: |
@@ -56,7 +64,13 @@ jobs:
           python3 tools/page-numbers.py output-release/*.4col.pdf
 
       - name: Add the card table to the release notes
-        run: node tools/release-table.js latest > output.md
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            notes="release-notes/${GITHUB_REF_NAME}.md"
+            { [ -f "$notes" ] && cat "$notes" && echo; node tools/release-table.js "$GITHUB_REF_NAME"; } > output.md
+          else
+            node tools/release-table.js latest > output.md
+          fi
         
       - name: Upload cards as build artifact
         uses: actions/upload-artifact@v4
@@ -78,5 +92,15 @@ jobs:
           target_commitish: ${{ github.sha }}
           name: Automatic Release Build
           make_latest: false
+          body_path: output.md
+          files: output-release/*
+
+      - name: Publish release for use (v* tag)
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: FPI Fleet Checklists ${{ github.ref_name }}
+          make_latest: true
           body_path: output.md
           files: output-release/*

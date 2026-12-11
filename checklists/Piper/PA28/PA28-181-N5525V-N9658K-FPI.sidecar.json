@@ -155,7 +155,7 @@
             "Oil Pressure => Oil Press. – Check in 30s",
             "Electric Fuel Pump~2 => Electric Fuel Pump – Off",
             "Fuel Pressure => Fuel Pressure – Check",
-            "Radio Master => Radio Master – On, Set"
+            "Avionics Master => Avionics Master – On, Set"
           ]
         },
         "BEFORE TAXI": {
@@ -676,7 +676,7 @@
             "Oil Pressure => Oil Press. – Check in 30s",
             "Electric Fuel Pump~2 => Electric Fuel Pump – Off",
             "Fuel Pressure => Fuel Pressure – Check",
-            "Radio Master => Radio Master – On, Set"
+            "Avionics Master => Avionics Master – On, Set"
           ]
         },
         "BEFORE TAXI": {

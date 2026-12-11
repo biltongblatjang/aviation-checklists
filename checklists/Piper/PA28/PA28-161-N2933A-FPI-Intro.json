@@ -80,7 +80,7 @@
             },
             {"prompt": "TBC: propeller model (sets static RPM). Alternate static lever: under the far left of the panel.", "type": "ITEM_NOTE"},
             {"prompt": "Electric pitch trim (Supplement 1): white ON/OFF switch under the pilot yoke shaft. Also a PITCH TRIM breaker.", "type": "ITEM_NOTE"},
-            {"prompt": "No beacon: the ANTI COLL switch runs the strobes, on at the hold short line. AVIONICS switch powers the avionics bus.", "type": "ITEM_NOTE"}
+            {"prompt": "One ANTI COLL switch: strobes (tail beacon TBC), on at the hold short line. AVIONICS switch powers the avionics bus.", "type": "ITEM_NOTE"}
           ]
         },
         {
@@ -547,10 +547,6 @@
           "title": "Start (Cold)",
           "items": [
             {
-              "prompt": "BATT is the LEFT switch, ALT the RIGHT switch.",
-              "type": "ITEM_WARNING"
-            },
-            {
               "prompt": "Throttle",
               "expectation": "OPEN 1/4 INCH",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -906,6 +902,7 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Split master on the club Pipers: BAT left, ALT right. The club Cessnas are the reverse.", "type": "ITEM_NOTE"},
             {
               "prompt": "Engine Gauges",
               "expectation": "IN GREEN",
@@ -928,6 +925,7 @@
               "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, fuel pump, carb heat, mixture, primer.",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "33A's old takeoff placard ends with AIR CONDITIONER OFF. 33A has no air conditioning.", "type": "ITEM_NOTE"},
             {
               "prompt": "Trim",
               "expectation": "TAKEOFF",
