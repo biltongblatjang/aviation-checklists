@@ -67,7 +67,7 @@ jobs:
         run: |
           if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
             notes="release-notes/${GITHUB_REF_NAME}.md"
-            { [ -f "$notes" ] && cat "$notes" && echo; node tools/release-table.js "$GITHUB_REF_NAME"; } > output.md
+            { [ -f "$notes" ] && cat "$notes" && echo; [ -f release-notes/preamble.md ] && cat release-notes/preamble.md && echo; node tools/release-table.js "$GITHUB_REF_NAME"; } > output.md
           else
             node tools/release-table.js latest > output.md
           fi
