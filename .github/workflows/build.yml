@@ -103,4 +103,4 @@ jobs:
           name: FPI Fleet Checklists ${{ github.ref_name }}
           make_latest: true
           body_path: output.md
-          files: output-release/*-FPI*
+          files: output-release/*
